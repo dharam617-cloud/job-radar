@@ -1,5 +1,61 @@
 [
  {
+  "id": "li-4483622691",
+  "source": "LinkedIn",
+  "title": "Process Improvement Analyst, Specialist (Agile Coach)",
+  "company": "Vanguard India",
+  "location": "Hyderabad, Telangana, India",
+  "city": "Hyderabad",
+  "exp": "",
+  "salary": "",
+  "posted": "15 hours ago",
+  "url": "https://www.linkedin.com/jobs/view/4483622691",
+  "score": 68,
+  "family": "Agile leadership",
+  "why": "Agile leadership role at a BFSI GCC; BFSI domain like your CBA and JPMorgan work; overlaps on agile.",
+  "flags": [
+   "Experience not stated",
+   "+BFSI",
+   "Pay not disclosed",
+   "JD not read yet"
+  ],
+  "gcc": true,
+  "sector": "BFSI",
+  "first_seen": "2026-11-29",
+  "jd_tries": 1,
+  "jd_status": "unavailable",
+  "themes": [
+   "scrum"
+  ]
+ },
+ {
+  "id": "li-4469939140",
+  "source": "LinkedIn",
+  "title": "Manager - AI Delivery Product",
+  "company": "Firstsource",
+  "location": "Hyderabad, Telangana, India",
+  "city": "Hyderabad",
+  "exp": "",
+  "salary": "",
+  "posted": "10 hours ago",
+  "url": "https://www.linkedin.com/jobs/view/4469939140",
+  "score": 61,
+  "family": "AI/Data Program",
+  "why": "AI/Data Program role; overlaps on AI.",
+  "flags": [
+   "Experience not stated",
+   "+AI",
+   "Pay not disclosed",
+   "JD not read yet"
+  ],
+  "gcc": false,
+  "sector": "",
+  "first_seen": "2026-11-29",
+  "themes": [
+   "ai"
+  ]
+ },
+ {
   "id": "nk-281126011080",
   "source": "Naukri",
   "title": "Senior Consultant | Technical Program Manager | Bengaluru",
