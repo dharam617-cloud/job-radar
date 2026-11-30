@@ -1,5 +1,63 @@
 [
  {
+  "id": "li-4495929181",
+  "source": "LinkedIn",
+  "title": "Delivery Manager - Data & AI Analytics",
+  "company": "Trianz",
+  "location": "Hyderabad, Telangana, India",
+  "city": "Hyderabad",
+  "exp": "",
+  "salary": "",
+  "posted": "1 hour ago",
+  "url": "https://www.linkedin.com/jobs/view/4495929181",
+  "score": 69,
+  "family": "AI/Data Program",
+  "why": "AI/Data Program role; overlaps on data, analytics.",
+  "flags": [
+   "Experience not stated",
+   "+AI",
+   "Pay not disclosed",
+   "JD not read yet"
+  ],
+  "gcc": false,
+  "sector": "",
+  "first_seen": "2026-11-30",
+  "jd_tries": 1,
+  "jd_status": "unavailable",
+  "themes": [
+   "ai",
+   "data"
+  ]
+ },
+ {
+  "id": "nk-031126913766",
+  "source": "Naukri",
+  "title": "Principal Program Manager",
+  "company": "Cornerstone",
+  "location": "Hyderabad",
+  "city": "Hyderabad",
+  "exp": "10-15 Yrs",
+  "salary": "",
+  "posted": "Few Hours Ago",
+  "url": "https://www.naukri.com/job-listings-principal-program-manager-cornerstone-ondemand-enterprise-indiaprivate-limited-hyderabad-10-to-15-years-031126913766",
+  "score": 63,
+  "family": "Program Manager",
+  "why": "Program Manager role; 10-15 Yrs fits your 14 years; overlaps on Azure DevOps.",
+  "flags": [
+   "Pay not disclosed"
+  ],
+  "gcc": false,
+  "sector": "",
+  "first_seen": "2026-11-30",
+  "jd_points": [
+   "Strong understanding of software development lifecycle,system architecture,distributed systems,and cloud platforms (Azure preferred)"
+  ],
+  "jd_status": "ok",
+  "themes": [
+   "cloud"
+  ]
+ },
+ {
   "id": "li-4494284391",
   "source": "LinkedIn",
   "title": "Analytics Program Manager (PMO)",
@@ -25,6 +83,33 @@
   "themes": [
    "ai",
    "data"
+  ]
+ },
+ {
+  "id": "li-4495921607",
+  "source": "LinkedIn",
+  "title": "AI Client Delivery Manager / AI Client Engagement Manager",
+  "company": "AiFA Labs",
+  "location": "Hyderabad, Telangana, India",
+  "city": "Hyderabad",
+  "exp": "",
+  "salary": "",
+  "posted": "1 hour ago",
+  "url": "https://www.linkedin.com/jobs/view/4495921607",
+  "score": 61,
+  "family": "AI/Data Program",
+  "why": "AI/Data Program role; overlaps on AI.",
+  "flags": [
+   "Experience not stated",
+   "+AI",
+   "Pay not disclosed",
+   "JD not read yet"
+  ],
+  "gcc": false,
+  "sector": "",
+  "first_seen": "2026-11-30",
+  "themes": [
+   "ai"
   ]
  },
  {

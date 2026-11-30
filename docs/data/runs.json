@@ -1,5 +1,30 @@
 [
  {
+  "at": "2026-11-30T15:55:04+05:30",
+  "sources": {
+   "LinkedIn": {
+    "ok": true,
+    "fetched": 304,
+    "error": "rate-limited by LinkedIn"
+   },
+   "Naukri": {
+    "ok": true,
+    "fetched": 42,
+    "error": null,
+    "diag": "home 200 'Jobs - Recruitment - Job Search - Employ'"
+   }
+  },
+  "scanned": 346,
+  "added": 3,
+  "not_gcc_dropped": 3,
+  "not_gcc_top": [
+   "AiFA Labs",
+   "Trianz",
+   "Cornerstone"
+  ],
+  "jd_backfilled": 0
+ },
+ {
   "at": "2026-11-30T07:30:26+05:30",
   "sources": {
    "LinkedIn": {
@@ -1405,23 +1430,5 @@
   },
   "scanned": 242,
   "added": 5
- },
- {
-  "at": "2026-11-02T11:35:29+05:30",
-  "sources": {
-   "LinkedIn": {
-    "ok": true,
-    "fetched": 159,
-    "error": "rate-limited by LinkedIn"
-   },
-   "Naukri": {
-    "ok": true,
-    "fetched": 15,
-    "error": null,
-    "diag": "home 200 'Jobs - Recruitment - Job Search - Employ'"
-   }
-  },
-  "scanned": 174,
-  "added": 1
  }
 ]
