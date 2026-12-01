@@ -1,5 +1,510 @@
 [
  {
+  "id": "li-4496725241",
+  "source": "LinkedIn",
+  "title": "Senior Technical Program Manager & Scrum Master – Data Engineering (8 - 12 Years)",
+  "company": "Cisco",
+  "location": "Bengaluru, Karnataka, India",
+  "city": "Bengaluru",
+  "exp": "",
+  "salary": "",
+  "posted": "6 hours ago",
+  "url": "https://www.linkedin.com/jobs/view/4496725241",
+  "score": 97,
+  "family": "Scrum Master",
+  "why": "Scrum Master role at a Technology GCC; BFSI domain like your CBA and JPMorgan work; overlaps on SAFe, scrum, agile, data, analytics.",
+  "flags": [
+   "Lower experience ask",
+   "+SAFe",
+   "+AI",
+   "+BFSI",
+   "Pay not disclosed"
+  ],
+  "gcc": true,
+  "sector": "Technology",
+  "first_seen": "2026-12-01",
+  "jd_points": [
+   "Engineering Metrics & Dashboards: Build and maintain dashboards tracking delivery predictability, velocity, cycle time, lead time, throughput, carryovers, dependencies, and program health",
+   "Tooling & Automation: Drive effective adoption of Jira, Advanced Roadmaps, and Confluence. Automate reporting, improve backlog hygiene, and standardize execution tracking",
+   "Executive Communication: Lead engineering reviews and larger cross-functional forums. Develop and deliver clear, data-driven presentations on program health, risks, and recommendations to senior leaders and executives",
+   "Agile Delivery: Serve as Scrum Master, facilitating essential Agile ceremonies, improving sprint planning and execution, and coaching teams on continuous improvement",
+   "Strong leadership and influencing skills, with the ability to drive alignment and decisions without formal authority",
+   "Excellent communication, presentation, and stakeholder management skills, including experience addressing larger forums and presenting to senior engineering leaders and executives",
+   "Experience with Jira Align, Advanced Roadmaps, Confluence, Power BI, Tableau, or similar reporting tools"
+  ],
+  "jd_status": "ok",
+  "themes": [
+   "scrum",
+   "risk",
+   "stakeholders",
+   "metrics",
+   "planning",
+   "data",
+   "transformation",
+   "tools"
+  ]
+ },
+ {
+  "id": "li-4496284582",
+  "source": "LinkedIn",
+  "title": "SAFe Agile Scrum Master",
+  "company": "Cognizant",
+  "location": "Noida, Uttar Pradesh, India",
+  "city": "Delhi NCR",
+  "exp": "",
+  "salary": "",
+  "posted": "7 hours ago",
+  "url": "https://www.linkedin.com/jobs/view/4496284582",
+  "score": 95,
+  "family": "Scrum Master",
+  "why": "Scrum Master role; asks 12+ yrs, in line with your 14; BFSI domain like your CBA and JPMorgan work; overlaps on SAFe, scrum, agile, generative, LLMs.",
+  "flags": [
+   "+SAFe",
+   "+AI",
+   "+BFSI",
+   "Pay not disclosed"
+  ],
+  "gcc": false,
+  "sector": "",
+  "first_seen": "2026-12-01",
+  "jd_points": [
+   "Supporting PI Planning: Facilitating and guiding the team through Program Increment (PI) planning by helping to draft plans identify risks and establish team objectives. SM plays a critical role in PI Planning by…",
+   "Coaching and Mentoring: Educating and coaching the team on Lean-Agile principles Built-In Quality practices and frameworks like Scrum and Kanban and SAFe practices",
+   "Possess deep hands on proficiency in project planning techniques including work breakdown structures dependency mapping and scheduling tools that enable accurate forecasting and delivery control",
+   "Apply strong scrum experience by effectively facilitating events coaching teams on agile principles and driving empirical process control to improve throughput and quality of deliverables",
+   "Utilize practical expertise in agile PLM practices to manage product backlogs prioritize features and coordinate releases in alignment with strategic roadmaps and regulatory expectations"
+  ],
+  "jd_status": "ok",
+  "themes": [
+   "safe",
+   "scrum",
+   "risk",
+   "metrics",
+   "planning",
+   "release",
+   "security",
+   "people",
+   "transformation",
+   "resourcing"
+  ]
+ },
+ {
+  "id": "nk-011226928211",
+  "source": "Naukri",
+  "title": "Tech S and T-Technical Program Manager-GDSF02",
+  "company": "EY",
+  "location": "Bengaluru",
+  "city": "Bengaluru",
+  "exp": "12-17 Yrs",
+  "salary": "",
+  "posted": "Few Hours Ago",
+  "url": "https://www.naukri.com/job-listings-tech-s-and-t-technical-program-manager-gdsf02-ernst-young-llp-bengaluru-12-to-17-years-011226928211",
+  "score": 90,
+  "family": "Technical Program Manager",
+  "why": "Technical Program Manager role; 12-17 Yrs fits your 14 years; BFSI domain like your CBA and JPMorgan work; overlaps on SAFe, scrum, data, analytics.",
+  "flags": [
+   "+SAFe",
+   "+AI",
+   "+BFSI",
+   "Pay not disclosed"
+  ],
+  "gcc": false,
+  "sector": "",
+  "first_seen": "2026-12-01",
+  "jd_points": [
+   "Experience delivering enterprise applications,cloud modernization,platform engineering,data / analytics or AI-enabled initiatives",
+   "Bachelors degree in Engineering,Computer Science,Information Technology or a related field PMP,PMI-ACP,Scrum,SAFe,PRINCE2,cloud or technology certifications are preferred Education and Preferred Background"
+  ],
+  "jd_status": "ok",
+  "themes": [
+   "safe",
+   "scrum",
+   "ai",
+   "data",
+   "cloud"
+  ]
+ },
+ {
+  "id": "nk-011226501341",
+  "source": "Naukri",
+  "title": "Project Manager - EDO",
+  "company": "Ness Digital Engineering",
+  "location": "Hyderabad",
+  "city": "Hyderabad",
+  "exp": "10-15 Yrs",
+  "salary": "",
+  "posted": "Today",
+  "url": "https://www.naukri.com/job-listings-project-manager-edo-ness-digital-engineering-hyderabad-10-to-15-years-011226501341",
+  "score": 87,
+  "family": "Project Manager",
+  "why": "Project Manager role; 10-15 Yrs fits your 14 years; BFSI domain like your CBA and JPMorgan work; overlaps on SAFe, scrum, agile, data, analytics.",
+  "flags": [
+   "+SAFe",
+   "+AI",
+   "+BFSI",
+   "Pay not disclosed"
+  ],
+  "gcc": false,
+  "sector": "",
+  "first_seen": "2026-12-01",
+  "jd_points": [
+   "The role is responsible for coordinating cross-functional teams, managing project timelines, risks, dependencies, stakeholder communication, and ensuring successful migration of data platforms from AWS to Azure while…",
+   "Manage end-to-end project delivery for data and analytics transformation programs, ensuring alignment to scope, timelines, budget, and business objectives",
+   "Coordinate cross-functional workstreams including Data Engineering, Analytics, Cloud, DevOps, Testing, and Business stakeholders",
+   "Drive project planning, sprint execution, roadmap tracking, and dependency management across multiple teams",
+   "Facilitate Agile ceremonies, remove blockers, and ensure timely delivery of program milestones",
+   "Must-have: Proven Project Management/Scrum Master experience leading Data Analytics, Data Engineering, BI, Cloud Migration, or Data Transformation engagements/programs",
+   "Expertise in project planning, risk management, stakeholder management, budgeting, and governance"
+  ],
+  "jd_status": "ok",
+  "themes": [
+   "scrum",
+   "risk",
+   "stakeholders",
+   "planning",
+   "release",
+   "data",
+   "cloud",
+   "transformation",
+   "resourcing"
+  ]
+ },
+ {
+  "id": "nk-301126036702",
+  "source": "Naukri",
+  "title": "Agile Coach",
+  "company": "Vericence",
+  "location": "Remote",
+  "city": "Remote",
+  "exp": "10-15 Yrs",
+  "salary": "",
+  "posted": "1 Day Ago",
+  "url": "https://www.naukri.com/job-listings-agile-coach-vericence-india-10-to-15-years-301126036702",
+  "score": 82,
+  "family": "Agile leadership",
+  "why": "Agile leadership role; 10-15 Yrs fits your 14 years; overlaps on SAFe, scrum, agile, agentic, AI.",
+  "flags": [
+   "+SAFe",
+   "+AI",
+   "+Remote",
+   "Pay not disclosed"
+  ],
+  "gcc": false,
+  "sector": "",
+  "first_seen": "2026-12-01",
+  "jd_points": [
+   "Coach Scrum teams,Product Owners and Scrum Masters on Agile practices,ceremonies and continuous improvement SAFe certification (SPC,RTE or SA) Deep knowledge and hands-on experience with Scrum,Agile,and agentic / AI…"
+  ],
+  "jd_status": "ok",
+  "themes": [
+   "safe",
+   "scrum",
+   "ai",
+   "transformation"
+  ]
+ },
+ {
+  "id": "nk-011226502733",
+  "source": "Naukri",
+  "title": "Scrum Master",
+  "company": "Siemens Healthineers",
+  "location": "Bengaluru",
+  "city": "Bengaluru",
+  "exp": "10-15 Yrs",
+  "salary": "",
+  "posted": "Few Hours Ago",
+  "url": "https://www.naukri.com/job-listings-scrum-master-siemens-healthcare-bengaluru-10-to-15-years-011226502733",
+  "score": 81,
+  "family": "Scrum Master",
+  "why": "Scrum Master role at a Healthcare & Pharma GCC; 10-15 Yrs fits your 14 years; overlaps on SAFe, scrum, agile, data, analytics.",
+  "flags": [
+   "+SAFe",
+   "+Data",
+   "Pay not disclosed"
+  ],
+  "gcc": true,
+  "sector": "Healthcare & Pharma",
+  "first_seen": "2026-12-01",
+  "jd_points": [
+   "Job Requirements Required minimum experience of 10+ years with SW Development background",
+   "As a Scrum Master, manage 1-2 Scrum Teams, ensuring timely delivery of features within budget and quality to achieve customer satisfaction",
+   "Protect scrum team from outside distractions, impediments or team conflicts, and maintain focus on product backlog and project timeline",
+   "Regularly monitor and control the metrics to meet project/product goals",
+   "Coach Guide the team with Agile/Lean practices to deliver value to the customers",
+   "Coaching, mentoring, and fostering the culture of transparency, continuous improvement, and self-organizing within the team",
+   "Ensure that sprint deliverables are adhering to the Quality and regulatory guidelines"
+  ],
+  "jd_status": "ok",
+  "themes": [
+   "scrum",
+   "risk",
+   "metrics",
+   "planning",
+   "security",
+   "people",
+   "transformation",
+   "resourcing"
+  ]
+ },
+ {
+  "id": "li-4496739385",
+  "source": "LinkedIn",
+  "title": "AI Program Manager",
+  "company": "Credgenics",
+  "location": "Noida, Uttar Pradesh, India",
+  "city": "Delhi NCR",
+  "exp": "",
+  "salary": "",
+  "posted": "5 hours ago",
+  "url": "https://www.linkedin.com/jobs/view/4496739385",
+  "score": 75,
+  "family": "AI/Data Program",
+  "why": "AI/Data Program role; BFSI domain like your CBA and JPMorgan work; overlaps on LLMs, AI.",
+  "flags": [
+   "Experience not stated",
+   "+AI",
+   "+BFSI",
+   "Pay not disclosed"
+  ],
+  "gcc": false,
+  "sector": "",
+  "first_seen": "2026-12-01",
+  "jd_points": [
+   "The role Turn a client's messy ask into a voice agent that works, then turn that into a repeatable way of building every bot after it. Prix AI runs 80+ live voice bots in 15+ Indian languages for banks, NBFCs,…",
+   "Client solutioning: shape the use case, flow and success metric with the client before a prompt is written",
+   "crisp specs FDEs can build from: personas, scripts, edge cases, languages, integrations, go-live criteria",
+   "Post go-live: track the client's metric and drive the next round of fixes",
+   "Systems: design the process, build the tooling, and set up the team to run it without you. Non-negotiable: you're AI native Not 'comfortable with AI tools'. AI is how you already work",
+   "You build your own trackers, dashboards and small tools with AI instead of raising tickets",
+   "6 months: faster go-lives, fewer post-launch fixes, clients can point to the metric that moved, and the playbook runs without you. Nice to have Voice AI or chatbot experience | BFSI clients (banks, NBFCs,…"
+  ],
+  "jd_status": "ok",
+  "themes": [
+   "metrics",
+   "release",
+   "ai",
+   "bfsi"
+  ]
+ },
+ {
+  "id": "li-4496376782",
+  "source": "LinkedIn",
+  "title": "AI Delivery Lead Finance - AICC",
+  "company": "Hitachi Energy",
+  "location": "Bengaluru, Karnataka, India",
+  "city": "Bengaluru",
+  "exp": "",
+  "salary": "",
+  "posted": "23 hours ago",
+  "url": "https://www.linkedin.com/jobs/view/4496376782",
+  "score": 74,
+  "family": "AI/Data Program",
+  "why": "AI/Data Program role at a Manufacturing & Engineering GCC; overlaps on agile, data, analytics.",
+  "flags": [
+   "Lower experience ask",
+   "+AI",
+   "Pay not disclosed"
+  ],
+  "gcc": true,
+  "sector": "Manufacturing & Engineering",
+  "first_seen": "2026-12-01",
+  "jd_points": [
+   "Lead the planning, execution, and delivery of AI use cases and projects within the Finance function, ensuring delivery within agreed scope, timeline, budget, and quality targets",
+   "Collaborate with Finance business stakeholders, use case sponsors, DAAI leaders, IT teams, and analytics teams to ensure successful execution of strategic AI initiatives",
+   "Develop and maintain comprehensive project plans, including milestones, timelines, resource allocation, dependencies, and governance structures",
+   "Track and monitor progress across multiple AI use cases, proactively identifying risks, issues, and dependencies while implementing mitigation plans",
+   "Ensure effective communication of project status, key achievements, challenges, and risks to stakeholders and senior leadership",
+   "8+ years of experience in Project Management, Program Management, Delivery Management, or technology transformation roles within multinational organizations",
+   "Strong understanding of project management methodologies, delivery governance, budgeting, risk management, resource planning, and stakeholder engagement"
+  ],
+  "jd_status": "ok",
+  "themes": [
+   "risk",
+   "stakeholders",
+   "planning",
+   "ai",
+   "data",
+   "transformation",
+   "resourcing"
+  ]
+ },
+ {
+  "id": "li-4496595834",
+  "source": "LinkedIn",
+  "title": "AI Data Delivery Manager",
+  "company": "TP",
+  "location": "Gurugram, Haryana, India",
+  "city": "Delhi NCR",
+  "exp": "",
+  "salary": "",
+  "posted": "9 hours ago",
+  "url": "https://www.linkedin.com/jobs/view/4496595834",
+  "score": 73,
+  "family": "AI/Data Program",
+  "why": "AI/Data Program role; overlaps on SAFe, data, analytics.",
+  "flags": [
+   "Lower experience ask",
+   "+SAFe",
+   "+AI",
+   "Pay not disclosed"
+  ],
+  "gcc": false,
+  "sector": "",
+  "first_seen": "2026-12-01",
+  "jd_points": [
+   "Translate client AI/ML requirements into executable data workflows, guidelines, quality frameworks, staffing plans, and delivery milestones",
+   "Ensure delivery meets agreed quality, throughput, SLA, cost, security, and timeline requirements",
+   "Lead rapid pilots and transition successful workflows into scalable production programs",
+   "Provide clear reporting on performance, risks, capacity, quality, and delivery progress",
+   "Develop scalable workflows, governance, escalation mechanisms, and delivery playbooks",
+   "Demonstrated experience managing scope, timelines, quality, capacity, risks, and cross-functional teams",
+   "Experience working with annotation platforms, workflow systems, analytics tools, or AI data pipelines"
+  ],
+  "jd_status": "ok",
+  "themes": [
+   "risk",
+   "metrics",
+   "planning",
+   "release",
+   "ai",
+   "data",
+   "cloud",
+   "security",
+   "resourcing"
+  ]
+ },
+ {
+  "id": "nk-011226021329",
+  "source": "Naukri",
+  "title": "AI Technical Program Manager",
+  "company": "Jade Global",
+  "location": "Hybrid - Hyderabad, Pune",
+  "city": "Hyderabad",
+  "exp": "10-15 Yrs",
+  "salary": "",
+  "posted": "Today",
+  "url": "https://www.naukri.com/job-listings-ai-technical-program-manager-jade-global-hyderabad-pune-10-to-15-years-011226021329",
+  "score": 73,
+  "family": "Technical Program Manager",
+  "why": "Technical Program Manager role; 10-15 Yrs fits your 14 years; overlaps on SAFe, AI.",
+  "flags": [
+   "+SAFe",
+   "+AI",
+   "Pay not disclosed"
+  ],
+  "gcc": false,
+  "sector": "",
+  "first_seen": "2026-12-01",
+  "jd_points": [
+   "PMP,CSM or SAFe certification You understand that AI work is iterative and judged by measured quality,not only by tasks closed Good to have Experience . 814 years,including at least three years as a technical project…"
+  ],
+  "jd_status": "ok",
+  "themes": [
+   "safe",
+   "ai"
+  ]
+ },
+ {
+  "id": "nk-011226029479",
+  "source": "Naukri",
+  "title": "Agile Coach",
+  "company": "Naukri Assist",
+  "location": "Hybrid - Gurugram",
+  "city": "Delhi NCR",
+  "exp": "10-20 Yrs",
+  "salary": "50-60 Lacs PA",
+  "posted": "Few Hours Ago",
+  "url": "https://www.naukri.com/job-listings-agile-coach-naukri-assist-gurugram-10-to-20-years-011226029479",
+  "score": 72,
+  "family": "Agile leadership",
+  "why": "Agile leadership role; 10-20 Yrs fits your 14 years; overlaps on SAFe, scrum, agile.",
+  "flags": [
+   "+SAFe"
+  ],
+  "gcc": false,
+  "sector": "",
+  "first_seen": "2026-12-01",
+  "jd_points": [
+   "Coach Scrum Masters,Product Owners,and teams on agile principles,frameworks,and scaled agile practices Proven experience as an Agile Coach successfully facilitating agile adoption,team self-management and improved…"
+  ],
+  "jd_status": "ok",
+  "themes": [
+   "safe",
+   "scrum",
+   "transformation"
+  ]
+ },
+ {
+  "id": "nk-301126502111",
+  "source": "Naukri",
+  "title": "Project Delivery Manager",
+  "company": "Mufg Pension & Market Services",
+  "location": "Mumbai",
+  "city": "Mumbai",
+  "exp": "10-15 Yrs",
+  "salary": "",
+  "posted": "1 Day Ago",
+  "url": "https://www.naukri.com/job-listings-project-delivery-manager-mufg-pension-market-services-mumbai-10-to-15-years-301126502111",
+  "score": 63,
+  "family": "Delivery Manager",
+  "why": "Delivery Manager role at a BFSI GCC; 10-15 Yrs fits your 14 years; BFSI domain like your CBA and JPMorgan work.",
+  "flags": [
+   "+BFSI",
+   "Outside first-preference cities",
+   "Pay not disclosed"
+  ],
+  "gcc": true,
+  "sector": "BFSI",
+  "first_seen": "2026-12-01",
+  "jd_points": [
+   "Experience working within structured project environments,applying established methodologies and best practices to achieve project outcomes",
+   "Proficient in Microsoft Office applications,including Word,Excel,PowerPoint,SharePoint,and project management tools,with the ability to effectively utilise technology to support project delivery",
+   "Experience & Personal Attributes Experience"
+  ],
+  "jd_status": "ok",
+  "themes": []
+ },
+ {
+  "id": "nk-301126910668",
+  "source": "Naukri",
+  "title": "Security Delivery Lead",
+  "company": "Accenture",
+  "location": "Gurugram",
+  "city": "Delhi NCR",
+  "exp": "12-17 Yrs",
+  "salary": "",
+  "posted": "1 Day Ago",
+  "url": "https://www.naukri.com/job-listings-security-delivery-lead-accenture-solutions-pvt-ltd-gurugram-12-to-17-years-301126910668",
+  "score": 63,
+  "family": "Delivery Manager",
+  "why": "Delivery Manager role; 12-17 Yrs fits your 14 years; overlaps on agile.",
+  "flags": [
+   "Pay not disclosed"
+  ],
+  "gcc": false,
+  "sector": "",
+  "first_seen": "2026-12-01",
+  "jd_points": [
+   "Project Role : Security Delivery Lead Project Role Description : Leads the implementation and delivery of Security Services projects, leveraging our global delivery capability (method, tools, training, assets)",
+   "Work on Oracle RMC - AAC, AFC, FRC as required.Roles & Responsibilities:Manage a team of Cloud Security Administrators, ensuring they have the resources, training, and support needed to excel",
+   "Partner with key stakeholders across the organization to understand and address security risks and compliance requirements",
+   "Drive continuous improvement of the security program through regular audits, assessments, and risk management practices",
+   "Professional & Technical Skills:Must Have Skills:Proficiency in Oracle Security in FIN / HCM / SCM",
+   "Proficiency in Segregation of Duties (SOD) and custom role creation, maintenance Familiarity with identity governance processes, role management, and security protocols is essential",
+   "Additional Information: The candidate should have a minimum of 7 years of experience in Oracle Security & RMC"
+  ],
+  "jd_status": "ok",
+  "themes": [
+   "risk",
+   "stakeholders",
+   "cloud",
+   "security",
+   "people",
+   "transformation",
+   "resourcing"
+  ]
+ },
+ {
   "id": "li-4495929181",
   "source": "LinkedIn",
   "title": "Delivery Manager - Data & AI Analytics",
@@ -23,10 +528,25 @@
   "sector": "",
   "first_seen": "2026-11-30",
   "jd_tries": 1,
-  "jd_status": "unavailable",
+  "jd_status": "ok",
   "themes": [
+   "risk",
+   "release",
    "ai",
-   "data"
+   "data",
+   "cloud",
+   "security",
+   "transformation",
+   "resourcing"
+  ],
+  "jd_points": [
+   "Oversee planning, delivery, and governance of initiatives involving cloud migration, data engineering, analytics, and platform modernization",
+   "Guide teams on cloud-native architectures, data pipelines, security, and best practices across AWS/Azure/GCP",
+   "Ensure robust delivery frameworks for data ingestion, transformation, lineage, quality, and operationalization",
+   "Serve as the primary point of contact for clients, leadership, and practice teams to ensure alignment and transparency",
+   "Drive delivery governance, risk management, forecasting, and issue resolution to ensure successful outcomes",
+   "18+ years of experience in Cloud, Data Engineering, Analytics, or similar domains, with a proven track record delivering large-scale, complex programs",
+   "Strong understanding of cloud services (AWS/Azure/GCP), data pipelines, warehousing, governance, DevOps, and modern architecture patterns"
   ]
  },
  {
@@ -136,9 +656,23 @@
   "sector": "BFSI",
   "first_seen": "2026-11-29",
   "jd_tries": 1,
-  "jd_status": "unavailable",
+  "jd_status": "ok",
   "themes": [
-   "scrum"
+   "safe",
+   "scrum",
+   "stakeholders",
+   "planning",
+   "release",
+   "transformation"
+  ],
+  "jd_points": [
+   "Manages process improvement initiatives from inception through implementation ensuring deadlines are met. Defines scope and requirements, establishes timeline, and ensures timely completion of deliverables",
+   "Applies change management methodologies, communication planning, organizational readiness assessments, and stakeholder analyses to ensure smooth adoption of new processes",
+   "Influences, coaches, and develops senior leaders in the effective use of agility, mindset, culture, processes, and tools to improve efficiency and value delivery",
+   "Leads, influences, coaches, and develops a group of coaches to deliver defined capability uplift priorities",
+   "Good to have skills include process mapping, stakeholder analysis, change enablement, communication planning, data-driven decision making, and familiarity with enterprise tools for documentation and collaboration.…",
+   "Preferred certifications include Lean Six Sigma (Green Belt or above), Prosci Change Management, Agile or Scrum certifications",
+   "Advanced SAFe or scaled Agile certifications, such as SPC, RTE, LPM, or ICAgile Lean Portfolio Management (ICP-LPM)"
   ]
  },
  {
