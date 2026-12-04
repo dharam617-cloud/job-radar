@@ -1,5 +1,303 @@
 [
  {
+  "id": "li-4498225445",
+  "source": "LinkedIn",
+  "title": "Director Data Analytics Delivery & AI - VCA X",
+  "company": "Visa",
+  "location": "Bengaluru, Karnataka, India",
+  "city": "Bengaluru",
+  "exp": "",
+  "salary": "",
+  "posted": "8 hours ago",
+  "url": "https://www.linkedin.com/jobs/view/4498225445",
+  "score": 79,
+  "family": "AI/Data Program",
+  "why": "AI/Data Program role at a BFSI GCC; BFSI domain like your CBA and JPMorgan work; overlaps on data, analytics.",
+  "flags": [
+   "Experience not stated",
+   "+AI",
+   "+BFSI",
+   "Pay not disclosed",
+   "JD not read yet"
+  ],
+  "gcc": true,
+  "sector": "BFSI",
+  "first_seen": "2026-12-04",
+  "jd_tries": 1,
+  "jd_status": "unavailable",
+  "themes": [
+   "ai",
+   "data"
+  ]
+ },
+ {
+  "id": "nk-031226935693",
+  "source": "Naukri",
+  "title": "Senior Scrum Master",
+  "company": "Altimetrik",
+  "location": "Bengaluru",
+  "city": "Bengaluru",
+  "exp": "10-15 Yrs",
+  "salary": "",
+  "posted": "1 Day Ago",
+  "url": "https://www.naukri.com/job-listings-senior-scrum-master-altimetrik-india-pvt-ltd-bengaluru-10-to-15-years-031226935693",
+  "score": 77,
+  "family": "Scrum Master",
+  "why": "Scrum Master role; 10-15 Yrs fits your 14 years; overlaps on scrum, agile, Jira, AI.",
+  "flags": [
+   "+AI",
+   "Pay not disclosed"
+  ],
+  "gcc": false,
+  "sector": "",
+  "first_seen": "2026-12-04",
+  "jd_points": [],
+  "jd_status": "thin",
+  "themes": [
+   "scrum",
+   "ai",
+   "security"
+  ]
+ },
+ {
+  "id": "li-4495722160",
+  "source": "LinkedIn",
+  "title": "Senior Technical Program Manager, Data Science",
+  "company": "Mastercard",
+  "location": "Pune Division, Maharashtra, India",
+  "city": "Pune",
+  "exp": "",
+  "salary": "",
+  "posted": "8 hours ago",
+  "url": "https://www.linkedin.com/jobs/view/4495722160",
+  "score": 67,
+  "family": "Technical Program Manager",
+  "why": "Technical Program Manager role at a BFSI GCC; BFSI domain like your CBA and JPMorgan work; overlaps on data.",
+  "flags": [
+   "Experience not stated",
+   "+Data",
+   "+BFSI",
+   "Outside first-preference cities",
+   "Pay not disclosed",
+   "JD not read yet"
+  ],
+  "gcc": true,
+  "sector": "BFSI",
+  "first_seen": "2026-12-04",
+  "jd_tries": 1,
+  "jd_status": "unavailable",
+  "themes": []
+ },
+ {
+  "id": "li-4498128002",
+  "source": "LinkedIn",
+  "title": "Agentic AI Leader- Delivery",
+  "company": "Capgemini",
+  "location": "Bengaluru, Karnataka, India",
+  "city": "Bengaluru",
+  "exp": "",
+  "salary": "",
+  "posted": "20 hours ago",
+  "url": "https://www.linkedin.com/jobs/view/4498128002",
+  "score": 65,
+  "family": "AI/Data Program",
+  "why": "AI/Data Program role; overlaps on agentic, AI.",
+  "flags": [
+   "Experience not stated",
+   "+AI",
+   "Pay not disclosed",
+   "JD not read yet"
+  ],
+  "gcc": false,
+  "sector": "",
+  "first_seen": "2026-12-04",
+  "jd_tries": 1,
+  "jd_status": "unavailable",
+  "themes": [
+   "ai"
+  ]
+ },
+ {
+  "id": "li-4495498699",
+  "source": "LinkedIn",
+  "title": "Senior Programme Management Lead, Data & Analytics - VOIS",
+  "company": "VOIS",
+  "location": "Pune Division, Maharashtra, India",
+  "city": "Pune",
+  "exp": "",
+  "salary": "",
+  "posted": "10 hours ago",
+  "url": "https://www.linkedin.com/jobs/view/4495498699",
+  "score": 63,
+  "family": "AI/Data Program",
+  "why": "AI/Data Program role at a Technology GCC; overlaps on data, analytics.",
+  "flags": [
+   "Experience not stated",
+   "+Data",
+   "Outside first-preference cities",
+   "Pay not disclosed",
+   "JD not read yet"
+  ],
+  "gcc": true,
+  "sector": "Technology",
+  "first_seen": "2026-12-04",
+  "themes": [
+   "ai",
+   "data"
+  ]
+ },
+ {
+  "id": "nk-031226502550",
+  "source": "Naukri",
+  "title": "PROJECT MANAGER - Program Management",
+  "company": "Happiest Minds Technologies",
+  "location": "Bengaluru",
+  "city": "Bengaluru",
+  "exp": "10-15 Yrs",
+  "salary": "",
+  "posted": "1 Day Ago",
+  "url": "https://www.naukri.com/job-listings-project-manager-program-management-happiest-minds-technologies-pvt-ltd-bengaluru-10-to-15-years-031226502550",
+  "score": 63,
+  "family": "Program Manager",
+  "why": "Program Manager role; 10-15 Yrs fits your 14 years; overlaps on data, AI.",
+  "flags": [
+   "+AI",
+   "Pay not disclosed"
+  ],
+  "gcc": false,
+  "sector": "",
+  "first_seen": "2026-12-04",
+  "jd_points": [
+   "Integrated project plan Own milestones, critical path, dependencies, resources and delivery dates",
+   "Action management Drive actions to closure , with clear owner, due date and escalation for overdue items",
+   "Cross-team coordination Lead Product, Engineering, Data/AI, Business, vendors and other workstreams against one integrated plan",
+   "Risk issue management Own RAID management and proactively resolve or escalate risks before they impact milestones",
+   "Decision management Drive decisions to closure, document them, and escalate when decision latency threatens delivery",
+   "Status reporting Provide a concise RAG view covering milestones, risks, dependencies, decisions, budget/resources and next steps",
+   "Change control Ensure scope/timeline changes have documented impact, ownership and approval rather than silently altering delivery commitments"
+  ],
+  "jd_status": "ok",
+  "themes": [
+   "risk",
+   "stakeholders",
+   "planning",
+   "ai",
+   "security",
+   "resourcing"
+  ]
+ },
+ {
+  "id": "li-4497306951",
+  "source": "LinkedIn",
+  "title": "Delivery Manager - Retail & Data",
+  "company": "Happiest Minds Technologies",
+  "location": "Bengaluru, Karnataka, India",
+  "city": "Bengaluru",
+  "exp": "",
+  "salary": "",
+  "posted": "9 hours ago",
+  "url": "https://www.linkedin.com/jobs/view/4497306951",
+  "score": 61,
+  "family": "AI/Data Program",
+  "why": "AI/Data Program role; overlaps on data.",
+  "flags": [
+   "Experience not stated",
+   "+Data",
+   "Pay not disclosed",
+   "JD not read yet"
+  ],
+  "gcc": false,
+  "sector": "",
+  "first_seen": "2026-12-04",
+  "themes": [
+   "ai"
+  ]
+ },
+ {
+  "id": "li-4482474898",
+  "source": "LinkedIn",
+  "title": "Project & Service Portfolio Expert, R&D Digital, Data & IT",
+  "company": "Merck Healthcare",
+  "location": "Bengaluru, Karnataka, India",
+  "city": "Bengaluru",
+  "exp": "",
+  "salary": "",
+  "posted": "11 hours ago",
+  "url": "https://www.linkedin.com/jobs/view/4482474898",
+  "score": 61,
+  "family": "AI/Data Program",
+  "why": "AI/Data Program role at a Healthcare & Pharma GCC; overlaps on data.",
+  "flags": [
+   "Experience not stated",
+   "+Data",
+   "Pay not disclosed",
+   "JD not read yet"
+  ],
+  "gcc": true,
+  "sector": "Healthcare & Pharma",
+  "first_seen": "2026-12-04",
+  "themes": [
+   "planning",
+   "ai"
+  ]
+ },
+ {
+  "id": "li-4449023342",
+  "source": "LinkedIn",
+  "title": "Senior Program Officer/ Program Officer- AI Expert",
+  "company": "PATH",
+  "location": "Greater Delhi Area",
+  "city": "Delhi NCR",
+  "exp": "",
+  "salary": "",
+  "posted": "14 hours ago",
+  "url": "https://www.linkedin.com/jobs/view/4449023342",
+  "score": 61,
+  "family": "AI/Data Program",
+  "why": "AI/Data Program role; overlaps on AI.",
+  "flags": [
+   "Experience not stated",
+   "+AI",
+   "Pay not disclosed",
+   "JD not read yet"
+  ],
+  "gcc": false,
+  "sector": "",
+  "first_seen": "2026-12-04",
+  "themes": [
+   "ai"
+  ]
+ },
+ {
+  "id": "li-4497115305",
+  "source": "LinkedIn",
+  "title": "Service Delivery Head - Global People Analytics and Transformation",
+  "company": "Three Across",
+  "location": "Noida, Uttar Pradesh, India",
+  "city": "Delhi NCR",
+  "exp": "",
+  "salary": "",
+  "posted": "21 hours ago",
+  "url": "https://www.linkedin.com/jobs/view/4497115305",
+  "score": 61,
+  "family": "AI/Data Program",
+  "why": "AI/Data Program role; overlaps on analytics.",
+  "flags": [
+   "Experience not stated",
+   "+Data",
+   "Pay not disclosed",
+   "JD not read yet"
+  ],
+  "gcc": false,
+  "sector": "",
+  "first_seen": "2026-12-04",
+  "themes": [
+   "ai",
+   "data",
+   "transformation"
+  ]
+ },
+ {
   "id": "li-4497630551",
   "source": "LinkedIn",
   "title": "Manager, Solution Delivery & Enablement: Data, AI & Automation Engineering",
@@ -16,8 +314,8 @@
   "flags": [
    "+SAFe",
    "+AI",
-   "Outside first-preference cities",
-   "Pay not disclosed"
+   "Pay not disclosed",
+   "Outside first-preference cities"
   ],
   "gcc": true,
   "sector": "Manufacturing & Engineering",
@@ -104,8 +402,8 @@
   "why": "Scrum Master role at a BFSI GCC; asks 13+ yrs, in line with your 14; BFSI domain like your CBA and JPMorgan work; overlaps on scrum, agile, Jira.",
   "flags": [
    "+BFSI",
-   "Outside first-preference cities",
-   "Pay not disclosed"
+   "Pay not disclosed",
+   "Outside first-preference cities"
   ],
   "gcc": true,
   "sector": "BFSI",
@@ -232,8 +530,8 @@
    "+SAFe",
    "+Data",
    "+BFSI",
-   "Outside first-preference cities",
-   "Pay not disclosed"
+   "Pay not disclosed",
+   "Outside first-preference cities"
   ],
   "gcc": true,
   "sector": "BFSI",

@@ -1,5 +1,32 @@
 [
  {
+  "at": "2026-12-04T07:57:56+05:30",
+  "sources": {
+   "LinkedIn": {
+    "ok": true,
+    "fetched": 432,
+    "error": "rate-limited by LinkedIn"
+   },
+   "Naukri": {
+    "ok": true,
+    "fetched": 59,
+    "error": null,
+    "diag": "home 200 'Jobs - Recruitment - Job Search - Employ'"
+   }
+  },
+  "scanned": 491,
+  "added": 10,
+  "not_gcc_dropped": 6,
+  "not_gcc_top": [
+   "Happiest Minds Technologies",
+   "Capgemini",
+   "PATH",
+   "Three Across",
+   "Altimetrik"
+  ],
+  "jd_backfilled": 0
+ },
+ {
   "at": "2026-12-03T04:43:52+05:30",
   "sources": {
    "LinkedIn": {
@@ -1436,23 +1463,5 @@
    "Infovision Labs",
    "Persistent"
   ]
- },
- {
-  "at": "2026-11-03T12:19:18+05:30",
-  "sources": {
-   "LinkedIn": {
-    "ok": true,
-    "fetched": 200,
-    "error": null
-   },
-   "Naukri": {
-    "ok": true,
-    "fetched": 65,
-    "error": null,
-    "diag": "home 200 'Jobs - Recruitment - Job Search - Employ'"
-   }
-  },
-  "scanned": 265,
-  "added": 3
  }
 ]
