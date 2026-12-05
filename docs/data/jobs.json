@@ -1,5 +1,227 @@
 [
  {
+  "id": "nk-041226021644",
+  "source": "Naukri",
+  "title": "Technical Program Manager",
+  "company": "Bounteous",
+  "location": "Hybrid - Gurugram",
+  "city": "Delhi NCR",
+  "exp": "12-20 Yrs",
+  "salary": "",
+  "posted": "1 Day Ago",
+  "url": "https://www.naukri.com/job-listings-technical-program-manager-bounteous-gurugram-12-to-20-years-041226021644",
+  "score": 97,
+  "family": "Technical Program Manager",
+  "why": "Technical Program Manager role; 12-20 Yrs fits your 14 years; BFSI domain like your CBA and JPMorgan work; overlaps on SAFe, scrum, agile, data, AI.",
+  "flags": [
+   "+SAFe",
+   "+AI",
+   "+BFSI",
+   "Pay not disclosed"
+  ],
+  "gcc": false,
+  "sector": "",
+  "first_seen": "2026-12-05",
+  "jd_points": [
+   "Role overview We are hiring a Technical Program Manager with 12+ years of experience to lead complex, cross-functional technology programs from strategy through delivery",
+   "You will align engineering, product and business leaders, manage risk and dependencies, and deliver measurable outcomes",
+   "Program leadership: Own end-to-end delivery of large, multi-team programs, including scope, roadmap, milestones, budget and release plans",
+   "Strategy alignment: Translate business goals into program charters, OKRs and prioritized roadmaps with product and engineering leaders",
+   "Release and operations: Drive launch readiness, change management, incident follow-ups and compliance requirements with engineering, security and operations",
+   "Mentorship: Coach program and project managers and raise program management maturity across the organization",
+   "Preferred qualifications Certifications such as PMP, PgMP, SAFe or cloud certifications"
+  ],
+  "jd_status": "ok",
+  "themes": [
+   "safe",
+   "scrum",
+   "risk",
+   "metrics",
+   "planning",
+   "release",
+   "cloud",
+   "security",
+   "people",
+   "transformation",
+   "resourcing"
+  ]
+ },
+ {
+  "id": "nk-041226501339",
+  "source": "Naukri",
+  "title": "Scrum Master",
+  "company": "Bahwan CyberTek",
+  "location": "Hyderabad, Chennai, Bengaluru",
+  "city": "Bengaluru",
+  "exp": "9-15 Yrs",
+  "salary": "",
+  "posted": "1 Day Ago",
+  "url": "https://www.naukri.com/job-listings-scrum-master-bahwan-cybertek-hyderabad-chennai-bengaluru-9-to-15-years-041226501339",
+  "score": 73,
+  "family": "Scrum Master",
+  "why": "Scrum Master role; 9-15 Yrs fits your 14 years; overlaps on SAFe, scrum, agile.",
+  "flags": [
+   "+SAFe",
+   "Pay not disclosed"
+  ],
+  "gcc": false,
+  "sector": "",
+  "first_seen": "2026-12-05",
+  "jd_points": [
+   "SAFe Agile, Scrum Framework, PI Planning, Scrum of Scrums, ART Sync, Agile Delivery, Backlog Management, Stakeholder Management, Agile Metrics, Risk Dependency Management",
+   "Lean Agile, Continuous Improvement, Capacity Planning, Team Coaching, Servant Leadership, Flow Metrics, Retrospectives, Change Management, Communication Collaboration",
+   "Qualification: Knowledge of Lean-Agile principles, flow metrics, and continuous improvement methodologies",
+   "Identify and remove blockers that may impact delivery timelines or business outcomes",
+   "Foster alignment and effective communication across teams and stakeholders",
+   "Manage and communicate dependencies to stakeholders and leadership",
+   "Support and coordinate activities within the Agile Release Train (ART)"
+  ],
+  "jd_status": "ok",
+  "themes": [
+   "safe",
+   "scrum",
+   "risk",
+   "stakeholders",
+   "metrics",
+   "planning",
+   "release",
+   "transformation",
+   "resourcing"
+  ]
+ },
+ {
+  "id": "nk-041226026273",
+  "source": "Naukri",
+  "title": "Technical Program Manager _AI governance_US HealthCare",
+  "company": "Tanisha Systems",
+  "location": "Hybrid - Pune, Bengaluru, Delhi / NCR",
+  "city": "Bengaluru",
+  "exp": "11-15 Yrs",
+  "salary": "",
+  "posted": "1 Day Ago",
+  "url": "https://www.naukri.com/job-listings-technical-program-manager-ai-governance-us-healthcare-tanisha-systems-pune-bengaluru-delhi-ncr-11-to-15-years-041226026273",
+  "score": 69,
+  "family": "Technical Program Manager",
+  "why": "Technical Program Manager role; 11-15 Yrs fits your 14 years; overlaps on data, machine learning.",
+  "flags": [
+   "+AI",
+   "Pay not disclosed"
+  ],
+  "gcc": false,
+  "sector": "",
+  "first_seen": "2026-12-05",
+  "jd_points": [
+   "Provide clear executive-level reporting on program status,governance pipeline health,metrics,risks,trends,and escalations while ensuring compliance with enterprise AI governance and delivery standards",
+   "Healthcare,payer,or clinical decision support domain experience is strongly preferred",
+   "Background in delivering enterprise AI solutions for external customers at scale"
+  ],
+  "jd_status": "ok",
+  "themes": [
+   "risk",
+   "stakeholders",
+   "metrics",
+   "ai",
+   "security"
+  ]
+ },
+ {
+  "id": "li-4497512684",
+  "source": "LinkedIn",
+  "title": "Global IT Delivery Director - GenAI Platform Capabilities",
+  "company": "Boston Consulting Group (BCG)",
+  "location": "Gurgaon, Haryana, India",
+  "city": "Delhi NCR",
+  "exp": "",
+  "salary": "",
+  "posted": "21 hours ago",
+  "url": "https://www.linkedin.com/jobs/view/4497512684",
+  "score": 61,
+  "family": "AI/Data Program",
+  "why": "AI/Data Program role at a Professional services (captive) GCC; overlaps on GenAI.",
+  "flags": [
+   "Experience not stated",
+   "+AI",
+   "Pay not disclosed",
+   "JD not read yet"
+  ],
+  "gcc": true,
+  "sector": "Professional services (captive)",
+  "first_seen": "2026-12-05",
+  "themes": [
+   "ai",
+   "cloud"
+  ]
+ },
+ {
+  "id": "nk-041226503028",
+  "source": "Naukri",
+  "title": "Project Manager",
+  "company": "SS Buildtech Ventures",
+  "location": "New Delhi",
+  "city": "Delhi NCR",
+  "exp": "11-16 Yrs",
+  "salary": "",
+  "posted": "1 Day Ago",
+  "url": "https://www.naukri.com/job-listings-project-manager-ss-buildtech-ventures-new-delhi-11-to-16-years-041226503028",
+  "score": 61,
+  "family": "Project Manager",
+  "why": "Project Manager role; 11-16 Yrs fits your 14 years; BFSI domain like your CBA and JPMorgan work; overlaps on SAFe.",
+  "flags": [
+   "+SAFe",
+   "+BFSI",
+   "Pay not disclosed"
+  ],
+  "gcc": false,
+  "sector": "",
+  "first_seen": "2026-12-05",
+  "jd_points": [
+   "Build and maintain strong relationships with Axis Bank branch sellers to increase sales revenue",
+   "Provide training and coaching to sales team members to enhance their skills and performance",
+   "Monitor and report on sales performance metrics to senior management"
+  ],
+  "jd_status": "ok",
+  "themes": [
+   "scrum",
+   "metrics",
+   "bfsi"
+  ]
+ },
+ {
+  "id": "nk-041226501546",
+  "source": "Naukri",
+  "title": "Technical Program Manager",
+  "company": "Capco",
+  "location": "Bengaluru",
+  "city": "Bengaluru",
+  "exp": "10-15 Yrs",
+  "salary": "",
+  "posted": "1 Day Ago",
+  "url": "https://www.naukri.com/job-listings-technical-program-manager-capco-technologies-pvt-ltd-bengaluru-10-to-15-years-041226501546",
+  "score": 61,
+  "family": "Technical Program Manager",
+  "why": "Technical Program Manager role; 10-15 Yrs fits your 14 years; overlaps on SAFe, AWS.",
+  "flags": [
+   "+SAFe",
+   "Pay not disclosed",
+   "PMP required"
+  ],
+  "gcc": false,
+  "sector": "",
+  "first_seen": "2026-12-05",
+  "jd_points": [
+   "Experience managing technology portfolios worth multi-million-dollar budgets",
+   "Strong background in pre-sales,solution consulting,and strategic account management",
+   "Certifications such as PMP,SAFe,AWS,Azure,or Cloud certifications Required Skills"
+  ],
+  "jd_status": "ok",
+  "themes": [
+   "safe",
+   "planning",
+   "cloud",
+   "resourcing"
+  ]
+ },
+ {
   "id": "li-4498225445",
   "source": "LinkedIn",
   "title": "Director Data Analytics Delivery & AI - VCA X",
@@ -77,9 +299,9 @@
    "Experience not stated",
    "+Data",
    "+BFSI",
-   "Outside first-preference cities",
    "Pay not disclosed",
-   "JD not read yet"
+   "JD not read yet",
+   "Outside first-preference cities"
   ],
   "gcc": true,
   "sector": "BFSI",
@@ -134,9 +356,9 @@
   "flags": [
    "Experience not stated",
    "+Data",
-   "Outside first-preference cities",
    "Pay not disclosed",
-   "JD not read yet"
+   "JD not read yet",
+   "Outside first-preference cities"
   ],
   "gcc": true,
   "sector": "Technology",
