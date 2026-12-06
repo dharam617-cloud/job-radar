@@ -1,5 +1,121 @@
 [
  {
+  "id": "nk-051226013874",
+  "source": "Naukri",
+  "title": "AI Project Manager / Program Manager - PAN India",
+  "company": "Capgemini",
+  "location": "Hybrid - Hyderabad, Bengaluru, Delhi / NCR",
+  "city": "Bengaluru",
+  "exp": "12-16 Yrs",
+  "salary": "",
+  "posted": "1 Day Ago",
+  "url": "https://www.naukri.com/job-listings-ai-project-manager-program-manager-pan-india-capgemini-hyderabad-bengaluru-delhi-ncr-12-to-16-years-051226013874",
+  "score": 86,
+  "family": "AI/Data Program",
+  "why": "AI/Data Program role; 12-16 Yrs fits your 14 years; overlaps on scrum, agile, generative, agentic.",
+  "flags": [
+   "+AI",
+   "Pay not disclosed"
+  ],
+  "gcc": false,
+  "sector": "",
+  "first_seen": "2026-12-06",
+  "jd_points": [
+   "Required Skills: . 12+ years of Project / Program Management experience Preferred Skills",
+   "Semantic Kernel,LangChain,LangGraph,AutoGen AI Project Manager (Microsoft AI Ecosystem)",
+   "We are looking for an experienced AI Project Manager with 12+ years of experience to lead the delivery of Generative AI and Agentic AI initiatives Agile / Scrum project delivery experience"
+  ],
+  "jd_status": "ok",
+  "themes": [
+   "scrum",
+   "ai"
+  ]
+ },
+ {
+  "id": "li-4498924723",
+  "source": "LinkedIn",
+  "title": "Scrum Master",
+  "company": "Aon",
+  "location": "Bengaluru, Karnataka, India",
+  "city": "Bengaluru",
+  "exp": "",
+  "salary": "",
+  "posted": "8 hours ago",
+  "url": "https://www.linkedin.com/jobs/view/4498924723",
+  "score": 66,
+  "family": "Scrum Master",
+  "why": "Scrum Master role at a BFSI GCC; BFSI domain like your CBA and JPMorgan work; overlaps on scrum.",
+  "flags": [
+   "Experience not stated",
+   "+BFSI",
+   "Pay not disclosed",
+   "JD not read yet"
+  ],
+  "gcc": true,
+  "sector": "BFSI",
+  "first_seen": "2026-12-06",
+  "jd_tries": 1,
+  "jd_status": "unavailable",
+  "themes": [
+   "scrum"
+  ]
+ },
+ {
+  "id": "li-4455932563",
+  "source": "LinkedIn",
+  "title": "Senior Program Manager, Last Mile Analytics and Quality",
+  "company": "Amazon",
+  "location": "Bengaluru, Karnataka, India",
+  "city": "Bengaluru",
+  "exp": "",
+  "salary": "",
+  "posted": "20 hours ago",
+  "url": "https://www.linkedin.com/jobs/view/4455932563",
+  "score": 61,
+  "family": "AI/Data Program",
+  "why": "AI/Data Program role at a Technology GCC; overlaps on analytics.",
+  "flags": [
+   "Experience not stated",
+   "+Data",
+   "Pay not disclosed",
+   "JD not read yet"
+  ],
+  "gcc": true,
+  "sector": "Technology",
+  "first_seen": "2026-12-06",
+  "themes": [
+   "ai",
+   "data"
+  ]
+ },
+ {
+  "id": "li-4455797901",
+  "source": "LinkedIn",
+  "title": "Sr. Delivery Consultant-AI/ML, ProServe",
+  "company": "Amazon Web Services (AWS)",
+  "location": "Gurugram, Haryana, India",
+  "city": "Delhi NCR",
+  "exp": "",
+  "salary": "",
+  "posted": "19 hours ago",
+  "url": "https://www.linkedin.com/jobs/view/4455797901",
+  "score": 61,
+  "family": "AI/Data Program",
+  "why": "AI/Data Program role at a Technology GCC; overlaps on AI.",
+  "flags": [
+   "Experience not stated",
+   "+AI",
+   "Pay not disclosed",
+   "JD not read yet"
+  ],
+  "gcc": true,
+  "sector": "Technology",
+  "first_seen": "2026-12-06",
+  "themes": [
+   "ai"
+  ]
+ },
+ {
   "id": "nk-041226021644",
   "source": "Naukri",
   "title": "Technical Program Manager",

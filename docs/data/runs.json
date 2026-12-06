@@ -1,5 +1,28 @@
 [
  {
+  "at": "2026-12-06T14:50:29+05:30",
+  "sources": {
+   "LinkedIn": {
+    "ok": true,
+    "fetched": 292,
+    "error": "rate-limited by LinkedIn"
+   },
+   "Naukri": {
+    "ok": true,
+    "fetched": 15,
+    "error": null,
+    "diag": "home 200 'Jobs - Recruitment - Job Search - Employ'"
+   }
+  },
+  "scanned": 307,
+  "added": 4,
+  "not_gcc_dropped": 1,
+  "not_gcc_top": [
+   "Capgemini"
+  ],
+  "jd_backfilled": 0
+ },
+ {
   "at": "2026-12-05T15:09:47+05:30",
   "sources": {
    "LinkedIn": {
@@ -1433,29 +1456,5 @@
    "ANSR"
   ],
   "jd_backfilled": 75
- },
- {
-  "at": "2026-11-03T21:39:23+05:30",
-  "sources": {
-   "LinkedIn": {
-    "ok": true,
-    "fetched": 431,
-    "error": null
-   },
-   "Naukri": {
-    "ok": true,
-    "fetched": 137,
-    "error": null,
-    "diag": "home 200 'Jobs - Recruitment - Job Search - Employ'"
-   }
-  },
-  "scanned": 568,
-  "added": 3,
-  "not_gcc_dropped": 3,
-  "not_gcc_top": [
-   "Synechron",
-   "Persistent",
-   "Epam Systems"
-  ]
  }
 ]
