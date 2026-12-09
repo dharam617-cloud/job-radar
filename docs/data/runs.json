@@ -1,5 +1,31 @@
 [
  {
+  "at": "2026-12-09T18:55:36+05:30",
+  "sources": {
+   "LinkedIn": {
+    "ok": true,
+    "fetched": 338,
+    "error": "rate-limited by LinkedIn"
+   },
+   "Naukri": {
+    "ok": true,
+    "fetched": 142,
+    "error": null,
+    "diag": "home 200 'Jobs - Recruitment - Job Search - Employ'"
+   }
+  },
+  "scanned": 480,
+  "added": 6,
+  "not_gcc_dropped": 4,
+  "not_gcc_top": [
+   "Finastra",
+   "Dentsu Webchutney",
+   "Talent Collective (india)",
+   "Evergent Technologies"
+  ],
+  "jd_backfilled": 0
+ },
+ {
   "at": "2026-12-08T17:45:20+05:30",
   "sources": {
    "LinkedIn": {
@@ -1438,29 +1464,6 @@
    "Synamedia",
    "Hexaware Technologies",
    "Vitelglobal Communications"
-  ],
-  "jd_backfilled": 0
- },
- {
-  "at": "2026-11-04T13:23:43+05:30",
-  "sources": {
-   "LinkedIn": {
-    "ok": true,
-    "fetched": 411,
-    "error": null
-   },
-   "Naukri": {
-    "ok": true,
-    "fetched": 93,
-    "error": null,
-    "diag": "home 200 'Jobs - Recruitment - Job Search - Employ'"
-   }
-  },
-  "scanned": 504,
-  "added": 1,
-  "not_gcc_dropped": 1,
-  "not_gcc_top": [
-   "Nimaya Foundation"
   ],
   "jd_backfilled": 0
  }

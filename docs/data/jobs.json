@@ -1,5 +1,204 @@
 [
  {
+  "id": "nk-091226501868",
+  "source": "Naukri",
+  "title": "Project Manager",
+  "company": "Dentsu Webchutney",
+  "location": "New Delhi, Pune, Bengaluru",
+  "city": "Bengaluru",
+  "exp": "10-15 Yrs",
+  "salary": "",
+  "posted": "Just Now",
+  "url": "https://www.naukri.com/job-listings-project-manager-dentsu-inc-new-delhi-pune-bengaluru-10-to-15-years-091226501868",
+  "score": 77,
+  "family": "Project Manager",
+  "why": "Project Manager role; 10-15 Yrs fits your 14 years; overlaps on scrum, agile, Jira, data, GenAI.",
+  "flags": [
+   "+AI",
+   "Pay not disclosed"
+  ],
+  "gcc": false,
+  "sector": "",
+  "first_seen": "2026-12-09",
+  "jd_points": [
+   "The ideal candidate combines strong project management expertise with Agile delivery leadership and has a proven track record of managing executive stakeholders, navigating ambiguity, driving alignment, and ensuring…",
+   "AI Digital Product Delivery Lead end-to-end delivery of AI, Generative AI, data, automation, and digital product initiatives from conception through production deployment",
+   "Drive program governance with clear status reporting, decision tracking, and escalation management",
+   "Facilitate sprint planning, stand-ups, reviews, retrospectives, and release planning sessions",
+   "Track and report project health through KPIs, delivery metrics, velocity, budget tracking, and milestone achievement",
+   "Minimum 5+ years leading Agile teams as Project Manager, Program Manager, Scrum Master, or Delivery Lead",
+   "Hands-on experience with Jira, Confluence, Microsoft Project, Azure DevOps, and project governance tools"
+  ],
+  "jd_status": "ok",
+  "themes": [
+   "scrum",
+   "risk",
+   "stakeholders",
+   "metrics",
+   "planning",
+   "release",
+   "ai",
+   "cloud",
+   "resourcing",
+   "tools"
+  ]
+ },
+ {
+  "id": "nk-091226027195",
+  "source": "Naukri",
+  "title": "Technical Program Manager",
+  "company": "Talent Collective (india)",
+  "location": "Bengaluru(Whitefield)",
+  "city": "Bengaluru",
+  "exp": "12-15 Yrs",
+  "salary": "",
+  "posted": "Few Hours Ago",
+  "url": "https://www.naukri.com/job-listings-technical-program-manager-talent-collective-india-bengaluru-12-to-15-years-091226027195",
+  "score": 73,
+  "family": "Technical Program Manager",
+  "why": "Technical Program Manager role; 12-15 Yrs fits your 14 years; overlaps on Jira, Confluence, data, AI.",
+  "flags": [
+   "+AI",
+   "Pay not disclosed"
+  ],
+  "gcc": false,
+  "sector": "",
+  "first_seen": "2026-12-09",
+  "jd_points": [
+   "Proactively identify and manage technical, schedule, resource, quality and external-partner risks; develop mitigation and recovery plans and drive issues through to resolution",
+   "Coordinate external partners, including foundries, IP vendors, EDA providers, packaging and test partners (OSATs), tracking commitments, deliverables, dependencies and escalations",
+   "Manage scope, change requests, assumptions and program dependencies; assess the impact of changes on schedule, cost, resources and technical deliverables",
+   "Establish program dashboards, KPIs, action trackers and decision logs; provide concise, data-driven updates to engineering leadership and other stakeholders",
+   "Strong program planning, prioritisation, issue resolution, change control, resource planning and stakeholder management capabilities",
+   "Excellent written and verbal communication skills, including the ability to communicate program health, risks, decisions and recovery actions clearly to technical and senior leadership",
+   "Experience using dashboards and reporting tools (for example, Excel or Power BI) to track milestones, risks, actions, resource loading and program health"
+  ],
+  "jd_status": "ok",
+  "themes": [
+   "risk",
+   "stakeholders",
+   "metrics",
+   "planning",
+   "security",
+   "resourcing"
+  ]
+ },
+ {
+  "id": "nk-091226502678",
+  "source": "Naukri",
+  "title": "Lead Project Manager",
+  "company": "Finastra",
+  "location": "Bengaluru",
+  "city": "Bengaluru",
+  "exp": "10-15 Yrs",
+  "salary": "",
+  "posted": "Just Now",
+  "url": "https://www.naukri.com/job-listings-lead-project-manager-finastra-bengaluru-10-to-15-years-091226502678",
+  "score": 69,
+  "family": "Project Manager",
+  "why": "Project Manager role; 10-15 Yrs fits your 14 years; BFSI domain like your CBA and JPMorgan work; overlaps on agile, data, AI.",
+  "flags": [
+   "+AI",
+   "+BFSI",
+   "Pay not disclosed"
+  ],
+  "gcc": false,
+  "sector": "",
+  "first_seen": "2026-12-09",
+  "jd_points": [
+   "Collaborate and negotiate with customers where changes of scope are required,and coordinate and document change requests",
+   "Required Experience Experience with Service Now,Freshworks and other enterprise applications a must 10+ years of experience in IT program management,with at least 3 years managing enterprise application solution…"
+  ],
+  "jd_status": "ok",
+  "themes": [
+   "planning"
+  ]
+ },
+ {
+  "id": "li-4497446966",
+  "source": "LinkedIn",
+  "title": "Manager, Data & Analytics Delivery",
+  "company": "Novartis India",
+  "location": "Greater Hyderabad Area",
+  "city": "Hyderabad",
+  "exp": "",
+  "salary": "",
+  "posted": "20 hours ago",
+  "url": "https://www.linkedin.com/jobs/view/4497446966",
+  "score": 65,
+  "family": "AI/Data Program",
+  "why": "AI/Data Program role at a Healthcare & Pharma GCC; overlaps on data, analytics.",
+  "flags": [
+   "Experience not stated",
+   "+Data",
+   "Pay not disclosed",
+   "JD not read yet"
+  ],
+  "gcc": true,
+  "sector": "Healthcare & Pharma",
+  "first_seen": "2026-12-09",
+  "jd_tries": 1,
+  "jd_status": "unavailable",
+  "themes": [
+   "ai",
+   "data"
+  ]
+ },
+ {
+  "id": "li-4490196039",
+  "source": "LinkedIn",
+  "title": "Senior Delivery Consultant - AI/ML , Professional Services, Global Accounts",
+  "company": "Amazon Web Services (AWS)",
+  "location": "Hyderabad, Telangana, India",
+  "city": "Hyderabad",
+  "exp": "",
+  "salary": "",
+  "posted": "21 hours ago",
+  "url": "https://www.linkedin.com/jobs/view/4490196039",
+  "score": 61,
+  "family": "AI/Data Program",
+  "why": "AI/Data Program role at a Technology GCC; overlaps on AI.",
+  "flags": [
+   "Experience not stated",
+   "+AI",
+   "Pay not disclosed",
+   "JD not read yet"
+  ],
+  "gcc": true,
+  "sector": "Technology",
+  "first_seen": "2026-12-09",
+  "themes": [
+   "ai"
+  ]
+ },
+ {
+  "id": "nk-091226028214",
+  "source": "Naukri",
+  "title": "Technical Program Manager",
+  "company": "Evergent Technologies",
+  "location": "Hyderabad",
+  "city": "Hyderabad",
+  "exp": "8-20 Yrs",
+  "salary": "",
+  "posted": "Few Hours Ago",
+  "url": "https://www.naukri.com/job-listings-technical-program-manager-evergent-technologies-hyderabad-8-to-20-years-091226028214",
+  "score": 61,
+  "family": "Technical Program Manager",
+  "why": "Technical Program Manager role; 8-20 Yrs fits your 14 years; overlaps on AI.",
+  "flags": [
+   "+AI",
+   "Pay not disclosed"
+  ],
+  "gcc": false,
+  "sector": "",
+  "first_seen": "2026-12-09",
+  "jd_points": [
+   "Job Requirements : . 8-20 years of experience in program management or a related field"
+  ],
+  "jd_status": "ok",
+  "themes": []
+ },
+ {
   "id": "nk-071226032166",
   "source": "Naukri",
   "title": "Scrum Master/Project Manager (B2B Commerce)",
