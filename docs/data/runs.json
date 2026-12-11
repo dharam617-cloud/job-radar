@@ -1,5 +1,28 @@
 [
  {
+  "at": "2026-12-11T07:30:17+05:30",
+  "sources": {
+   "LinkedIn": {
+    "ok": true,
+    "fetched": 421,
+    "error": null
+   },
+   "Naukri": {
+    "ok": true,
+    "fetched": 59,
+    "error": null,
+    "diag": "home 200 'Jobs - Recruitment - Job Search - Employ'"
+   }
+  },
+  "scanned": 480,
+  "added": 3,
+  "not_gcc_dropped": 1,
+  "not_gcc_top": [
+   "EY"
+  ],
+  "jd_backfilled": 0
+ },
+ {
   "at": "2026-12-10T21:21:07+05:30",
   "sources": {
    "LinkedIn": {
@@ -1440,27 +1463,6 @@
    "Varun Digital Media",
    "Deservely"
   ],
-  "jd_backfilled": 0
- },
- {
-  "at": "2026-11-05T13:50:47+05:30",
-  "sources": {
-   "LinkedIn": {
-    "ok": true,
-    "fetched": 447,
-    "error": null
-   },
-   "Naukri": {
-    "ok": true,
-    "fetched": 106,
-    "error": null,
-    "diag": "home 200 'Jobs - Recruitment - Job Search - Employ'"
-   }
-  },
-  "scanned": 553,
-  "added": 2,
-  "not_gcc_dropped": 0,
-  "not_gcc_top": [],
   "jd_backfilled": 0
  }
 ]

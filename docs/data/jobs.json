@@ -1,5 +1,137 @@
 [
  {
+  "id": "li-4498755827",
+  "source": "LinkedIn",
+  "title": "Service Delivery Excellence-Quality And AI Governance",
+  "company": "EY",
+  "location": "Gurugram, Haryana, India",
+  "city": "Delhi NCR",
+  "exp": "",
+  "salary": "",
+  "posted": "8 hours ago",
+  "url": "https://www.linkedin.com/jobs/view/4498755827",
+  "score": 89,
+  "family": "AI/Data Program",
+  "why": "AI/Data Program role; asks 15+ yrs, in line with your 14; BFSI domain like your CBA and JPMorgan work; overlaps on Jira, Azure DevOps, data, AI.",
+  "flags": [
+   "+AI",
+   "+BFSI",
+   "Pay not disclosed"
+  ],
+  "gcc": false,
+  "sector": "",
+  "first_seen": "2026-12-11",
+  "jd_points": [
+   "Embed risk, compliance and audit evidence requirements into service-management and supplier-governance workflows",
+   "Prepare concise executive and board-level reporting on quality, service risk, audit outcomes and improvement progress. IT service management and tooling",
+   "Work with DevOps and site reliability engineering (SRE) teams to link operational reliability, service controls and issue trends with improvement backlogs. AI governance and responsible adoption",
+   "Integrate AI risk and impact assessment into onboarding, change, release, supplier governance, operational monitoring and retirement workflows",
+   "Align AI-enabled service governance with ISO/IEC 42001 concepts and existing QMS and ISMS controls, without requiring a claim of ISO/IEC 42001 certification. Leadership and stakeholder enablement",
+   "Executive communication, stakeholder facilitation, training, coaching and cross-functional leadership Qualifications And Experience Required qualifications and experience",
+   "Demonstrated experience leading service-quality improvement, QMS governance, SLA/KPI reporting, corrective actions and stakeholder management in complex delivery environments"
+  ],
+  "jd_status": "ok",
+  "themes": [
+   "scrum",
+   "risk",
+   "stakeholders",
+   "metrics",
+   "release",
+   "ai",
+   "security"
+  ]
+ },
+ {
+  "id": "li-4500494343",
+  "source": "LinkedIn",
+  "title": "Program Manager - Cloud Transformation",
+  "company": "Societe Generale Global Solution Centre",
+  "location": "Bengaluru, Karnataka, India",
+  "city": "Bengaluru",
+  "exp": "",
+  "salary": "",
+  "posted": "20 hours ago",
+  "url": "https://www.linkedin.com/jobs/view/4500494343",
+  "score": 85,
+  "family": "Program Manager",
+  "why": "Program Manager role at a BFSI GCC; asks 12+ yrs, in line with your 14; BFSI domain like your CBA and JPMorgan work; overlaps on SAFe, agile, Jira, AWS.",
+  "flags": [
+   "+SAFe",
+   "+BFSI",
+   "Pay not disclosed"
+  ],
+  "gcc": true,
+  "sector": "BFSI",
+  "first_seen": "2026-12-11",
+  "jd_points": [
+   "Lead end-to-end execution of large, complex transformation programs in cloud environments",
+   "Coordinate multiple delivery streams across engineering, platforms, security, and operations",
+   "Ensure consistent delivery against scope, timeline, budget, and quality targets",
+   "Establish and run program governance structures (steering committees, reporting cadence, escalation forums)",
+   "Ensure adherence to enterprise governance, compliance, and risk management frameworks",
+   "Cloud Transformation Execution Drive programs aligned to multi-cloud strategy",
+   "Structured approach to reporting, tracking, and escalation Key Soft Skills Influence without Authority"
+  ],
+  "jd_status": "ok",
+  "themes": [
+   "risk",
+   "stakeholders",
+   "planning",
+   "cloud",
+   "security",
+   "transformation",
+   "resourcing"
+  ]
+ },
+ {
+  "id": "li-4499674883",
+  "source": "LinkedIn",
+  "title": "Technical Program Manager – AI & Machine Learning Programs",
+  "company": "Hewlett Packard Enterprise",
+  "location": "Bengaluru, Karnataka, India",
+  "city": "Bengaluru",
+  "exp": "",
+  "salary": "",
+  "posted": "13 hours ago",
+  "url": "https://www.linkedin.com/jobs/view/4499674883",
+  "score": 83,
+  "family": "Technical Program Manager",
+  "why": "Technical Program Manager role at a Technology GCC; overlaps on agile, sprint, PI planning, data, analytics.",
+  "flags": [
+   "Lower experience ask",
+   "+AI",
+   "Pay not disclosed"
+  ],
+  "gcc": true,
+  "sector": "Technology",
+  "first_seen": "2026-12-11",
+  "jd_points": [
+   "Lead end-to-end delivery of large-scale AI, Machine Learning, Generative AI, and Data Science programs from ideation through production deployment",
+   "Drive program execution across multiple teams while managing timelines, risks, dependencies, and resources",
+   "Manage dependencies related to data availability, model training, infrastructure readiness, testing, and deployment",
+   "Facilitate PI Planning, roadmap reviews, sprint execution tracking, release planning, and retrospective activities",
+   "Mentor project managers and junior program managers on best practices",
+   "3+ years of experience supporting AI, Machine Learning, Analytics, Data Platform, or Digital Transformation initiatives",
+   "Experience building executive dashboards, governance mechanisms, and delivery metrics"
+  ],
+  "jd_status": "ok",
+  "themes": [
+   "safe",
+   "scrum",
+   "risk",
+   "stakeholders",
+   "metrics",
+   "planning",
+   "release",
+   "ai",
+   "data",
+   "cloud",
+   "people",
+   "transformation",
+   "resourcing"
+  ]
+ },
+ {
   "id": "nk-101226026149",
   "source": "Naukri",
   "title": "Senior Project Manager - (Banking Software)",
@@ -1004,7 +1136,7 @@
   "gcc": true,
   "sector": "BFSI",
   "first_seen": "2026-12-04",
-  "jd_tries": 1,
+  "jd_tries": 2,
   "jd_status": "unavailable",
   "themes": [
    "ai",
@@ -12938,420 +13070,6 @@
   "themes": [
    "scrum",
    "data"
-  ]
- },
- {
-  "id": "li-4471750120",
-  "source": "LinkedIn",
-  "title": "FBS - Product Owner IV- Data Delivery",
-  "company": "Capgemini",
-  "location": "Hyderabad, Telangana, India",
-  "city": "Hyderabad",
-  "exp": "",
-  "salary": "",
-  "posted": "8 hours ago",
-  "url": "https://www.linkedin.com/jobs/view/4471750120",
-  "score": 87,
-  "family": "AI/Data Program",
-  "why": "AI/Data Program role; BFSI domain like your CBA and JPMorgan work; overlaps on agile, data, AI.",
-  "flags": [
-   "Lower experience ask",
-   "+AI",
-   "+BFSI",
-   "Pay not disclosed"
-  ],
-  "first_seen": "2026-10-26",
-  "gcc": false,
-  "sector": "",
-  "jd_points": [
-   "Outlines dependencies and informs stakeholders the necessary sequence of development to ensure optimized performance and outcomes",
-   "Leads discussions on off-train dependencies across various value streams. Holds a significant role in quality control and is the primary team member empowered to accept stories as done",
-   "Works cross functionally in a self-organizing manner to accomplish tasks and effectively manage the backlog. Leads processes and procedure changes identified by teams by working with external business partners",
-   "Contributes strategic input into the prioritization of the program backlog, coordinates dependencies and manages the inspection and evaluation of product progress through each iteration",
-   "Drives the mitigation of program risks. Leads PO and/or ART sync meetings in addition to the system demo to show critical aspects of the solution",
-   "Regularly works to refine the program backlog in the value stream, collaborating with business owners and stakeholders to refine feature acceptance criteria, to ready features as candidates for the ART(s) to deliver…",
-   "Independently represents business owners' interest and prioritize user stories based on business value while maximizing agile team's capacity. Provides mentorship and guidance to PO II and III. Performs other duties…"
-  ],
-  "jd_status": "ok",
-  "themes": [
-   "safe",
-   "scrum",
-   "risk",
-   "stakeholders",
-   "security",
-   "people",
-   "resourcing"
-  ]
- },
- {
-  "id": "li-4470874540",
-  "source": "LinkedIn",
-  "title": "Delivery Leader- AI/ML",
-  "company": "Quantiphi",
-  "location": "Bengaluru, Karnataka, India",
-  "city": "Bengaluru",
-  "exp": "",
-  "salary": "",
-  "posted": "27 minutes ago",
-  "url": "https://www.linkedin.com/jobs/view/4470874540",
-  "score": 78,
-  "family": "AI/Data Program",
-  "why": "AI/Data Program role; asks 15+ yrs, in line with your 14; overlaps on data, analytics.",
-  "flags": [
-   "+AI",
-   "Pay not disclosed"
-  ],
-  "first_seen": "2026-10-26",
-  "gcc": false,
-  "sector": "",
-  "jd_points": [
-   "Ensure successful and timely delivery of AI/ML projects. Accountable to ensure Service Levels are met",
-   "Single point of escalation - Prevent and Manage risks across delivery programs",
-   "Eye for process improvements to de-risk delivery and streamline delivery operations across the portfolio, channelise delivery best practices and build accountability across account/engagement managers Customer Success",
-   "Ability to multitask to bring operational efficiencies to delivery processes and manage stakeholders across different functions within the organization such as Business Operations, Resource Management, PMO and…",
-   "Ability to build and manage high performance cross-capability teams. Drive continuous improvement through programs for upskilling/training fresh and lateral talent",
-   "Manage and engage a team of 600+ team members, grooming next-gen leaders, building organizational association within teams through focused employee engagement and mentoring",
-   "Mentor, coach and groom junior delivery leaders to scale and grow across their career roadmap"
-  ],
-  "jd_status": "ok",
-  "themes": [
-   "scrum",
-   "risk",
-   "stakeholders",
-   "planning",
-   "ai",
-   "people",
-   "transformation",
-   "resourcing"
-  ]
- },
- {
-  "id": "nk-261026913770",
-  "source": "Naukri",
-  "title": "Legal Data Program Manager",
-  "company": "IBM",
-  "location": "Bengaluru",
-  "city": "Bengaluru",
-  "exp": "6-20 Yrs",
-  "salary": "",
-  "posted": "Just Now",
-  "url": "https://www.naukri.com/job-listings-legal-data-program-manager-ibm-india-pvt-limited-bengaluru-6-to-20-years-261026913770",
-  "score": 78,
-  "family": "AI/Data Program",
-  "why": "AI/Data Program role; 6-20 Yrs fits your 14 years; overlaps on data, analytics.",
-  "flags": [
-   "+AI",
-   "Pay not disclosed"
-  ],
-  "first_seen": "2026-10-26",
-  "gcc": false,
-  "sector": "",
-  "jd_points": [
-   "Translate legal strategy and deadlines into documented project plans, milestones, roles, dependencies, budgets, quality controls, and escalation paths",
-   "Track matter health, deadlines, data volumes, review progress, risks, issues, spend, and forecast-to-complete; provide concise reporting and escalate material concerns with recommended actions",
-   "Advise attorneys and case teams on auditable, proportionate, and practical approaches to preservation, collection, search, review, analytics, privilege, and production",
-   "Serve as a trusted advisor during high-risk or high-visibility matters, applying sound judgment and escalating issues promptly",
-   "Deliver practical training and guidance to attorneys, case teams, and internal partners on eDiscovery processes and tools. Required Education: Bachelor's Degree Preferred Education: Doctorate Degree Required…",
-   "\",\"469777815\":\"hybridMultilevel\"}\" data-aria-posinset=\"5\" data-aria-level=\"1\"> Significant experience interacting with and advising senior stakeholders, outside counsel, and cross-functional partners",
-   "\",\"469777815\":\"hybridMultilevel\"}\" data-aria-posinset=\"1\" data-aria-level=\"1\"> Experience with TAR/CAL workflows, predictive analytics, and AI-driven document review methodologies"
-  ],
-  "jd_status": "ok",
-  "themes": [
-   "risk",
-   "stakeholders",
-   "metrics",
-   "planning",
-   "release",
-   "ai",
-   "data",
-   "security",
-   "resourcing"
-  ]
- },
- {
-  "id": "li-4466419224",
-  "source": "LinkedIn",
-  "title": "Program Manager – Data Governance, LMAQ",
-  "company": "Amazon",
-  "location": "Hyderabad, Telangana, India",
-  "city": "Hyderabad",
-  "exp": "",
-  "salary": "",
-  "posted": "9 hours ago",
-  "url": "https://www.linkedin.com/jobs/view/4466419224",
-  "score": 73,
-  "family": "AI/Data Program",
-  "why": "AI/Data Program role; overlaps on data, analytics.",
-  "flags": [
-   "Lower experience ask",
-   "+AI",
-   "Pay not disclosed"
-  ],
-  "first_seen": "2026-10-26",
-  "gcc": true,
-  "sector": "Technology",
-  "jd_points": [
-   "Be a custodian of the data usage risks when liaising with internal teams to help drive tools and process improvements that affect secure management workflows",
-   "Create compliance frameworks for use of AI technologies enabling stakeholders to understand and implement compliance requirements",
-   "Conduct AI reviews and audits to identify risks and implement risk mitigation measures. Collaborate with stakeholders to implement risk mitigation measures and monitor risks",
-   "Drive the \"Data Governance Training and Awareness Program,\" in collaboration with LMAQ Learning & Development Team, providing data handling training and data security Do's and Don'ts to the employees",
-   "Collaborate with internal information security, fraud and abuse teams to identify & mitigate risks",
-   "Act as single-threaded owner ensuring compliance requirements are implemented by establishing project plans, defining owners and milestones, reporting status to senior management and driving towards launch approval",
-   "Experience with risk management, information security or compliance framework management"
-  ],
-  "jd_status": "ok",
-  "themes": [
-   "risk",
-   "stakeholders",
-   "metrics",
-   "planning",
-   "ai",
-   "data",
-   "security",
-   "bfsi"
-  ]
- },
- {
-  "id": "li-4483368781",
-  "source": "LinkedIn",
-  "title": "AI/ML delivery Lead – Azure AI and Gen AI",
-  "company": "Tachyon Technologies",
-  "location": "Hyderabad, Telangana, India",
-  "city": "Hyderabad",
-  "exp": "",
-  "salary": "",
-  "posted": "10 hours ago",
-  "url": "https://www.linkedin.com/jobs/view/4483368781",
-  "score": 73,
-  "family": "AI/Data Program",
-  "why": "AI/Data Program role; overlaps on data, analytics.",
-  "flags": [
-   "Lower experience ask",
-   "+AI",
-   "Pay not disclosed"
-  ],
-  "first_seen": "2026-10-26",
-  "gcc": false,
-  "sector": "",
-  "jd_points": [
-   "Architect solutions on Azure AI services (Azure Machine Learning, Azure AI Foundry/OpenAI, Azure AI Search, Document Intelligence, Fabric/Databricks)",
-   "Deliver business-facing apps, workflows and dashboards using Power Platform (Power Apps, Power Automate, Power BI)",
-   "Establish MLOps, model monitoring, security, and AI governance practices, including access control, auditability, and responsible AI",
-   "Manage scope, timelines, budget and stakeholders, and guide data scientists, engineers and partners",
-   "7–10 years in data, AI or ML, including 3+ years delivering on Azure AI services",
-   "Track record of leading ML projects into production",
-   "Hands-on experience with Python, Azure ML, MLOps and data pipelines"
-  ],
-  "jd_status": "ok",
-  "themes": [
-   "stakeholders",
-   "metrics",
-   "planning",
-   "release",
-   "ai",
-   "data",
-   "cloud",
-   "security",
-   "resourcing"
-  ]
- },
- {
-  "id": "nk-261026501103",
-  "source": "Naukri",
-  "title": "Delivery Manager - Engineering",
-  "company": "Principal Financial Group",
-  "location": "Hyderabad",
-  "city": "Hyderabad",
-  "exp": "10-14 Yrs",
-  "salary": "",
-  "posted": "Just Now",
-  "url": "https://www.naukri.com/job-listings-delivery-manager-engineering-principal-global-services-pvt-ltd-hyderabad-10-to-14-years-261026501103",
-  "score": 67,
-  "family": "Delivery Manager",
-  "why": "Delivery Manager role; 10-14 Yrs fits your 14 years; overlaps on agile, data, AI.",
-  "flags": [
-   "+AI",
-   "Pay not disclosed"
-  ],
-  "first_seen": "2026-10-26",
-  "gcc": true,
-  "sector": "BFSI",
-  "jd_tries": 2,
-  "jd_status": "unavailable",
-  "themes": [
-   "ai"
-  ]
- },
- {
-  "id": "li-4483542650",
-  "source": "LinkedIn",
-  "title": "General Manager Data & AI Engineering Delivery",
-  "company": "ANZ",
-  "location": "Bengaluru, Karnataka, India",
-  "city": "Bengaluru",
-  "exp": "",
-  "salary": "",
-  "posted": "1 hour ago",
-  "url": "https://www.linkedin.com/jobs/view/4483542650",
-  "score": 65,
-  "family": "AI/Data Program",
-  "why": "AI/Data Program role; overlaps on data, AI.",
-  "flags": [
-   "Experience not stated",
-   "+AI",
-   "Pay not disclosed",
-   "JD not read yet"
-  ],
-  "first_seen": "2026-10-26",
-  "gcc": true,
-  "sector": "BFSI",
-  "jd_points": [
-   "Lead the Data and AI engineering function, including capability development, standards, and ways of working",
-   "Design, build, and reuse secure, scalable data pipelines and transformations",
-   "Deliver reusable, high-quality data products that enable business use-cases/ outputs, business applications, advanced analytics and AI/ ML outcomes",
-   "Partner with architecture, governance, AI Portfolio, platform teams, and business stakeholders",
-   "Align engineering delivery to enterprise architecture, data governance, and AI strategy",
-   "Strong understanding of data governance, quality, lineage, and security requirements",
-   "Master’s degree or PhD degree in Computer Science, Engineering, Actuarial Studies, Data Science or AI with proven, hands on enterprise deployment experience in financial services"
-  ],
-  "jd_status": "ok",
-  "themes": [
-   "stakeholders",
-   "planning",
-   "release",
-   "ai",
-   "data",
-   "cloud",
-   "security",
-   "transformation",
-   "bfsi"
-  ]
- },
- {
-  "id": "li-4481443198",
-  "source": "LinkedIn",
-  "title": "AI Delivery Leader -Analytics - Senior Manager",
-  "company": "EY",
-  "location": "Bengaluru, Karnataka, India",
-  "city": "Bengaluru",
-  "exp": "",
-  "salary": "",
-  "posted": "1 hour ago",
-  "url": "https://www.linkedin.com/jobs/view/4481443198",
-  "score": 65,
-  "family": "AI/Data Program",
-  "why": "AI/Data Program role; overlaps on analytics, AI.",
-  "flags": [
-   "Experience not stated",
-   "+AI",
-   "Pay not disclosed",
-   "JD not read yet"
-  ],
-  "first_seen": "2026-10-26",
-  "gcc": false,
-  "sector": "",
-  "jd_points": [
-   "Build capability and provide services to Fine-tune Azure OpenAI Service models to improve AI usage efficiency and efficacy",
-   "Collaborate with regional teams to standardize AI assets and develop governance and training programs",
-   "Drive the development of assets for the Legacy app modernization campaign, including creating accelerators for app migration from Pega to Power Platform",
-   "A minimum of 18+ years of experience, preferably background in a professional services firm",
-   "Excellent communication skills with consulting experience preferred Ideally, you’ll also have",
-   "Analytical ability to manage multiple projects and prioritize tasks into manageable work products",
-   "Support, coaching and feedback from some of the most engaging colleagues around"
-  ],
-  "jd_status": "ok",
-  "themes": [
-   "scrum",
-   "ai",
-   "data",
-   "cloud"
-  ]
- },
- {
-  "id": "nk-261026505321",
-  "source": "Naukri",
-  "title": "Senior Technical Program Manager",
-  "company": "C5i",
-  "location": "Bengaluru",
-  "city": "Bengaluru",
-  "exp": "10-15 Yrs",
-  "salary": "",
-  "posted": "Just Now",
-  "url": "https://www.naukri.com/job-listings-senior-technical-program-manager-course5-bengaluru-10-to-15-years-261026505321",
-  "score": 65,
-  "family": "Technical Program Manager",
-  "why": "Technical Program Manager role; 10-15 Yrs fits your 14 years; overlaps on data, data governance.",
-  "flags": [
-   "+Data",
-   "Pay not disclosed"
-  ],
-  "first_seen": "2026-10-26",
-  "gcc": false,
-  "sector": "",
-  "jd_points": [
-   "Role Overview We are seeking a Senior Technical Program Manager with 10 to 15 years of experience to join our dynamic team in Mumbai, Bengaluru, or Gurugram. This role is pivotal in driving our data governance…",
-   "Lead and manage complex technical programs ensuring alignment with business goals and stakeholder expectations",
-   "Drive data governance practices across projects, ensuring compliance with industry standards and regulations",
-   "Collaborate with cross-functional teams to establish clear project milestones, deliverables, and timelines",
-   "Facilitate communication among stakeholders to ensure transparency and engagement throughout the project lifecycle",
-   "Demonstrated ability to lead teams and influence outcomes positively, fostering a collaborative work environment",
-   "Proven experience as a Program Manager with a strong focus on data governance and delivery leadership"
-  ],
-  "jd_status": "ok",
-  "themes": [
-   "stakeholders",
-   "planning",
-   "data",
-   "security"
-  ]
- },
- {
-  "id": "nk-131026027774",
-  "source": "Naukri",
-  "title": "Associate Director/ Director- Programme Management Office(PMO)",
-  "company": "Acuity Analytics",
-  "location": "Delhi / NCR, Gurugram, Bengaluru",
-  "city": "Bengaluru",
-  "exp": "10-15 Yrs",
-  "salary": "",
-  "posted": "Few Hours Ago",
-  "url": "https://www.naukri.com/job-listings-associate-director-director-programme-management-office-pmo-acuity-analytics-gurugram-bengaluru-delhi-ncr-10-to-15-years-131026027774",
-  "score": 63,
-  "family": "Program Manager",
-  "why": "Program Manager role; 10-15 Yrs fits your 14 years; overlaps on agile, Jira.",
-  "flags": [
-   "Pay not disclosed"
-  ],
-  "first_seen": "2026-10-26",
-  "gcc": false,
-  "sector": "",
-  "themes": [
-   "tools"
-  ]
- },
- {
-  "id": "nk-261026011682",
-  "source": "Naukri",
-  "title": "Technical Project Manager",
-  "company": "Quest Global",
-  "location": "Bengaluru",
-  "city": "Bengaluru",
-  "exp": "10-18 Yrs",
-  "salary": "",
-  "posted": "Few Hours Ago",
-  "url": "https://www.naukri.com/job-listings-technical-project-manager-quest-global-bengaluru-10-to-18-years-261026011682",
-  "score": 62,
-  "family": "Project Manager",
-  "why": "Project Manager role; 10-18 Yrs fits your 14 years; overlaps on scrum, agile, Jira.",
-  "flags": [
-   "Pay not disclosed"
-  ],
-  "first_seen": "2026-10-26",
-  "gcc": false,
-  "sector": "",
-  "themes": [
-   "scrum",
-   "tools"
   ]
  }
 ]
