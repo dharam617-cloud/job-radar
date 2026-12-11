@@ -1,5 +1,32 @@
 [
  {
+  "at": "2026-12-11T22:29:25+05:30",
+  "sources": {
+   "LinkedIn": {
+    "ok": true,
+    "fetched": 373,
+    "error": "rate-limited by LinkedIn"
+   },
+   "Naukri": {
+    "ok": true,
+    "fetched": 96,
+    "error": null,
+    "diag": "home 200 'Jobs - Recruitment - Job Search - Employ'"
+   }
+  },
+  "scanned": 469,
+  "added": 7,
+  "not_gcc_dropped": 5,
+  "not_gcc_top": [
+   "Infosys BPM",
+   "CGI",
+   "Naukri Assist",
+   "Infosys",
+   "Uniphore Software Systems"
+  ],
+  "jd_backfilled": 0
+ },
+ {
   "at": "2026-12-11T07:30:17+05:30",
   "sources": {
    "LinkedIn": {
@@ -1434,35 +1461,6 @@
   "added": 0,
   "not_gcc_dropped": 0,
   "not_gcc_top": [],
-  "jd_backfilled": 0
- },
- {
-  "at": "2026-11-06T07:30:27+05:30",
-  "sources": {
-   "LinkedIn": {
-    "ok": true,
-    "fetched": 439,
-    "error": null
-   },
-   "Naukri": {
-    "ok": true,
-    "fetched": 90,
-    "error": null,
-    "diag": "home 200 'Jobs - Recruitment - Job Search - Employ'"
-   }
-  },
-  "scanned": 529,
-  "added": 12,
-  "not_gcc_dropped": 7,
-  "not_gcc_top": [
-   "Tiger Analytics",
-   "The/Nudge",
-   "Thakral One",
-   "Capgemini",
-   "HCLTech",
-   "Varun Digital Media",
-   "Deservely"
-  ],
   "jd_backfilled": 0
  }
 ]
