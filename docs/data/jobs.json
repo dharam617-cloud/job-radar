@@ -1,5 +1,50 @@
 [
  {
+  "id": "li-4501502574",
+  "source": "LinkedIn",
+  "title": "Senior Principal Agile Scrum Master",
+  "company": "TTEC",
+  "location": "Hyderabad, Telangana, India",
+  "city": "Hyderabad",
+  "exp": "",
+  "salary": "",
+  "posted": "7 hours ago",
+  "url": "https://www.linkedin.com/jobs/view/4501502574",
+  "score": 65,
+  "family": "Scrum Master",
+  "why": "Scrum Master role; overlaps on SAFe, scrum, agile.",
+  "flags": [
+   "Lower experience ask",
+   "+SAFe",
+   "Pay not disclosed"
+  ],
+  "gcc": false,
+  "sector": "",
+  "first_seen": "2026-12-12",
+  "jd_points": [
+   "Proactively identify program-level risk, investigate to define mitigation plans, tactfully escalate to senior leadership and execute on change management across multiple teams",
+   "Influence senior executive decisions by presenting program roadmaps, delivery metrics and trade-offs, and drive outcomes across competing priorities, budgets and vendors",
+   "Mentor and coach Scrum Masters and project managers, and define and continuously improve Agile frameworks, templates and best practices for the IT Infrastructure organization",
+   "8+ years' experience in Agile project management or an IT role leading the deployment of large scale, complex global projects and programs, including leading or mentoring other project managers or Scrum Masters",
+   "PMP and an Agile certification (for example CSM, PSM or SAFe), or equivalent relevant project management experience",
+   "Expertise in formal presentation and executive-level communication, including negotiating and influencing senior stakeholders and external vendors",
+   "Experience with project management and word processing software, spreadsheet and flowcharting applications (MS Project or Asana)"
+  ],
+  "jd_status": "ok",
+  "themes": [
+   "safe",
+   "scrum",
+   "risk",
+   "stakeholders",
+   "metrics",
+   "planning",
+   "release",
+   "people",
+   "resourcing",
+   "tools"
+  ]
+ },
+ {
   "id": "li-4498755827",
   "source": "LinkedIn",
   "title": "Service Delivery Excellence-Quality And AI Governance",
@@ -324,9 +369,9 @@
   "flags": [
    "Experience not stated",
    "+BFSI",
-   "Outside first-preference cities",
    "Pay not disclosed",
-   "JD not read yet"
+   "JD not read yet",
+   "Outside first-preference cities"
   ],
   "gcc": true,
   "sector": "BFSI",
@@ -606,7 +651,7 @@
   "gcc": true,
   "sector": "Healthcare & Pharma",
   "first_seen": "2026-12-09",
-  "jd_tries": 1,
+  "jd_tries": 2,
   "jd_status": "unavailable",
   "themes": [
    "ai",
@@ -1061,9 +1106,24 @@
   "sector": "BFSI",
   "first_seen": "2026-12-06",
   "jd_tries": 1,
-  "jd_status": "unavailable",
+  "jd_status": "ok",
   "themes": [
-   "scrum"
+   "scrum",
+   "risk",
+   "stakeholders",
+   "planning",
+   "release",
+   "people",
+   "tools"
+  ],
+  "jd_points": [
+   "Facilitate all Scrum ceremonies, including daily stand-ups, sprint planning, sprint reviews, and retrospectives, ensuring their effectiveness and adherence to Scrum principles",
+   "Coach and mentor development teams, product owners, and other stakeholders on Agile Scrum Development methodologies and best practices",
+   "Remove impediments and roadblocks that hinder team progress, escalating issues as necessary and proactively seeking solutions",
+   "Utilize Atlassian Confluence for documentation, knowledge sharing, and tracking project progress",
+   "Collaborate with Product Owners and Business Analysts to ensure a clear understanding of product vision, roadmaps, and sprint backlogs",
+   "Assist in Project Management activities, including planning, tracking, and reporting on project status",
+   "Facilitate Incident Resolution processes, coordinating efforts to quickly address and resolve production issues"
   ]
  },
  {
@@ -1429,8 +1489,23 @@
   "sector": "BFSI",
   "first_seen": "2026-12-04",
   "jd_tries": 1,
-  "jd_status": "unavailable",
-  "themes": []
+  "jd_status": "ok",
+  "themes": [
+   "risk",
+   "stakeholders",
+   "planning",
+   "ai",
+   "transformation"
+  ],
+  "jd_points": [
+   "Own end-to-end execution of Data Science initiatives, ensuring work is clearly scoped, prioritized, planned, tracked, and delivered",
+   "Build and maintain integrated program plans that account for milestones, sequencing, dependencies, constraints, risks, and contingency planning",
+   "Drive accountability across engineering, product, stakeholder, and partner teams by ensuring owners, actions, decisions, blockers, and delivery commitments are clear and actively managed",
+   "Partner across Mastercard to align priorities, manage dependencies, remove blockers, and ensure consistent progress toward delivery outcomes",
+   "Proactively manage the end-to-end delivery of data science work through the organization and all dependent organizations, reporting out progress, ensuring dependencies are covered, overseeing the gaps between teams,…",
+   "Proactively identify risks, issues, and execution gaps, escalate when appropriate, and drive timely decisions to protect delivery timelines",
+   "Drive alignment across a portfolio of initiatives by evaluating business and technical trade-offs and partnering across teams to optimize execution approaches, technology adoption, and operating models"
+  ]
  },
  {
   "id": "li-4498128002",
@@ -13273,34 +13348,6 @@
   "jd_status": "unavailable",
   "themes": [
    "scrum"
-  ]
- },
- {
-  "id": "li-4477428764",
-  "source": "LinkedIn",
-  "title": "IN-Senior Manager_PMO + Scrum Master_Data and Analytics_Advisory_Bangalore",
-  "company": "PwC India",
-  "location": "Bengaluru, Karnataka, India",
-  "city": "Bengaluru",
-  "exp": "",
-  "salary": "",
-  "posted": "13 hours ago",
-  "url": "https://www.linkedin.com/jobs/view/4477428764",
-  "score": 64,
-  "family": "Scrum Master",
-  "why": "Scrum Master role; overlaps on scrum, data, analytics.",
-  "flags": [
-   "Experience not stated",
-   "+Data",
-   "Pay not disclosed",
-   "JD not read yet"
-  ],
-  "first_seen": "2026-10-27",
-  "gcc": false,
-  "sector": "",
-  "themes": [
-   "scrum",
-   "data"
   ]
  }
 ]

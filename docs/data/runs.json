@@ -1,5 +1,28 @@
 [
  {
+  "at": "2026-12-12T07:30:16+05:30",
+  "sources": {
+   "LinkedIn": {
+    "ok": true,
+    "fetched": 432,
+    "error": null
+   },
+   "Naukri": {
+    "ok": true,
+    "fetched": 69,
+    "error": null,
+    "diag": "home 200 'Jobs - Recruitment - Job Search - Employ'"
+   }
+  },
+  "scanned": 501,
+  "added": 1,
+  "not_gcc_dropped": 1,
+  "not_gcc_top": [
+   "TTEC"
+  ],
+  "jd_backfilled": 2
+ },
+ {
   "at": "2026-12-11T22:29:25+05:30",
   "sources": {
    "LinkedIn": {
@@ -1440,27 +1463,6 @@
    "Vaisesika Consulting",
    "SG Lottery India"
   ],
-  "jd_backfilled": 0
- },
- {
-  "at": "2026-11-06T13:53:35+05:30",
-  "sources": {
-   "LinkedIn": {
-    "ok": true,
-    "fetched": 432,
-    "error": null
-   },
-   "Naukri": {
-    "ok": true,
-    "fetched": 95,
-    "error": null,
-    "diag": "home 200 'Jobs - Recruitment - Job Search - Employ'"
-   }
-  },
-  "scanned": 527,
-  "added": 0,
-  "not_gcc_dropped": 0,
-  "not_gcc_top": [],
   "jd_backfilled": 0
  }
 ]
