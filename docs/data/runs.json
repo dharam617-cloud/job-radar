@@ -1,5 +1,26 @@
 [
  {
+  "at": "2026-12-14T07:30:16+05:30",
+  "sources": {
+   "LinkedIn": {
+    "ok": true,
+    "fetched": 269,
+    "error": "rate-limited by LinkedIn"
+   },
+   "Naukri": {
+    "ok": true,
+    "fetched": 7,
+    "error": null,
+    "diag": "home 200 'Jobs - Recruitment - Job Search - Employ'"
+   }
+  },
+  "scanned": 276,
+  "added": 0,
+  "not_gcc_dropped": 0,
+  "not_gcc_top": [],
+  "jd_backfilled": 0
+ },
+ {
   "at": "2026-12-13T20:24:11+05:30",
   "sources": {
    "LinkedIn": {
@@ -1436,27 +1457,6 @@
   },
   "scanned": 343,
   "added": 0,
-  "not_gcc_dropped": 0,
-  "not_gcc_top": [],
-  "jd_backfilled": 0
- },
- {
-  "at": "2026-11-08T07:30:47+05:30",
-  "sources": {
-   "LinkedIn": {
-    "ok": true,
-    "fetched": 330,
-    "error": "rate-limited by LinkedIn"
-   },
-   "Naukri": {
-    "ok": true,
-    "fetched": 17,
-    "error": null,
-    "diag": "home 200 'Jobs - Recruitment - Job Search - Employ'"
-   }
-  },
-  "scanned": 347,
-  "added": 2,
   "not_gcc_dropped": 0,
   "not_gcc_top": [],
   "jd_backfilled": 0
