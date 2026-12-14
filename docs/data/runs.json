@@ -1,5 +1,30 @@
 [
  {
+  "at": "2026-12-14T21:43:32+05:30",
+  "sources": {
+   "LinkedIn": {
+    "ok": true,
+    "fetched": 285,
+    "error": "rate-limited by LinkedIn"
+   },
+   "Naukri": {
+    "ok": true,
+    "fetched": 69,
+    "error": null,
+    "diag": "home 200 'Jobs - Recruitment - Job Search - Employ'"
+   }
+  },
+  "scanned": 354,
+  "added": 4,
+  "not_gcc_dropped": 3,
+  "not_gcc_top": [
+   "Precision Development (PxD)",
+   "Tech Mahindra",
+   "TVS Credit Services Ltd"
+  ],
+  "jd_backfilled": 0
+ },
+ {
   "at": "2026-12-14T07:30:16+05:30",
   "sources": {
    "LinkedIn": {
@@ -1439,26 +1464,5 @@
    "Skild AI"
   ],
   "jd_backfilled": 1
- },
- {
-  "at": "2026-11-08T13:20:11+05:30",
-  "sources": {
-   "LinkedIn": {
-    "ok": true,
-    "fetched": 325,
-    "error": "rate-limited by LinkedIn"
-   },
-   "Naukri": {
-    "ok": true,
-    "fetched": 18,
-    "error": null,
-    "diag": "home 200 'Jobs - Recruitment - Job Search - Employ'"
-   }
-  },
-  "scanned": 343,
-  "added": 0,
-  "not_gcc_dropped": 0,
-  "not_gcc_top": [],
-  "jd_backfilled": 0
  }
 ]
