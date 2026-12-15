@@ -1,5 +1,26 @@
 [
  {
+  "at": "2026-12-15T07:30:17+05:30",
+  "sources": {
+   "LinkedIn": {
+    "ok": true,
+    "fetched": 351,
+    "error": "rate-limited by LinkedIn"
+   },
+   "Naukri": {
+    "ok": true,
+    "fetched": 75,
+    "error": null,
+    "diag": "home 200 'Jobs - Recruitment - Job Search - Employ'"
+   }
+  },
+  "scanned": 426,
+  "added": 0,
+  "not_gcc_dropped": 0,
+  "not_gcc_top": [],
+  "jd_backfilled": 0
+ },
+ {
   "at": "2026-12-14T21:43:32+05:30",
   "sources": {
    "LinkedIn": {
@@ -1440,29 +1461,5 @@
    "Persistent"
   ],
   "jd_backfilled": 0
- },
- {
-  "at": "2026-11-09T07:30:27+05:30",
-  "sources": {
-   "LinkedIn": {
-    "ok": true,
-    "fetched": 314,
-    "error": null
-   },
-   "Naukri": {
-    "ok": true,
-    "fetched": 10,
-    "error": null,
-    "diag": "home 200 'Jobs - Recruitment - Job Search - Employ'"
-   }
-  },
-  "scanned": 324,
-  "added": 4,
-  "not_gcc_dropped": 2,
-  "not_gcc_top": [
-   "Glean",
-   "Skild AI"
-  ],
-  "jd_backfilled": 1
  }
 ]
