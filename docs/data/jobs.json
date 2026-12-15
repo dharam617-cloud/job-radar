@@ -1,5 +1,139 @@
 [
  {
+  "id": "nk-151226503526",
+  "source": "Naukri",
+  "title": "Technical Project Manager - Integrations",
+  "company": "Blumetra Solutions India",
+  "location": "Hyderabad",
+  "city": "Hyderabad",
+  "exp": "12-16 Yrs",
+  "salary": "",
+  "posted": "1 Day Ago",
+  "url": "https://www.naukri.com/job-listings-technical-project-manager-integrations-blumetra-solutions-india-private-limited-hyderabad-12-to-16-years-151226503526",
+  "score": 70,
+  "family": "Project Manager",
+  "why": "Project Manager role; 12-16 Yrs fits your 14 years; overlaps on SAFe, scrum, agile, data.",
+  "flags": [
+   "+SAFe",
+   "+Data",
+   "Pay not disclosed"
+  ],
+  "gcc": false,
+  "sector": "",
+  "first_seen": "2026-12-16",
+  "jd_points": [
+   "Domain Retail: warehouse, order and store-systems integrations; cloud data platform Location: Hyderabad (hybrid) Reports to Delivery Head Experience: 12-16 years; at least 5 years managing integration or data…",
+   "Integration delivery Drive delivery of integrations between the warehouse management system (Manhattan WMS/OMS), ERP, and the cloud data platform",
+   "Plan and track the CI/CD and infrastructure-as-code backlog (Azure DevOps pipelines, Terraform) with the DevOps engineers",
+   "Required skills and experience Delivery 12-16 years in IT, with at least 5 years leading delivery of integration, middleware or data platform programs",
+   "Hands-on Agile delivery: sprint planning, velocity and capacity tracking, estimation, burn-up, retrospectives",
+   "Data platform and DevOps Understands Snowflake and dbt concepts (environments, roles, models, tests, promotion) well enough to plan, estimate and track the work",
+   "Understands CI/CD with Git-based workflows (Azure DevOps Pipelines or similar) and what infrastructure as code (Terraform) is used for"
+  ],
+  "jd_status": "ok",
+  "themes": [
+   "scrum",
+   "metrics",
+   "release",
+   "ai",
+   "data",
+   "cloud",
+   "resourcing",
+   "tools"
+  ]
+ },
+ {
+  "id": "nk-151226011534",
+  "source": "Naukri",
+  "title": "Functional Project Manager",
+  "company": "People Impact",
+  "location": "Hybrid - Hyderabad, Chennai",
+  "city": "Hyderabad",
+  "exp": "10-20 Yrs",
+  "salary": "",
+  "posted": "1 Day Ago",
+  "url": "https://www.naukri.com/job-listings-functional-project-manager-people-impact-hyderabad-chennai-10-to-20-years-151226011534",
+  "score": 65,
+  "family": "Project Manager",
+  "why": "Project Manager role; 10-20 Yrs fits your 14 years; BFSI domain like your CBA and JPMorgan work; overlaps on agile, Jira.",
+  "flags": [
+   "+BFSI",
+   "Pay not disclosed"
+  ],
+  "gcc": false,
+  "sector": "",
+  "first_seen": "2026-12-16",
+  "jd_points": [
+   "Scope Management: Define and manage project scope, ensuring all deliverables align with business objectives. Manage changes to scope effectively and efficiently",
+   "Resource Management: Allocate and manage project resources (human, financial, and material) effectively to optimize performance and meet project deadlines",
+   "Stakeholder Management: Build and maintain strong relationships with key stakeholders, communicating project progress, addressing concerns, and managing expectations"
+  ],
+  "jd_status": "ok",
+  "themes": [
+   "stakeholders",
+   "planning",
+   "resourcing"
+  ]
+ },
+ {
+  "id": "nk-151226023745",
+  "source": "Naukri",
+  "title": "Program Manager",
+  "company": "Cognizant",
+  "location": "Hyderabad",
+  "city": "Hyderabad",
+  "exp": "9-14 Yrs",
+  "salary": "",
+  "posted": "1 Day Ago",
+  "url": "https://www.naukri.com/job-listings-program-manager-cognizant-hyderabad-9-to-14-years-151226023745",
+  "score": 62,
+  "family": "Program Manager",
+  "why": "Program Manager role; 9-14 Yrs fits your 14 years; overlaps on scrum, agile, Jira.",
+  "flags": [
+   "Pay not disclosed",
+   "PMP required"
+  ],
+  "gcc": false,
+  "sector": "",
+  "first_seen": "2026-12-16",
+  "jd_points": [
+   "Required Skills & Experience Premier B-school candidates preferred",
+   "Proven experience in a consulting-oriented role,either in a professional services firm or an internal consulting capacity,is a significant plus",
+   "Experience with Agile methodologies (Scrum,Kanban) and project management tools (e.g.,Jira,Asana,etc)"
+  ],
+  "jd_status": "ok",
+  "themes": [
+   "scrum",
+   "resourcing",
+   "tools"
+  ]
+ },
+ {
+  "id": "li-4502616278",
+  "source": "LinkedIn",
+  "title": "Manager, Technical Programs",
+  "company": "PayPal",
+  "location": "Bengaluru, Karnataka, India",
+  "city": "Bengaluru",
+  "exp": "",
+  "salary": "",
+  "posted": "15 hours ago",
+  "url": "https://www.linkedin.com/jobs/view/4502616278",
+  "score": 61,
+  "family": "Technical Program Manager",
+  "why": "Technical Program Manager role at a BFSI GCC; BFSI domain like your CBA and JPMorgan work.",
+  "flags": [
+   "Experience not stated",
+   "+BFSI",
+   "Pay not disclosed",
+   "JD not read yet"
+  ],
+  "gcc": true,
+  "sector": "BFSI",
+  "first_seen": "2026-12-16",
+  "themes": []
+ },
+ {
   "id": "nk-051026021993",
   "source": "Naukri",
   "title": "Senior Program Manager - Product Portfolio & Digital Transformation",
@@ -12355,187 +12489,6 @@
    "security",
    "resourcing",
    "tools"
-  ]
- },
- {
-  "id": "li-4485330263",
-  "source": "LinkedIn",
-  "title": "Technical Program Manager",
-  "company": "PayPal",
-  "location": "Bengaluru, Karnataka, India",
-  "city": "Bengaluru",
-  "exp": "",
-  "salary": "",
-  "posted": "16 hours ago",
-  "url": "https://www.linkedin.com/jobs/view/4485330263",
-  "score": 79,
-  "family": "Technical Program Manager",
-  "why": "Technical Program Manager role; asks 25+ yrs, in line with your 14; BFSI domain like your CBA and JPMorgan work; overlaps on SAFe, data, analytics.",
-  "flags": [
-   "+SAFe",
-   "+Data",
-   "+BFSI",
-   "Pay not disclosed"
-  ],
-  "first_seen": "2026-10-31",
-  "gcc": true,
-  "sector": "BFSI",
-  "jd_points": [
-   "Own end-to-end program delivery. Turn the product roadmap into an integrated, multi-quarter plan spanning rules, models, data pipelines, platform capabilities, and customer treatments, with clear milestones, owners,…",
-   "Lead the legacy migration. Own the strategy, sequencing, and execution of moving risk strategies to the Risk Decisioning Platform, including parity validation, shadow and champion/challenger testing, cutover, and…",
-   "Align teams and leaders. Partner across data science, modeling, engineering, platform, risk operations, and strategy teams on scope, sequencing, and trade-offs. Resolve cross-org blockers early and influence without…",
-   "Manage dependencies and risk. Make critical paths and dependency maps visible, and anticipate risks to data, models, platform capacity, and infrastructure before they hit the schedule",
-   "Track, report, and govern. Define program metrics and dashboards covering delivery health, strategy performance, and captured savings. Present in program, product, and steering committee reviews, shaping the…",
-   "Raise the bar. Introduce scalable program practices and post-launch retrospectives, and mentor other program managers. What you bring",
-   "Proven experience leading large-scale migrations or platform transitions, including cutover and ramp planning, with ownership of strategy as well as delivery"
-  ],
-  "jd_status": "ok",
-  "themes": [
-   "scrum",
-   "risk",
-   "stakeholders",
-   "metrics",
-   "planning",
-   "release",
-   "ai",
-   "data",
-   "cloud",
-   "people",
-   "resourcing"
-  ]
- },
- {
-  "id": "li-4475969404",
-  "source": "LinkedIn",
-  "title": "Manager, External Data Acquisition and Delivery",
-  "company": "Regeneron",
-  "location": "Greater Hyderabad Area",
-  "city": "Hyderabad",
-  "exp": "",
-  "salary": "",
-  "posted": "14 hours ago",
-  "url": "https://www.linkedin.com/jobs/view/4475969404",
-  "score": 76,
-  "family": "AI/Data Program",
-  "why": "AI/Data Program role; BFSI domain like your CBA and JPMorgan work; overlaps on data, AWS.",
-  "flags": [
-   "Lower experience ask",
-   "+Data",
-   "+BFSI",
-   "Pay not disclosed"
-  ],
-  "first_seen": "2026-10-31",
-  "gcc": true,
-  "sector": "Healthcare & Pharma",
-  "jd_points": [
-   "Act as a key liaison between Clinical Data Management, CROs, external vendors, and study teams to ensure successful external data delivery",
-   "Provide oversight for external data vendors, including onboarding, performance monitoring, issue resolution, and escalation management",
-   "Support protocol reviews, vendor specifications, operational data flows, and data structure requirements",
-   "Monitor data trends, identify risks, and support continuous improvement initiatives across External Data Services",
-   "Mentor and coach junior associates while serving as a Subject Matter Expert across external data domains",
-   "7+ years of experience in External Clinical Data Acquisition or Clinical Data Management within biotechnology, pharmaceutical, or healthcare industries",
-   "Knowledge of regulatory requirements, including 21 CFR Part 11 and ICH-GCP guidelines"
-  ],
-  "jd_status": "ok",
-  "themes": [
-   "scrum",
-   "risk",
-   "metrics",
-   "data",
-   "cloud",
-   "security",
-   "people",
-   "transformation",
-   "resourcing"
-  ]
- },
- {
-  "id": "nk-301026503679",
-  "source": "Naukri",
-  "title": "Project Manager / Scrum Master - SAFe Agile (Finance Technology)",
-  "company": "Papigen",
-  "location": "Remote",
-  "city": "Remote",
-  "exp": "8-15 Yrs",
-  "salary": "",
-  "posted": "1 Day Ago",
-  "url": "https://www.naukri.com/job-listings-project-manager-scrum-master-safe-agile-finance-technology-papigen-private-limited-remote-8-to-15-years-301026503679",
-  "score": 73,
-  "family": "Scrum Master",
-  "why": "Scrum Master role; 8-15 Yrs fits your 14 years; overlaps on SAFe, scrum, agile.",
-  "flags": [
-   "+SAFe",
-   "+Remote",
-   "Pay not disclosed"
-  ],
-  "first_seen": "2026-10-31",
-  "gcc": false,
-  "sector": "",
-  "jd_points": [
-   "Coordinate with Release Train Engineers (RTEs), Product Owners, developers, BAs, QA teams, and stakeholders",
-   "Manage delivery dashboards, sprint boards, risks, dependencies, and decisions in Azure DevOps",
-   "Hands-on experience with Azure DevOps (ADO) for backlogs, sprint boards, dashboards, and delivery metrics",
-   "Strong facilitation, stakeholder management, risk management, and impediment resolution skills",
-   "Ability to track delivery predictability, dependencies, quality, and continuous improvement actions",
-   "Experience in Finance technology, Investment, or Credit Risk portfolios",
-   "Experience coordinating multiple teams within an Agile Release Train. Disclaimer: This job posting has been aggregated from external source. Role details, content, and availability are subject to change."
-  ],
-  "jd_status": "ok",
-  "themes": [
-   "safe",
-   "scrum",
-   "risk",
-   "stakeholders",
-   "metrics",
-   "planning",
-   "release",
-   "cloud",
-   "transformation",
-   "bfsi",
-   "tools"
-  ]
- },
- {
-  "id": "li-4475205442",
-  "source": "LinkedIn",
-  "title": "Director, Program Data Lead",
-  "company": "Novartis India",
-  "location": "Greater Hyderabad Area",
-  "city": "Hyderabad",
-  "exp": "",
-  "salary": "",
-  "posted": "17 hours ago",
-  "url": "https://www.linkedin.com/jobs/view/4475205442",
-  "score": 67,
-  "family": "AI/Data Program",
-  "why": "AI/Data Program role; asks 15+ yrs, in line with your 14; overlaps on data.",
-  "flags": [
-   "+Data",
-   "Pay not disclosed"
-  ],
-  "first_seen": "2026-10-31",
-  "gcc": true,
-  "sector": "Healthcare & Pharma",
-  "jd_points": [
-   "Own portfolio-level prioritization, coordination, dependency management, and integration of data strategies across multiple programs",
-   "Provide people leadership, coaching, mentoring, and performance oversight for Program Leads while developing organizational capability",
-   "Serve as the primary escalation and decision-making authority for program-level data, delivery, quality, and stakeholder issues",
-   "Ensure proactive risk management, issue resolution, Quality by Design implementation, and adherence to lean data principles across the portfolio",
-   "Collaborate with standards, vendor, and delivery teams to drive scalable, fit-for-purpose solutions and continuous improvement of data strategy practices",
-   "Enhance program predictability, stakeholder experience, and operational excellence while contributing to DU-level capability, resource, and operating model decisions",
-   "Experienced in managing complexity across portfolios, driving alignment and execution across diverse studies, stakeholders, and geographies"
-  ],
-  "jd_status": "ok",
-  "themes": [
-   "scrum",
-   "risk",
-   "stakeholders",
-   "metrics",
-   "planning",
-   "ai",
-   "people",
-   "transformation",
-   "resourcing"
   ]
  }
 ]
