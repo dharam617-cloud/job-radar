@@ -1,5 +1,38 @@
 [
  {
+  "id": "li-4502132124",
+  "source": "LinkedIn",
+  "title": "IRIS Data Governance & Controls Delivery Manager",
+  "company": "Standard Chartered India",
+  "location": "Chennai, Tamil Nadu, India",
+  "city": "Chennai",
+  "exp": "",
+  "salary": "",
+  "posted": "46 minutes ago",
+  "url": "https://www.linkedin.com/jobs/view/4502132124",
+  "score": 73,
+  "family": "AI/Data Program",
+  "why": "AI/Data Program role at a BFSI GCC; BFSI domain like your CBA and JPMorgan work; overlaps on data, data governance.",
+  "flags": [
+   "Experience not stated",
+   "+Data",
+   "+BFSI",
+   "Outside first-preference cities",
+   "Pay not disclosed",
+   "JD not read yet"
+  ],
+  "gcc": true,
+  "sector": "BFSI",
+  "first_seen": "2026-12-16",
+  "jd_tries": 1,
+  "jd_status": "unavailable",
+  "themes": [
+   "ai",
+   "data",
+   "security"
+  ]
+ },
+ {
   "id": "nk-151226503526",
   "source": "Naukri",
   "title": "Technical Project Manager - Integrations",
@@ -43,6 +76,36 @@
   ]
  },
  {
+  "id": "nk-161226015602",
+  "source": "Naukri",
+  "title": "Scrum Master",
+  "company": "Naukri Assist",
+  "location": "Chennai, Pune, Bengaluru",
+  "city": "Bengaluru",
+  "exp": "10-15 Yrs",
+  "salary": "",
+  "posted": "Few Hours Ago",
+  "url": "https://www.naukri.com/job-listings-scrum-master-naukri-assist-pune-chennai-bengaluru-10-to-15-years-161226015602",
+  "score": 66,
+  "family": "Scrum Master",
+  "why": "Scrum Master role; 10-15 Yrs fits your 14 years; overlaps on scrum, agile.",
+  "flags": [
+   "Pay not disclosed"
+  ],
+  "gcc": false,
+  "sector": "",
+  "first_seen": "2026-12-16",
+  "jd_points": [
+   "Should be flexible to support weekend activities whenever need arises such as deployment",
+   "Should have good communication and analytic skills with exemplary co-ordination skills and be driving for results"
+  ],
+  "jd_status": "ok",
+  "themes": [
+   "scrum",
+   "release"
+  ]
+ },
+ {
   "id": "nk-151226011534",
   "source": "Naukri",
   "title": "Functional Project Manager",
@@ -73,6 +136,64 @@
    "stakeholders",
    "planning",
    "resourcing"
+  ]
+ },
+ {
+  "id": "nk-161226502081",
+  "source": "Naukri",
+  "title": "Manager, Technical Programs",
+  "company": "Xoom",
+  "location": "Bengaluru",
+  "city": "Bengaluru",
+  "exp": "10-15 Yrs",
+  "salary": "",
+  "posted": "Just Now",
+  "url": "https://www.naukri.com/job-listings-manager-technical-programs-xoom-inc-bengaluru-10-to-15-years-161226502081",
+  "score": 65,
+  "family": "Technical Program Manager",
+  "why": "Technical Program Manager role; 10-15 Yrs fits your 14 years; overlaps on scrum, agile.",
+  "flags": [
+   "Pay not disclosed"
+  ],
+  "gcc": false,
+  "sector": "",
+  "first_seen": "2026-12-16",
+  "jd_points": [
+   "5+ years relevant experience and a Bachelor s degree OR Any equivalent combination of education and experience",
+   "Actively coach Product Owners,Scrum Masters,and Delivery teams in order to promote successful adoption of agile practices Minimum"
+  ],
+  "jd_status": "ok",
+  "themes": [
+   "scrum"
+  ]
+ },
+ {
+  "id": "nk-161226502182",
+  "source": "Naukri",
+  "title": "Senior Program Manager, Technical",
+  "company": "Xoom",
+  "location": "Chennai, Bengaluru",
+  "city": "Bengaluru",
+  "exp": "10-15 Yrs",
+  "salary": "",
+  "posted": "Just Now",
+  "url": "https://www.naukri.com/job-listings-senior-program-manager-technical-xoom-inc-chennai-bengaluru-10-to-15-years-161226502182",
+  "score": 63,
+  "family": "Program Manager",
+  "why": "Program Manager role; 10-15 Yrs fits your 14 years; overlaps on scrum, agile.",
+  "flags": [
+   "Pay not disclosed"
+  ],
+  "gcc": false,
+  "sector": "",
+  "first_seen": "2026-12-16",
+  "jd_points": [
+   "5+ years relevant experience and a Bachelor s degree OR Any equivalent combination of education and experience",
+   "Actively coach Product Owners,Scrum Masters,and Delivery teams in order to promote successful adoption of agile practices Minimum Qualifications"
+  ],
+  "jd_status": "ok",
+  "themes": [
+   "scrum"
   ]
  },
  {
@@ -132,6 +253,32 @@
   "sector": "BFSI",
   "first_seen": "2026-12-16",
   "themes": []
+ },
+ {
+  "id": "li-4503068592",
+  "source": "LinkedIn",
+  "title": "Agile Scrum Master",
+  "company": "Sopra Steria",
+  "location": "Bengaluru, Karnataka, India",
+  "city": "Bengaluru",
+  "exp": "",
+  "salary": "",
+  "posted": "1 hour ago",
+  "url": "https://www.linkedin.com/jobs/view/4503068592",
+  "score": 60,
+  "family": "Scrum Master",
+  "why": "Scrum Master role; overlaps on scrum, agile.",
+  "flags": [
+   "Experience not stated",
+   "Pay not disclosed",
+   "JD not read yet"
+  ],
+  "gcc": false,
+  "sector": "",
+  "first_seen": "2026-12-16",
+  "themes": [
+   "scrum"
+  ]
  },
  {
   "id": "nk-051026021993",
