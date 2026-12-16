@@ -1,5 +1,26 @@
 [
  {
+  "at": "2026-12-16T07:30:28+05:30",
+  "sources": {
+   "LinkedIn": {
+    "ok": true,
+    "fetched": 354,
+    "error": "rate-limited by LinkedIn"
+   },
+   "Naukri": {
+    "ok": true,
+    "fetched": 98,
+    "error": null,
+    "diag": "home 200 'Jobs - Recruitment - Job Search - Employ'"
+   }
+  },
+  "scanned": 452,
+  "added": 0,
+  "not_gcc_dropped": 0,
+  "not_gcc_top": [],
+  "jd_backfilled": 0
+ },
+ {
   "at": "2026-12-16T02:18:27+05:30",
   "sources": {
    "LinkedIn": {
@@ -1438,29 +1459,6 @@
    "AiDASH",
    "Cognizant",
    "Vedic Systems"
-  ],
-  "jd_backfilled": 0
- },
- {
-  "at": "2026-11-10T06:22:44+05:30",
-  "sources": {
-   "LinkedIn": {
-    "ok": true,
-    "fetched": 400,
-    "error": null
-   },
-   "Naukri": {
-    "ok": true,
-    "fetched": 32,
-    "error": null,
-    "diag": "home 200 'Jobs - Recruitment - Job Search - Employ'"
-   }
-  },
-  "scanned": 432,
-  "added": 4,
-  "not_gcc_dropped": 1,
-  "not_gcc_top": [
-   "HCLTech"
   ],
   "jd_backfilled": 0
  }
