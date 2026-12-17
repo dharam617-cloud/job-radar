@@ -1,5 +1,28 @@
 [
  {
+  "at": "2026-12-17T07:30:33+05:30",
+  "sources": {
+   "LinkedIn": {
+    "ok": true,
+    "fetched": 297,
+    "error": "rate-limited by LinkedIn"
+   },
+   "Naukri": {
+    "ok": true,
+    "fetched": 91,
+    "error": null,
+    "diag": "home 200 'Jobs - Recruitment - Job Search - Employ'"
+   }
+  },
+  "scanned": 388,
+  "added": 3,
+  "not_gcc_dropped": 1,
+  "not_gcc_top": [
+   "Coforge"
+  ],
+  "jd_backfilled": 0
+ },
+ {
   "at": "2026-12-16T18:17:57+05:30",
   "sources": {
    "LinkedIn": {
@@ -1434,32 +1457,5 @@
    "Thoughtworks"
   ],
   "jd_backfilled": 0
- },
- {
-  "at": "2026-11-11T07:30:46+05:30",
-  "sources": {
-   "LinkedIn": {
-    "ok": true,
-    "fetched": 410,
-    "error": null
-   },
-   "Naukri": {
-    "ok": true,
-    "fetched": 37,
-    "error": null,
-    "diag": "home 200 'Jobs - Recruitment - Job Search - Employ'"
-   }
-  },
-  "scanned": 447,
-  "added": 7,
-  "not_gcc_dropped": 5,
-  "not_gcc_top": [
-   "Synectics APAC",
-   "Anblicks",
-   "AiDASH",
-   "Pyramid It Consulting",
-   "Virtusa"
-  ],
-  "jd_backfilled": 1
  }
 ]
