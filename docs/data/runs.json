@@ -1,5 +1,29 @@
 [
  {
+  "at": "2026-12-17T13:10:10+05:30",
+  "sources": {
+   "LinkedIn": {
+    "ok": true,
+    "fetched": 347,
+    "error": "rate-limited by LinkedIn"
+   },
+   "Naukri": {
+    "ok": true,
+    "fetched": 100,
+    "error": null,
+    "diag": "home 200 'Jobs - Recruitment - Job Search - Employ'"
+   }
+  },
+  "scanned": 447,
+  "added": 2,
+  "not_gcc_dropped": 2,
+  "not_gcc_top": [
+   "Narwal",
+   "Happiest Minds Technologies"
+  ],
+  "jd_backfilled": 0
+ },
+ {
   "at": "2026-12-17T07:30:33+05:30",
   "sources": {
    "LinkedIn": {
@@ -1431,30 +1455,6 @@
    "Quest Global",
    "Capgemini Invent",
    "Infosys"
-  ],
-  "jd_backfilled": 0
- },
- {
-  "at": "2026-11-11T13:40:48+05:30",
-  "sources": {
-   "LinkedIn": {
-    "ok": true,
-    "fetched": 423,
-    "error": null
-   },
-   "Naukri": {
-    "ok": true,
-    "fetched": 48,
-    "error": null,
-    "diag": "home 200 'Jobs - Recruitment - Job Search - Employ'"
-   }
-  },
-  "scanned": 471,
-  "added": 3,
-  "not_gcc_dropped": 2,
-  "not_gcc_top": [
-   "Grayde.ai",
-   "Thoughtworks"
   ],
   "jd_backfilled": 0
  }

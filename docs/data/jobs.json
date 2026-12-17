@@ -87,6 +87,59 @@
   ]
  },
  {
+  "id": "li-4501645786",
+  "source": "LinkedIn",
+  "title": "Data Delivery & Practice Leader",
+  "company": "Narwal",
+  "location": "Hyderabad, Telangana, India",
+  "city": "Hyderabad",
+  "exp": "",
+  "salary": "",
+  "posted": "1 hour ago",
+  "url": "https://www.linkedin.com/jobs/view/4501645786",
+  "score": 61,
+  "family": "AI/Data Program",
+  "why": "AI/Data Program role; overlaps on data.",
+  "flags": [
+   "Experience not stated",
+   "+Data",
+   "Pay not disclosed",
+   "JD not read yet"
+  ],
+  "gcc": false,
+  "sector": "",
+  "first_seen": "2026-12-17",
+  "themes": [
+   "ai"
+  ]
+ },
+ {
+  "id": "nk-171226014198",
+  "source": "Naukri",
+  "title": "Technical Program Manager | Bengaluru (Immediate Joiners Preferred)",
+  "company": "Happiest Minds Technologies",
+  "location": "Bengaluru",
+  "city": "Bengaluru",
+  "exp": "13-17 Yrs",
+  "salary": "",
+  "posted": "Just Now",
+  "url": "https://www.naukri.com/job-listings-technical-program-manager-bengaluru-immediate-joiners-preferred-happiest-minds-technologies-bengaluru-13-to-17-years-171226014198",
+  "score": 61,
+  "family": "Technical Program Manager",
+  "why": "Technical Program Manager role; 13-17 Yrs fits your 14 years; overlaps on agile.",
+  "flags": [
+   "Pay not disclosed"
+  ],
+  "gcc": false,
+  "sector": "",
+  "first_seen": "2026-12-17",
+  "jd_points": [
+   "Notice Period: Immediate Joiners Preferred Experience in IT Services organizations preferred Strong experience in Technical Program Management and Software Engineering Delivery Good understanding of SDLC,Agile and…"
+  ],
+  "jd_status": "ok",
+  "themes": []
+ },
+ {
   "id": "li-4502132124",
   "source": "LinkedIn",
   "title": "IRIS Data Governance & Controls Delivery Manager",
