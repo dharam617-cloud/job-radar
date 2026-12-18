@@ -1,5 +1,259 @@
 [
  {
+  "id": "li-4502014562",
+  "source": "LinkedIn",
+  "title": "IND Senior Scrum Master",
+  "company": "The Hartford India",
+  "location": "Greater Hyderabad Area",
+  "city": "Hyderabad",
+  "exp": "",
+  "salary": "",
+  "posted": "8 hours ago",
+  "url": "https://www.linkedin.com/jobs/view/4502014562",
+  "score": 93,
+  "family": "Scrum Master",
+  "why": "Scrum Master role at a BFSI GCC; BFSI domain like your CBA and JPMorgan work; overlaps on SAFe, scrum, agile, data, analytics.",
+  "flags": [
+   "Lower experience ask",
+   "+SAFe",
+   "+AI",
+   "+BFSI",
+   "Pay not disclosed"
+  ],
+  "gcc": true,
+  "sector": "BFSI",
+  "first_seen": "2026-12-18",
+  "jd_points": [
+   "Coach and mentor junior Scrum Masters and team members to build agile capabilities and problem-solving skills",
+   "5+ years of experience in project management, including planning, execution, stakeholder coordination, and delivery of complex AI & Data Engineering initiatives within Agile frameworks",
+   "3+ years of experience leading within a Data organization focused on implementation of Large-Scale AI and/or Data & Analytics Cloud Transformation initiatives",
+   "3+ years of experience leading initiatives with cross-functional teams, managing dependencies and aligning project outcomes with business objectives & timelines",
+   "Financial acumen with ability to understand and manage budgets, track financial metrics and ensure alignment of project deliverables with financial objective",
+   "SAFe certification and Kanban certification are a plus",
+   "Certifications in AI, or GCP or Snowflake What We Offer"
+  ],
+  "jd_status": "ok",
+  "themes": [
+   "safe",
+   "scrum",
+   "risk",
+   "stakeholders",
+   "metrics",
+   "planning",
+   "ai",
+   "data",
+   "cloud",
+   "people",
+   "transformation",
+   "resourcing"
+  ]
+ },
+ {
+  "id": "li-4502409558",
+  "source": "LinkedIn",
+  "title": "Scrum Master",
+  "company": "Mizuho",
+  "location": "Pune City, Maharashtra, India",
+  "city": "Pune",
+  "exp": "",
+  "salary": "",
+  "posted": "13 hours ago",
+  "url": "https://www.linkedin.com/jobs/view/4502409558",
+  "score": 93,
+  "family": "Scrum Master",
+  "why": "Scrum Master role at a BFSI GCC; asks 10+ yrs, in line with your 14; BFSI domain like your CBA and JPMorgan work; overlaps on SAFe, scrum, agile, data, AWS.",
+  "flags": [
+   "+SAFe",
+   "+Data",
+   "+BFSI",
+   "Outside first-preference cities",
+   "Pay not disclosed"
+  ],
+  "gcc": true,
+  "sector": "BFSI",
+  "first_seen": "2026-12-18",
+  "jd_points": [
+   "Ensure consistent sprint execution, tracking velocity, burndown, and delivery commitments",
+   "Drive incremental and continuous delivery aligned with business goals Team Enablement & Coaching",
+   "Mentor team members on Agile practices, DevOps alignment, and delivery discipline Impediment & Risk Management",
+   "Escalate critical issues to stakeholders with clear mitigation strategies Stakeholder Management",
+   "Provide transparent status reporting, sprint metrics, and delivery insights",
+   "Track and report key Agile metrics: Velocity, Sprint Burndown, Cycle Time, Defect Leakage",
+   "Utilize tools like JIRA, Azure DevOps, Confluence for backlog and sprint tracking"
+  ],
+  "jd_status": "ok",
+  "themes": [
+   "scrum",
+   "risk",
+   "stakeholders",
+   "metrics",
+   "release",
+   "cloud",
+   "people",
+   "tools"
+  ]
+ },
+ {
+  "id": "li-4501662414",
+  "source": "LinkedIn",
+  "title": "Senior Technical Program Manager- AI & LLM",
+  "company": "ZF Group",
+  "location": "Hyderabad, Telangana, India",
+  "city": "Hyderabad",
+  "exp": "",
+  "salary": "",
+  "posted": "17 hours ago",
+  "url": "https://www.linkedin.com/jobs/view/4501662414",
+  "score": 80,
+  "family": "Technical Program Manager",
+  "why": "Technical Program Manager role at a Manufacturing & Engineering GCC; asks 16+ yrs, in line with your 14; overlaps on SAFe, data, LLMs.",
+  "flags": [
+   "+SAFe",
+   "+AI",
+   "Pay not disclosed"
+  ],
+  "gcc": true,
+  "sector": "Manufacturing & Engineering",
+  "first_seen": "2026-12-18",
+  "jd_points": [
+   "We build AI agents and data products that support automotive systems and software engineering. The team has an agentic AI platform group and a data engineering group, working with engineering users in India and Germany",
+   "The Technical Program Manager owns delivery across the agentic AI and data teams: scope, schedule, cost and business value. The role is the main delivery contact for stakeholders",
+   "Own the cross-team roadmap, dependencies, milestones and release plans",
+   "Run planning and delivery tracking with engineering leads, and manage risks and escalations",
+   "Negotiate scope, priorities, timelines and resources with stakeholders, and reach agreement on trade-offs when demand exceeds capacity",
+   "Coordinate cloud infrastructure and access requests with platform, network and security teams",
+   "Manage budgets, estimates and business cases, and report status to leadership"
+  ],
+  "jd_status": "ok",
+  "themes": [
+   "risk",
+   "stakeholders",
+   "planning",
+   "release",
+   "ai",
+   "data",
+   "cloud",
+   "security",
+   "resourcing"
+  ]
+ },
+ {
+  "id": "li-4501663144",
+  "source": "LinkedIn",
+  "title": "Program Manager- AI Enablement and Risk Operations Excellence",
+  "company": "Urban Company",
+  "location": "Gurugram, Haryana, India",
+  "city": "Delhi NCR",
+  "exp": "",
+  "salary": "",
+  "posted": "18 hours ago",
+  "url": "https://www.linkedin.com/jobs/view/4501663144",
+  "score": 80,
+  "family": "AI/Data Program",
+  "why": "AI/Data Program role; BFSI domain like your CBA and JPMorgan work; overlaps on SAFe, data, LLMs.",
+  "flags": [
+   "Lower experience ask",
+   "+SAFe",
+   "+AI",
+   "+BFSI",
+   "Pay not disclosed"
+  ],
+  "gcc": false,
+  "sector": "",
+  "first_seen": "2026-12-18",
+  "jd_points": [
+   "Audit every T&S process end-to-end (SOS, Central, LERT, InstaHelp, investigations, QA, RCA, reporting) and identify where AI can take over judgement or effort",
+   "Measure every automation on a clear metric: hours saved, errors reduced, response time cut, cost removed. 3.",
+   "Own fraud detection as a core charter — hoax bookings, padded jobs, collusion between partners and customers, payout fraud, rating manipulation, identity fraud and whatever surfaces next",
+   "Mine T&S data with SQL to find fraud patterns before they scale; build detection rules, scorecards and ML/AI-assisted signals",
+   "Build the fraud intelligence layer: live dashboards, anomaly alerts and loss sizing that tell leadership where risk is building. 4.",
+   "4-5 years in AI automation and fraud/risk",
+   "Deep hands-on comfort with AI tools : building with LLMs, prompt engineering, lightweight agents, workflow automation. We want someone who has shipped AI solutions, not just read about them"
+  ],
+  "jd_status": "ok",
+  "themes": [
+   "risk",
+   "metrics",
+   "planning",
+   "ai",
+   "security",
+   "resourcing",
+   "bfsi"
+  ]
+ },
+ {
+  "id": "nk-171226039502",
+  "source": "Naukri",
+  "title": "Technical Project Manager",
+  "company": "Exactspace Technologies",
+  "location": "Bengaluru(Indira Nagar Stage 2)",
+  "city": "Bengaluru",
+  "exp": "10-14 Yrs",
+  "salary": "",
+  "posted": "1 Day Ago",
+  "url": "https://www.naukri.com/job-listings-technical-project-manager-exactspace-technologies-bengaluru-10-to-14-years-171226039502",
+  "score": 74,
+  "family": "Project Manager",
+  "why": "Project Manager role; 10-14 Yrs fits your 14 years; overlaps on SAFe, scrum, agile, data, AWS.",
+  "flags": [
+   "+SAFe",
+   "+Data",
+   "Pay not disclosed"
+  ],
+  "gcc": false,
+  "sector": "",
+  "first_seen": "2026-12-18",
+  "jd_points": [
+   "You will work closely with engineering, product, and executive teams to deliver high-impact projects while managing timelines, risks, and dependencies",
+   "The ideal candidate has a strong technical background, excellent project management skills, and the ability to work with cross-functional teams to drive projects from initiation to completion",
+   "Required Skills and Qualifications : Bachelor’s degree in Computer Science, Engineering, Information Technology, or a related field. 10 to 14 years of relevant experience in technical project management, software…",
+   "Familiarity with CI/CD pipelines, microservices, and API integration",
+   "Experience with agile methodologies (Scrum, Kanban) and project management tools (JIRA, Trello, Asana, or Microsoft Project)",
+   "Experience with risk management, technical leadership, and quality assurance",
+   "Experience in a startup or scale-up environment Familiarity with cloud platforms (AWS, GCP, Azure) and modern development practices PMP, CSM, SAFe, or similar certification (helpful, not required) Experience with…"
+  ],
+  "jd_status": "ok",
+  "themes": [
+   "safe",
+   "scrum",
+   "risk",
+   "stakeholders",
+   "planning",
+   "release",
+   "cloud",
+   "tools"
+  ]
+ },
+ {
+  "id": "nk-171226501930",
+  "source": "Naukri",
+  "title": "Tech Program Manager - Delivery Gov, Enablement (Offshore Lead)",
+  "company": "Iron Mountain",
+  "location": "Bengaluru",
+  "city": "Bengaluru",
+  "exp": "10-15 Yrs",
+  "salary": "",
+  "posted": "1 Day Ago",
+  "url": "https://www.naukri.com/job-listings-tech-program-manager-delivery-gov-enablement-offshore-lead-regency-technologies-bengaluru-10-to-15-years-171226501930",
+  "score": 67,
+  "family": "Program Manager",
+  "why": "Program Manager role; 10-15 Yrs fits your 14 years; overlaps on AI.",
+  "flags": [
+   "+AI",
+   "Pay not disclosed"
+  ],
+  "gcc": false,
+  "sector": "",
+  "first_seen": "2026-12-18",
+  "jd_points": [
+   "Solid development background in Python,Go,Java,and UI technologies,alongside hands-on experience with AI technologies and agents"
+  ],
+  "jd_status": "ok",
+  "themes": [
+   "ai"
+  ]
+ },
+ {
   "id": "li-4503241589",
   "source": "LinkedIn",
   "title": "Associate - Scrum Master",
@@ -23,9 +277,24 @@
   "sector": "BFSI",
   "first_seen": "2026-12-17",
   "jd_tries": 1,
-  "jd_status": "unavailable",
+  "jd_status": "ok",
   "themes": [
-   "scrum"
+   "safe",
+   "scrum",
+   "stakeholders",
+   "metrics",
+   "planning",
+   "transformation",
+   "tools"
+  ],
+  "jd_points": [
+   "Partner with Product Owners to ensure a well-groomed and prioritized backlog",
+   "Track and report sprint progress, velocity, and other Agile metrics using **JIRA**",
+   "Coordinate with stakeholders to ensure alignment on goals, scope, and timelines",
+   "**Mandatory: Strong hands-on experience with JIRA** (boards, workflows, dashboards, reports)",
+   "Solid understanding of Scrum, Agile, and Lean principles",
+   "Ability to coach teams and stakeholders at different levels of Agile maturity",
+   "Scrum Master certification (CSM, PSM I/II, SAFe Scrum Master, or equivalent)"
   ]
  },
  {
@@ -165,11 +434,22 @@
   "sector": "BFSI",
   "first_seen": "2026-12-16",
   "jd_tries": 1,
-  "jd_status": "unavailable",
+  "jd_status": "ok",
   "themes": [
-   "ai",
+   "risk",
+   "stakeholders",
+   "planning",
    "data",
    "security"
+  ],
+  "jd_points": [
+   "The role ensures coordinated execution across Finance, Technology, Operations and data stakeholders, with clear requirements, control design, metadata documentation, control inventory management, Data by Design and…",
+   "Workstream delivery: Manage assigned Data Governance and Controls deliverables under Programme IRIS, ensuring alignment with the integrated programme plan and delivery of agreed milestones, timelines, dependencies…",
+   "Control implementation: Coordinate with Technology, Operations, Data Domain Owners, Downstream Process Owners and Report Owners to implement Metadata, Accuracy, Completeness & Consistency controls, resolving…",
+   "Data Handshakes and upstream engagement: Support Finance data and report owners in agreeing Data Handshakes with upstream source-data providers and coordinate completion of required data quality controls in line with…",
+   "Programme Plan: Ensure the project/programme plan for the Data Governance & controls workstream is up to date, revised with relevant approvals and communicate the plans to working groups and relevant forums and…",
+   "Communications: Manage Effective communications of the workstream progress updates, delivery plans, timelines, dependencies, risk and issues to the working group, forums, workstream PM, Programme Manager, Workstream…",
+   "Support to workstream leadership: Assist the IRIS Data & Governance Controls Delivery Lead in maintaining an accurate and current workstream plan, ensuring activities, milestones and dependencies remain aligned with…"
   ]
  },
  {
@@ -491,9 +771,26 @@
   "sector": "BFSI",
   "first_seen": "2026-12-14",
   "jd_tries": 1,
-  "jd_status": "unavailable",
+  "jd_status": "ok",
   "themes": [
-   "scrum"
+   "scrum",
+   "risk",
+   "stakeholders",
+   "metrics",
+   "planning",
+   "release",
+   "cloud",
+   "resourcing",
+   "tools"
+  ],
+  "jd_points": [
+   "Develop and maintain project plans, delivery schedules, milestones, resource allocation plans, and release roadmaps",
+   "Monitor and report key delivery metrics, including Sprint Velocity, Burndown Charts, Sprint Commitments, Delivery Predictability, and Release Readiness",
+   "Manage scope changes, resource constraints, competing priorities, and cross-team dependencies to ensure delivery commitments are met",
+   "Extensive experience in project planning, execution, monitoring, risk management, dependency management, and delivery governance",
+   "Hands-on experience with project management tools such as JIRA, Confluence, Microsoft Project, Azure DevOps, and Microsoft Excel",
+   "Experience preparing project dashboards, Sprint reports, RAID logs, milestone trackers, and management presentations",
+   "Strong hands-on experience in Agile Scrum methodologies, project planning, delivery tracking, risk management, and stakeholder communication"
   ]
  },
  {
@@ -2126,9 +2423,26 @@
   "sector": "",
   "first_seen": "2026-12-04",
   "jd_tries": 1,
-  "jd_status": "unavailable",
+  "jd_status": "ok",
   "themes": [
-   "ai"
+   "risk",
+   "planning",
+   "release",
+   "ai",
+   "data",
+   "cloud",
+   "security",
+   "transformation",
+   "resourcing"
+  ],
+  "jd_points": [
+   "Define the Agentic AI strategy and roadmap, aligned to enterprise digital transformation, regulatory priorities, and growth objectives",
+   "Own end to end delivery of agentic AI initiatives from discovery and feasibility through architecture, build, production deployment, and value realization",
+   "Lead and direct cross functional squads (AI/ML engineers, data scientists, domain SMEs, platform/IT, risk/compliance) to deliver robust, scalable Solution on time and on budget",
+   "Knowledge of industry best practices in automation, governance, process improvement, and change management for enterprise adoption",
+   "Experience: 18+ years of progressive leadership in technology, strategic consulting, or complex program delivery; 5+ years driving GenAI/agentic AI programs at enterprise scale",
+   "Deep expertise in modern AI/ML technology stacks, proficiency with leading cloud platforms (Azure, GCP), strong understanding of data governance principles, and hands-on experience in API integration with core…",
+   "Cloud & AI services: Azure AI Foundry/Agent Service, Copilot Studio, Azure OpenAI (or equivalents AWS Sagemaker, GCP Vertex AI); strong MLOps/AIOps patterns and CI/CD for ML"
   ]
  },
  {
@@ -11720,1020 +12034,6 @@
   "themes": [
    "release",
    "cloud"
-  ]
- },
- {
-  "id": "cur-01",
-  "source": "Curated",
-  "title": "Manager, Technical Scrum Lead",
-  "company": "Vanguard",
-  "location": "Hyderabad",
-  "city": "Hyderabad",
-  "exp": "",
-  "salary": "",
-  "posted": "Reposted Oct–Nov 2026 (Built In, Foundit)",
-  "url": "https://builtin.com/job/manager-technical-scrum-lead/9761915",
-  "score": 84,
-  "family": "Scrum Master",
-  "why": "New AI/cloud tech centre; wants CSM or SAFe Agilist (you have both). People-manager role with BFSI asset-management domain.",
-  "flags": [
-   "Curated by Claude",
-   "Confirm it's still open",
-   "+BFSI",
-   "+AI"
-  ],
-  "gcc": true,
-  "sector": "BFSI",
-  "first_seen": "2026-11-02",
-  "jd_points": [
-   "Lead and coach high-performing agile teams delivering enterprise technology products",
-   "Hire and manage staff; embed Agile/Scrum best practices across the teams",
-   "Facilitate scrum ceremonies including sprint planning, demos and iteration meetings",
-   "Remove impediments, align stakeholders, and manage backlogs and planning",
-   "Track team metrics and drive continuous improvement across cross-functional teams",
-   "Experience with agile tools such as JIRA or Azure DevOps",
-   "Preferred certifications: CSM, SAFe Agilist, PMI-ACP or ICAgile Certified Professional"
-  ],
-  "jd_status": "ok",
-  "themes": [
-   "safe",
-   "scrum",
-   "risk",
-   "stakeholders",
-   "metrics",
-   "release",
-   "cloud",
-   "people",
-   "transformation",
-   "tools"
-  ]
- },
- {
-  "id": "cur-02",
-  "source": "Curated",
-  "title": "Lead Scrum Master – Data Asset Management (CAO Tech)",
-  "company": "Wells Fargo",
-  "location": "Hyderabad",
-  "city": "Hyderabad",
-  "exp": "",
-  "salary": "",
-  "posted": "Job ID R-400712",
-  "url": "https://themuse.com/jobs/wellsfargo/lead-scrum-master-ed6aca",
-  "score": 84,
-  "family": "Scrum Master",
-  "why": "Data asset management fits your Alation/CDAO data-governance work. SAFe experience asked for.",
-  "flags": [
-   "Curated by Claude",
-   "Confirm it's still open",
-   "+BFSI"
-  ],
-  "gcc": true,
-  "sector": "BFSI",
-  "first_seen": "2026-11-02",
-  "jd_points": [
-   "Lead Scrum Master for the Data Asset Management area in Technology for the Chief Administration Office",
-   "5+ years of Agile Scrum Master experience",
-   "Experience with the Scaled Agile Framework",
-   "Accredited Scrum and Kanban certifications",
-   "Hybrid role, on-site at the stated Hyderabad location part of the week"
-  ],
-  "jd_status": "ok",
-  "themes": [
-   "safe",
-   "scrum",
-   "bfsi"
-  ]
- },
- {
-  "id": "cur-03",
-  "source": "Curated",
-  "title": "IAM – Senior Scrum Master",
-  "company": "Wells Fargo",
-  "location": "Bengaluru",
-  "city": "Bengaluru",
-  "exp": "",
-  "salary": "",
-  "posted": "Reposted recently on Built In",
-  "url": "https://builtin.com/job/iam-senior-scrum-master/9145963",
-  "score": 84,
-  "family": "Scrum Master",
-  "why": "Identity & Access Management fits your vulnerability-management coordination at CBA. Bengaluru hybrid.",
-  "flags": [
-   "Curated by Claude",
-   "Confirm it's still open",
-   "+BFSI"
-  ],
-  "gcc": true,
-  "sector": "BFSI",
-  "first_seen": "2026-11-02",
-  "jd_points": [
-   "Senior Scrum Master for the Identity & Access Management (IAM) technology area, Bengaluru, hybrid",
-   "Facilitate the scrum process with cross-functional teams and optimise team performance (typical of Wells Fargo Senior Scrum Master roles)",
-   "4+ years of Agile Scrum Master experience; able to manage 2–3 feature teams",
-   "Scrum Master / Agile / SAFe certification preferred"
-  ],
-  "jd_status": "ok",
-  "themes": [
-   "safe",
-   "scrum",
-   "security"
-  ]
- },
- {
-  "id": "cur-04",
-  "source": "Curated",
-  "title": "Sr. Scrum Master – AI Products & Platforms",
-  "company": "Amgen",
-  "location": "Hyderabad",
-  "city": "Hyderabad",
-  "exp": "",
-  "salary": "",
-  "posted": "Posted 16 Mar 2026 (R-238919) – check it's still open",
-  "url": "https://careers.amgen.com/en/job/hyderabad/sr-scrum-master-ai-products-and-platforms/87/92334117952",
-  "score": 84,
-  "family": "Scrum Master",
-  "why": "AI & Data org; CSM mandatory, 8+ yrs. Your Agentic AI / RAG certifications set you apart.",
-  "flags": [
-   "Curated by Claude",
-   "Confirm it's still open",
-   "+AI"
-  ],
-  "gcc": true,
-  "sector": "Healthcare & Pharma",
-  "first_seen": "2026-11-02",
-  "jd_points": [
-   "Enable cross-functional teams to deliver enterprise AI solutions with speed, quality and predictability",
-   "Collaborate with Product Management, Engineering and Go-To-Market teams to coordinate releases, manage change and drive adoption of AI products",
-   "Help scrum teams reach higher scrum maturity and accelerate delivery focused on business outcomes",
-   "Monitor and report team progress against sprint goals and team objectives",
-   "8+ years of relevant experience",
-   "Certified Scrum Master or SAFe Scrum Master (mandatory)"
-  ],
-  "jd_status": "ok",
-  "themes": [
-   "safe",
-   "scrum",
-   "metrics",
-   "release",
-   "ai",
-   "cloud",
-   "transformation"
-  ]
- },
- {
-  "id": "cur-05",
-  "source": "Curated",
-  "title": "AI Platform Scrum Master",
-  "company": "Amgen",
-  "location": "Hyderabad",
-  "city": "Hyderabad",
-  "exp": "",
-  "salary": "",
-  "posted": "Listed on Amgen job feed",
-  "url": "https://easterseals.dejobs.org/hyderabad-ind/ai-platform-scrum-master/4F8746C10037451DA3A9520CDCF8302A/job",
-  "score": 84,
-  "family": "Scrum Master",
-  "why": "Asks for 10–12 yrs with SAFe; servant-leader role for a platform team.",
-  "flags": [
-   "Curated by Claude",
-   "Confirm it's still open",
-   "+AI"
-  ],
-  "gcc": true,
-  "sector": "Healthcare & Pharma",
-  "first_seen": "2026-11-02",
-  "jd_points": [
-   "Servant leader and coach for an AI Platform Team",
-   "Partner with the Product Owner to track team metrics and guide the team towards high performance",
-   "Guide the team to become a self-managing unit",
-   "Take part in Amgen's Scrum Master communities of practice",
-   "10–12 years of experience with SAFe, software, systems and Agile business processes",
-   "SAFe Scrum Master certification preferred"
-  ],
-  "jd_status": "ok",
-  "themes": [
-   "safe",
-   "scrum",
-   "metrics",
-   "ai",
-   "cloud"
-  ]
- },
- {
-  "id": "cur-07",
-  "source": "Curated",
-  "title": "Senior Staff Scrum Master – Modernization Engineering",
-  "company": "TJX",
-  "location": "Hyderabad",
-  "city": "Hyderabad",
-  "exp": "",
-  "salary": "",
-  "posted": "Seen in similar-jobs lists (refresh.cv)",
-  "url": "https://refresh.cv/jobs/amgen/e252be14-5d83-4b12-b604-491407f9a27c?lang=zh",
-  "score": 84,
-  "family": "Scrum Master",
-  "why": "Retail GCC; senior staff level matches your 14 yrs.",
-  "flags": [
-   "Curated by Claude",
-   "Confirm it's still open"
-  ],
-  "gcc": true,
-  "sector": "Retail & Consumer",
-  "first_seen": "2026-11-02",
-  "jd_points": [],
-  "jd_status": "unavailable",
-  "themes": [
-   "scrum",
-   "cloud"
-  ]
- },
- {
-  "id": "cur-08",
-  "source": "Curated",
-  "title": "Sr Scrum Master, Enterprise Platforms",
-  "company": "Invesco",
-  "location": "Hyderabad",
-  "city": "Hyderabad",
-  "exp": "",
-  "salary": "",
-  "posted": "Seen in similar-jobs lists – search Invesco careers",
-  "url": "https://careers.invesco.com",
-  "score": 84,
-  "family": "Scrum Master",
-  "why": "Asset-management GCC; enterprise platforms like your CBA platform-team coordination.",
-  "flags": [
-   "Curated by Claude",
-   "Confirm it's still open",
-   "+BFSI"
-  ],
-  "gcc": true,
-  "sector": "BFSI",
-  "first_seen": "2026-11-02",
-  "jd_points": [],
-  "jd_status": "unavailable",
-  "themes": [
-   "scrum",
-   "cloud"
-  ]
- },
- {
-  "id": "nk-021126004368",
-  "source": "Naukri",
-  "title": "Technical Program Manager (Retail, E-commerce Domain)",
-  "company": "GSPANN",
-  "location": "Bengaluru",
-  "city": "Bengaluru",
-  "exp": "14-22 Yrs",
-  "salary": "",
-  "posted": "Just Now",
-  "url": "https://www.naukri.com/job-listings-technical-program-manager-retail-e-commerce-domain-gspann-bengaluru-14-to-22-years-021126004368",
-  "score": 83,
-  "family": "Technical Program Manager",
-  "why": "Technical Program Manager role; 14-22 Yrs fits your 14 years; BFSI domain like your CBA and JPMorgan work; overlaps on SAFe, scrum, LLMs.",
-  "flags": [
-   "+SAFe",
-   "+AI",
-   "+BFSI",
-   "Pay not disclosed"
-  ],
-  "first_seen": "2026-11-02",
-  "gcc": false,
-  "sector": "",
-  "jd_points": [
-   "Lead complex, cross-functional technical programs across Commerce & Transactions platforms, establishing measurable outcomes for delivery, scalability, reliability, security, performance, operational readiness, and…",
-   "Develop and manage integrated program plans across multiple engineering teams, platforms, and services, ensuring alignment on milestones, dependencies, and business objectives",
-   "Drive delivery execution through effective technical governance, clear accountability, architecture and security reviews, decision and escalation frameworks, quality gates, and proactive issue resolution",
-   "Identify, assess, and mitigate technical risks, architectural dependencies, platform constraints, technical debt, reliability and resilience gaps, security concerns, and scalability limitations to ensure predictable…",
-   "Facilitate alignment across architects, engineers, product leaders, and executive stakeholders to drive clarity, prioritization, and successful program delivery",
-   "Lead multi-system integration efforts by coordinating API and data-contract alignment, end-to-end testing, performance and security validation, deployment and rollback readiness, production observability, operational…",
-   "Provide clear, concise, and technically grounded updates to senior leadership, communicating program health, delivery and reliability metrics, risks, key decisions, architectural trade-offs, and business impacts"
-  ],
-  "jd_status": "ok",
-  "themes": [
-   "risk",
-   "stakeholders",
-   "metrics",
-   "planning",
-   "release",
-   "cloud",
-   "security"
-  ]
- },
- {
-  "id": "cur-06",
-  "source": "Curated",
-  "title": "Sr. Manager, AI Platforms – Agile & Product",
-  "company": "Amgen",
-  "location": "Hyderabad",
-  "city": "Hyderabad",
-  "exp": "",
-  "salary": "",
-  "posted": "Posted 16 Dec 2025 (R-230860) – may be closed",
-  "url": "https://careers.amgen.com/en/job/hyderabad/sr-manager-ai-platforms-agile-and-product/87/89576099440",
-  "score": 72,
-  "family": "Agile leadership",
-  "why": "Leads agile transformation for AI platforms; values Scrum Master/RTE background and GenAI exposure. A step up to manager level.",
-  "flags": [
-   "Curated by Claude",
-   "Confirm it's still open",
-   "+AI"
-  ],
-  "gcc": true,
-  "sector": "Healthcare & Pharma",
-  "first_seen": "2026-11-02",
-  "jd_points": [
-   "Lead a team driving agile transformation and efficient program execution for complex AI platforms and AI software",
-   "Ensure agile processes are applied consistently across AI product and platform teams",
-   "Hands-on background as Scrum Master, RTE, Product Analyst or Product Manager",
-   "Strong stakeholder management; influence at all levels",
-   "Experience in a global, cross-cultural environment with technical and non-technical teams",
-   "Experience with Generative AI in enterprise products"
-  ],
-  "jd_status": "ok",
-  "themes": [
-   "scrum",
-   "stakeholders",
-   "ai",
-   "cloud",
-   "transformation"
-  ]
- },
- {
-  "id": "cur-09",
-  "source": "Curated",
-  "title": "Principal IT Technologist – Scrum Master",
-  "company": "Medtronic",
-  "location": "Hyderabad",
-  "city": "Hyderabad",
-  "exp": "",
-  "salary": "",
-  "posted": "Seen in similar-jobs lists – search Medtronic careers",
-  "url": "https://jobs.medtronic.com",
-  "score": 72,
-  "family": "Scrum Master",
-  "why": "Principal-level title; MedTech domain is new to you, but the Scrum work is the same.",
-  "flags": [
-   "Curated by Claude",
-   "Confirm it's still open"
-  ],
-  "gcc": true,
-  "sector": "Healthcare & Pharma",
-  "first_seen": "2026-11-02",
-  "jd_points": [],
-  "jd_status": "unavailable",
-  "themes": [
-   "scrum"
-  ]
- },
- {
-  "id": "cur-10",
-  "source": "Curated",
-  "title": "Sr Specialist Scrum Master (Kubernetes/AKS delivery)",
-  "company": "AT&T",
-  "location": "Bengaluru",
-  "city": "Bengaluru",
-  "exp": "",
-  "salary": "",
-  "posted": "Foundit, Oct 2026",
-  "url": "https://www.foundit.in/search/scrum-master-jobs-in-bengaluru-bangalore",
-  "score": 72,
-  "family": "Scrum Master",
-  "why": "8–10 yrs; platform/observability work. Your Prometheus/Grafana/CloudWatch knowledge helps here.",
-  "flags": [
-   "Curated by Claude",
-   "Confirm it's still open"
-  ],
-  "gcc": true,
-  "sector": "Technology",
-  "first_seen": "2026-11-02",
-  "jd_points": [
-   "Scrum delivery for an Azure Kubernetes Service (AKS) platform team",
-   "Dependency and risk management across platform work",
-   "Drive observability platform improvements",
-   "Tools: Jira, Azure DevOps; Kubernetes knowledge expected"
-  ],
-  "jd_status": "ok",
-  "themes": [
-   "scrum",
-   "risk",
-   "release",
-   "cloud",
-   "tools"
-  ]
- },
- {
-  "id": "cur-11",
-  "source": "Curated",
-  "title": "Senior Scrum Master / Scrum of Scrums Master (SAFe)",
-  "company": "Schneider Electric",
-  "location": "Gurugram",
-  "city": "Delhi NCR",
-  "exp": "",
-  "salary": "",
-  "posted": "Listed on The Muse",
-  "url": "https://www.themuse.com/jobs/schneiderelectric/senior-scrum-master-95a46b",
-  "score": 72,
-  "family": "Scrum Master",
-  "why": "10+ yrs, SAFe, launching ARTs, coaching. IoT/hardware domain is new to you.",
-  "flags": [
-   "Curated by Claude",
-   "Confirm it's still open"
-  ],
-  "gcc": true,
-  "sector": "Manufacturing & Engineering",
-  "first_seen": "2026-11-02",
-  "jd_points": [
-   "Lead Agile teams and implement SAFe practices as Senior Scrum Master / Scrum of Scrums Master",
-   "10+ years in hardware and software system development, including launching Agile Release Trains and coaching large teams",
-   "Coach leadership, Product Owners, Scrum Masters and teams on Agile adoption",
-   "Run Scrum and Scrum of Scrums meetings daily and deliver features with the dev team",
-   "Build a community of practice to standardise PI Planning, Scrum of Scrums, sprints and system demos",
-   "Scrum teams on cloud and IoT projects"
-  ],
-  "jd_status": "ok",
-  "themes": [
-   "safe",
-   "scrum",
-   "release",
-   "cloud",
-   "transformation"
-  ]
- },
- {
-  "id": "cur-13",
-  "source": "Curated",
-  "title": "Release Train Engineer",
-  "company": "S&P Global",
-  "location": "Hyderabad",
-  "city": "Hyderabad",
-  "exp": "",
-  "salary": "",
-  "posted": "Glassdoor, 30d+",
-  "url": "https://www.glassdoor.co.in/Job/release-train-engineer-jobs-SRCH_KO0,22.htm",
-  "score": 72,
-  "family": "Release Train Engineer",
-  "why": "Financial data GCC; SAFe, Jira, CI/CD. Your Big Room Planning experience is close to PI Planning.",
-  "flags": [
-   "Curated by Claude",
-   "Confirm it's still open",
-   "+BFSI"
-  ],
-  "gcc": true,
-  "sector": "BFSI",
-  "first_seen": "2026-11-02",
-  "jd_points": [
-   "Release Train Engineer for major strategic initiatives that extend market leadership and customer experience",
-   "Skills: SAFe, Jira, CI/CD, Azure, Kanban"
-  ],
-  "jd_status": "ok",
-  "themes": [
-   "safe",
-   "scrum",
-   "release",
-   "cloud",
-   "tools"
-  ]
- },
- {
-  "id": "cur-14",
-  "source": "Curated",
-  "title": "Release Train Engineer – Merchandise Analytics & Automation",
-  "company": "TJX",
-  "location": "Hyderabad",
-  "city": "Hyderabad",
-  "exp": "",
-  "salary": "",
-  "posted": "Glassdoor",
-  "url": "https://www.glassdoor.co.in/Job/safe-release-train-engineer-rte-jobs-SRCH_KO0,31.htm",
-  "score": 72,
-  "family": "Release Train Engineer",
-  "why": "Data/analytics ART, close to your CDAO analytics workstreams (Tableau, Alteryx).",
-  "flags": [
-   "Curated by Claude",
-   "Confirm it's still open"
-  ],
-  "gcc": true,
-  "sector": "Retail & Consumer",
-  "first_seen": "2026-11-02",
-  "jd_points": [
-   "RTE for the Merchandise Analytics and Automation (MAA) Solution Delivery Team, made up of multiple scrum teams",
-   "Solid RTE experience for an ART of Scrum and/or Kanban teams using SAFe",
-   "Coach and mentor the train on agile ways of working",
-   "Manage dependencies internal and external to the ART",
-   "Extensive knowledge of SAFe, Scrum, Kanban, Jira and Confluence",
-   "Excellent facilitation with diverse stakeholders"
-  ],
-  "jd_status": "ok",
-  "themes": [
-   "safe",
-   "scrum",
-   "risk",
-   "stakeholders",
-   "release",
-   "data",
-   "people",
-   "transformation",
-   "tools"
-  ]
- },
- {
-  "id": "cur-17",
-  "source": "Curated",
-  "title": "Lead Technical Program Manager – Service Center Tech (GenAI)",
-  "company": "Target",
-  "location": "Bengaluru",
-  "city": "Bengaluru",
-  "exp": "",
-  "salary": "",
-  "posted": "Valid through 18 Dec 2026",
-  "url": "https://getmereferred.com/job-listing/lead-technical-program-manager-target-bengaluru-5-to-10-years-experience-7e4abc14-629b-4d26-a932-27d97e706488",
-  "score": 72,
-  "family": "Technical Program Manager",
-  "why": "8–10+ yrs; modernization plus a GenAI roadmap. Jira/Confluence and change management fit you.",
-  "flags": [
-   "Curated by Claude",
-   "Confirm it's still open",
-   "+AI"
-  ],
-  "gcc": true,
-  "sector": "Retail & Consumer",
-  "first_seen": "2026-11-02",
-  "jd_points": [
-   "Lead technical program management for modernisation of Workforce Management (WFM) and Digital Servicing in the contact-centre space",
-   "Accelerate the journey to GenAI solutions for the Service Center",
-   "Support teams through organisational and technical change",
-   "8–10+ years of technical or engineering program management in large enterprise or consumer environments",
-   "Analyse complex technical and business problems and define structured solutions",
-   "Explain complex technical concepts to non-technical stakeholders; JIRA, Confluence and program tools"
-  ],
-  "jd_status": "ok",
-  "themes": [
-   "stakeholders",
-   "ai",
-   "cloud",
-   "tools"
-  ]
- },
- {
-  "id": "cur-19",
-  "source": "Curated",
-  "title": "Senior Technology Operations Professional (TPM – InfoSec)",
-  "company": "Walmart Global Tech",
-  "location": "Bengaluru",
-  "city": "Bengaluru",
-  "exp": "",
-  "salary": "",
-  "posted": "Foundit, Apr 2026 – may be closed",
-  "url": "https://www.foundit.in/job/senior-technology-operations-professional-technical-program-manager-walmart-bengaluru-bangalore-51514469",
-  "score": 72,
-  "family": "Technical Program Manager",
-  "why": "8–12 yrs; InfoSec programs line up with your vulnerability-management experience.",
-  "flags": [
-   "Curated by Claude",
-   "Confirm it's still open"
-  ],
-  "gcc": true,
-  "sector": "Retail & Consumer",
-  "first_seen": "2026-11-02",
-  "jd_points": [
-   "Lead end-to-end delivery of complex, large-scale technology and InfoSec programs",
-   "Build and manage program roadmaps aligned with business and product priorities",
-   "Coordinate engineering, product, QA, UX and business stakeholders across global teams",
-   "Translate business requirements into structured execution plans and delivery milestones"
-  ],
-  "jd_status": "ok",
-  "themes": [
-   "stakeholders",
-   "planning"
-  ]
- },
- {
-  "id": "cur-23",
-  "source": "Curated",
-  "title": "Technical Program Manager – AI, IT & InfoSec",
-  "company": "ChargePoint",
-  "location": "Gurugram",
-  "city": "Delhi NCR",
-  "exp": "",
-  "salary": "",
-  "posted": "Indeed",
-  "url": "https://in.indeed.com/q-ai-program-manager-l-gurugram,-haryana-jobs.html",
-  "score": 72,
-  "family": "Technical Program Manager",
-  "why": "Explicitly wants program governance, RAID management and dependency tracking: your core skills.",
-  "flags": [
-   "Curated by Claude",
-   "Confirm it's still open",
-   "+AI"
-  ],
-  "gcc": true,
-  "sector": "Technology",
-  "first_seen": "2026-11-02",
-  "jd_points": [
-   "Technical program management across AI, IT and Information Security",
-   "Drive program governance, RAID management and dependency tracking",
-   "Own program status reporting",
-   "Keep structured communication across program stakeholders"
-  ],
-  "jd_status": "ok",
-  "themes": [
-   "risk",
-   "stakeholders",
-   "ai",
-   "security"
-  ]
- },
- {
-  "id": "cur-24",
-  "source": "Curated",
-  "title": "Senior Technical Program Manager (AI solutions)",
-  "company": "Sprinklr",
-  "location": "Gurugram",
-  "city": "Delhi NCR",
-  "exp": "",
-  "salary": "",
-  "posted": "Glassdoor, ~22d",
-  "url": "https://www.glassdoor.com/Job/noida-sr-technical-program-manager-jobs-SRCH_IL.0,5_IC4477468_KO6,34.htm",
-  "score": 72,
-  "family": "Technical Program Manager",
-  "why": "Works with data science and engineering on AI solutions; SAFe and Jira listed as skills.",
-  "flags": [
-   "Curated by Claude",
-   "Confirm it's still open",
-   "+AI"
-  ],
-  "gcc": true,
-  "sector": "Technology",
-  "first_seen": "2026-11-02",
-  "jd_points": [
-   "Partner with Data Science, Engineering and Product to deliver scalable AI-powered solutions",
-   "Align teams on data readiness and model performance criteria",
-   "Skills: Jira, SAFe, software deployment, enterprise software, Git"
-  ],
-  "jd_status": "ok",
-  "themes": [
-   "safe",
-   "release",
-   "ai",
-   "tools"
-  ]
- },
- {
-  "id": "cur-25",
-  "source": "Curated",
-  "title": "Senior Technical Program Manager",
-  "company": "MongoDB",
-  "location": "Gurugram",
-  "city": "Delhi NCR",
-  "exp": "",
-  "salary": "",
-  "posted": "Indeed",
-  "url": "https://in.indeed.com/q-technical-program-manager-l-gurugram,-haryana-jobs.html",
-  "score": 72,
-  "family": "Technical Program Manager",
-  "why": "HR-tech programs using Jira, Smartsheet and automation. Your PMO and process-automation background fits.",
-  "flags": [
-   "Curated by Claude",
-   "Confirm it's still open"
-  ],
-  "gcc": true,
-  "sector": "Technology",
-  "first_seen": "2026-11-02",
-  "jd_points": [
-   "Manage HR-related technical programs end-to-end with engineering teams, using program management and agile delivery",
-   "Knowledge of HR processes: talent management, learning, core HCM, benefits and compensation",
-   "Keep a strategic view of engineering processes while optimising team operations",
-   "Find places where automation can replace manual work",
-   "Tools: JIRA, Smartsheet, GSuite"
-  ],
-  "jd_status": "ok",
-  "themes": [
-   "planning",
-   "tools"
-  ]
- },
- {
-  "id": "nk-021126502453",
-  "source": "Naukri",
-  "title": "Senior Technical Program Manager",
-  "company": "Coupang",
-  "location": "Bengaluru",
-  "city": "Bengaluru",
-  "exp": "13-15 Yrs",
-  "salary": "",
-  "posted": "Just Now",
-  "url": "https://www.naukri.com/job-listings-senior-technical-program-manager-coupang-bengaluru-13-to-15-years-021126502453",
-  "score": 65,
-  "family": "Technical Program Manager",
-  "why": "Technical Program Manager role; 13-15 Yrs fits your 14 years; overlaps on data, analytics.",
-  "flags": [
-   "+Data",
-   "Pay not disclosed"
-  ],
-  "first_seen": "2026-11-02",
-  "gcc": true,
-  "sector": "Technology",
-  "jd_points": [
-   "Strong blend of technical, business, and program management experience that enables seamless communication across teams, project execution and great customer reach",
-   "Expert-level knowledge of project and change management, methodologies, techniques, processes (e.g., Project and Portfolio Management Methodology - PPM)",
-   "Budget, cost and profitability management skills",
-   "Flexible, adaptable and resourceful when managing changing timelines and multiple deliverables",
-   "Motivated to build relationships at executive levels with technology, solutions, customers and vendor groups",
-   "Exceptional communication skills, executive presentation skills, relationship building skills and the ability to influence at all levels of the organization",
-   "Strong cultural change management experience Preferred"
-  ],
-  "jd_status": "ok",
-  "themes": [
-   "stakeholders",
-   "planning",
-   "release",
-   "resourcing"
-  ]
- },
- {
-  "id": "li-4484351238",
-  "source": "LinkedIn",
-  "title": "Analytics Scrum Master - Assistant Director",
-  "company": "EY",
-  "location": "Bengaluru, Karnataka, India",
-  "city": "Bengaluru",
-  "exp": "",
-  "salary": "",
-  "posted": "2 hours ago",
-  "url": "https://www.linkedin.com/jobs/view/4484351238",
-  "score": 64,
-  "family": "Scrum Master",
-  "why": "Scrum Master role; overlaps on scrum, analytics.",
-  "flags": [
-   "Experience not stated",
-   "+Data",
-   "Pay not disclosed",
-   "JD not read yet"
-  ],
-  "first_seen": "2026-11-02",
-  "gcc": false,
-  "sector": "",
-  "themes": [
-   "scrum",
-   "data"
-  ]
- },
- {
-  "id": "cur-16",
-  "source": "Curated",
-  "title": "Release Train Engineer",
-  "company": "The Cigna Group",
-  "location": "Bengaluru",
-  "city": "Bengaluru",
-  "exp": "",
-  "salary": "",
-  "posted": "Foundit, Oct 2026",
-  "url": "https://www.foundit.in/search/rte-release-train-engineer-for-safe-program-jobs",
-  "score": 62,
-  "family": "Release Train Engineer",
-  "why": "Asks for SAFe RTE certification, which you don't have yet. Apply once you get it, or apply now and mention it's in progress.",
-  "flags": [
-   "Curated by Claude",
-   "Confirm it's still open",
-   "+BFSI",
-   "Stretch role"
-  ],
-  "gcc": true,
-  "sector": "BFSI",
-  "first_seen": "2026-11-02",
-  "jd_points": [
-   "SAFe Release Train Engineer certification",
-   "Lean thinking and systems thinking",
-   "Lean Portfolio Management and DevOps methodologies",
-   "Agile transition experience"
-  ],
-  "jd_status": "ok",
-  "themes": [
-   "safe",
-   "planning",
-   "release",
-   "transformation"
-  ]
- },
- {
-  "id": "cur-18",
-  "source": "Curated",
-  "title": "Staff Technical Program Manager – GDF (AI & Data)",
-  "company": "Walmart Global Tech",
-  "location": "Bengaluru",
-  "city": "Bengaluru",
-  "exp": "",
-  "salary": "",
-  "posted": "Posted 14 Oct 2026; open till ~22 Nov",
-  "url": "https://www.dreamworkhq.com/job/495fa100-8f81-4774-b549-52ba37df3a3e",
-  "score": 62,
-  "family": "Technical Program Manager",
-  "why": "Data governance and discoverable data fit your Alation work. Wants 6+ yrs as a TPM leader and platform design depth. ₹48–65L listed.",
-  "flags": [
-   "Curated by Claude",
-   "Confirm it's still open",
-   "+AI",
-   "Stretch role"
-  ],
-  "gcc": true,
-  "sector": "Retail & Consumer",
-  "first_seen": "2026-11-02",
-  "jd_points": [
-   "Program management for GDF, the core of Walmart's AI & Data organisation, which builds the foundational data platforms",
-   "Platforms make data trustworthy, well-governed and discoverable for every team",
-   "10+ years of technical experience including 6+ years leading technical programs",
-   "Grounding in system and platform design, APIs and data platforms (pipelines, lakehouse, governance)",
-   "Use GenAI tools to speed up program artifacts: status reports, risk summaries, requirement drafts",
-   "Translate personas and business needs into features and user stories; change and risk management; executive dashboards"
-  ],
-  "jd_status": "ok",
-  "themes": [
-   "risk",
-   "stakeholders",
-   "ai",
-   "data",
-   "cloud"
-  ]
- },
- {
-  "id": "cur-20",
-  "source": "Curated",
-  "title": "Senior TPM – Data Platform",
-  "company": "Warner Bros. Discovery",
-  "location": "Hyderabad",
-  "city": "Hyderabad",
-  "exp": "",
-  "salary": "",
-  "posted": "Listed on Dreamwork / Bayt",
-  "url": "https://www.dreamworkhq.com/job/844fb373-36e6-435d-bd26-52bcec315dd2",
-  "score": 62,
-  "family": "Technical Program Manager",
-  "why": "Data & analytics platform program. Asks for 3+ yrs in engineering. ₹38–55L listed.",
-  "flags": [
-   "Curated by Claude",
-   "Confirm it's still open",
-   "Stretch role"
-  ],
-  "gcc": true,
-  "sector": "Technology",
-  "first_seen": "2026-11-02",
-  "jd_points": [
-   "Senior TPM for the global Data & Audience Platform organisation (Max and other WBD products)",
-   "Work with the Head of Data & Analytics and internal and external teams to deliver projects",
-   "Collaborate with business and tech executives, engineers and data scientists to build end-to-end programs",
-   "7+ years in program or product management, 3+ years in engineering, 2+ years in data and analytics",
-   "Communicate program status, risk and mitigation to executives (CTO, CDO, CEO)"
-  ],
-  "jd_status": "ok",
-  "themes": [
-   "risk",
-   "stakeholders",
-   "planning",
-   "data",
-   "cloud"
-  ]
- },
- {
-  "id": "cur-22",
-  "source": "Curated",
-  "title": "Technical Program Manager, AI / Anti-Financial Crime",
-  "company": "Google",
-  "location": "Hyderabad",
-  "city": "Hyderabad",
-  "exp": "",
-  "salary": "",
-  "posted": "Glassdoor, several open",
-  "url": "https://www.glassdoor.com/Jobs/Google-Technical-Program-Manager-Hyder%C4%81b%C4%81d-India-Jobs-EI_IE9079.0,6_KO7,32_IL.33,48_IC2865319.htm",
-  "score": 62,
-  "family": "Technical Program Manager",
-  "why": "5+ yrs program management plus a technical degree (you have a BIT). Interviews are tough; the anti-financial-crime role uses your banking background.",
-  "flags": [
-   "Curated by Claude",
-   "Confirm it's still open",
-   "+AI",
-   "Stretch role"
-  ],
-  "gcc": true,
-  "sector": "Technology",
-  "first_seen": "2026-11-02",
-  "jd_points": [
-   "Technical Program Manager roles in Hyderabad across AI and Anti-Financial Crime teams",
-   "5+ years of program management experience (8+ for some AI teams)",
-   "Bachelor's degree in a technical field or equivalent practical experience"
-  ],
-  "jd_status": "ok",
-  "themes": [
-   "ai"
-  ]
- },
- {
-  "id": "cur-26",
-  "source": "Curated",
-  "title": "Sr. Technical Program Manager, ShipTech",
-  "company": "Amazon",
-  "location": "Gurugram",
-  "city": "Delhi NCR",
-  "exp": "",
-  "salary": "",
-  "posted": "Glassdoor",
-  "url": "https://www.glassdoor.co.in/Job/greater-noida-technical-program-manager-jobs-SRCH_IL.0,13_IC4475367_KO14,39.htm",
-  "score": 62,
-  "family": "Technical Program Manager",
-  "why": "Wants 4+ yrs of TPM work directly with software engineers; the bar-raiser interview loop is demanding.",
-  "flags": [
-   "Curated by Claude",
-   "Confirm it's still open",
-   "Stretch role"
-  ],
-  "gcc": true,
-  "sector": "Technology",
-  "first_seen": "2026-11-02",
-  "jd_points": [
-   "Senior Technical Program Manager for Ship With Amazon / ShipTech, Gurugram",
-   "4+ years of technical program management working directly with software engineering teams"
-  ],
-  "jd_status": "ok",
-  "themes": []
- },
- {
-  "id": "li-4484358624",
-  "source": "LinkedIn",
-  "title": "AI Program Manager",
-  "company": "HCLTech",
-  "location": "Noida, Uttar Pradesh, India",
-  "city": "Delhi NCR",
-  "exp": "",
-  "salary": "",
-  "posted": "4 minutes ago",
-  "url": "https://www.linkedin.com/jobs/view/4484358624",
-  "score": 61,
-  "family": "AI/Data Program",
-  "why": "AI/Data Program role; overlaps on AI.",
-  "flags": [
-   "Experience not stated",
-   "+AI",
-   "Pay not disclosed",
-   "JD not read yet"
-  ],
-  "first_seen": "2026-11-02",
-  "gcc": false,
-  "sector": "",
-  "themes": [
-   "ai"
-  ]
- },
- {
-  "id": "li-4476003335",
-  "source": "LinkedIn",
-  "title": "Associate Director, Program Operations, AI Access Initiative (EAII Advisors)",
-  "company": "Evidence Action",
-  "location": "New Delhi, Delhi, India",
-  "city": "Delhi NCR",
-  "exp": "",
-  "salary": "",
-  "posted": "21 minutes ago",
-  "url": "https://www.linkedin.com/jobs/view/4476003335",
-  "score": 61,
-  "family": "AI/Data Program",
-  "why": "AI/Data Program role; overlaps on AI.",
-  "flags": [
-   "Experience not stated",
-   "+AI",
-   "Pay not disclosed",
-   "JD not read yet"
-  ],
-  "first_seen": "2026-11-02",
-  "gcc": false,
-  "sector": "",
-  "themes": [
-   "ai"
-  ]
- },
- {
-  "id": "li-4475696644",
-  "source": "LinkedIn",
-  "title": "Program Director, Agriculture, AI Access Initiative (EAII Advisors)",
-  "company": "Evidence Action",
-  "location": "New Delhi, Delhi, India",
-  "city": "Delhi NCR",
-  "exp": "",
-  "salary": "",
-  "posted": "37 minutes ago",
-  "url": "https://www.linkedin.com/jobs/view/4475696644",
-  "score": 61,
-  "family": "AI/Data Program",
-  "why": "AI/Data Program role; overlaps on AI.",
-  "flags": [
-   "Experience not stated",
-   "+AI",
-   "Pay not disclosed",
-   "JD not read yet"
-  ],
-  "first_seen": "2026-11-02",
-  "gcc": false,
-  "sector": "",
-  "themes": [
-   "ai"
   ]
  }
 ]

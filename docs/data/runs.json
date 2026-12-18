@@ -1,5 +1,30 @@
 [
  {
+  "at": "2026-12-18T07:30:27+05:30",
+  "sources": {
+   "LinkedIn": {
+    "ok": true,
+    "fetched": 437,
+    "error": null
+   },
+   "Naukri": {
+    "ok": true,
+    "fetched": 80,
+    "error": null,
+    "diag": "home 200 'Jobs - Recruitment - Job Search - Employ'"
+   }
+  },
+  "scanned": 517,
+  "added": 6,
+  "not_gcc_dropped": 3,
+  "not_gcc_top": [
+   "Urban Company",
+   "Exactspace Technologies",
+   "Iron Mountain"
+  ],
+  "jd_backfilled": 4
+ },
+ {
   "at": "2026-12-17T13:10:10+05:30",
   "sources": {
    "LinkedIn": {
@@ -1430,31 +1455,6 @@
    "MathCo",
    "Search Advisers Services Guj",
    "Iris Software"
-  ],
-  "jd_backfilled": 0
- },
- {
-  "at": "2026-11-12T07:30:58+05:30",
-  "sources": {
-   "LinkedIn": {
-    "ok": true,
-    "fetched": 401,
-    "error": null
-   },
-   "Naukri": {
-    "ok": true,
-    "fetched": 118,
-    "error": null,
-    "diag": "home 200 'Jobs - Recruitment - Job Search - Employ'"
-   }
-  },
-  "scanned": 519,
-  "added": 8,
-  "not_gcc_dropped": 3,
-  "not_gcc_top": [
-   "Quest Global",
-   "Capgemini Invent",
-   "Infosys"
   ],
   "jd_backfilled": 0
  }
