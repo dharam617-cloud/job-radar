@@ -1,5 +1,214 @@
 [
  {
+  "id": "li-4485577961",
+  "source": "LinkedIn",
+  "title": "Service Delivery Leader – Data Quality",
+  "company": "American Express Global Business Travel",
+  "location": "Gurgaon, Haryana, India",
+  "city": "Delhi NCR",
+  "exp": "",
+  "salary": "",
+  "posted": "17 hours ago",
+  "url": "https://www.linkedin.com/jobs/view/4485577961",
+  "score": 71,
+  "family": "AI/Data Program",
+  "why": "AI/Data Program role at a BFSI GCC; BFSI domain like your CBA and JPMorgan work; overlaps on data.",
+  "flags": [
+   "Experience not stated",
+   "+Data",
+   "+BFSI",
+   "Pay not disclosed",
+   "JD not read yet"
+  ],
+  "gcc": true,
+  "sector": "BFSI",
+  "first_seen": "2026-12-19",
+  "jd_tries": 1,
+  "jd_status": "unavailable",
+  "themes": [
+   "ai",
+   "data"
+  ]
+ },
+ {
+  "id": "li-4486396876",
+  "source": "LinkedIn",
+  "title": "Release Train Engineer",
+  "company": "S&P Global",
+  "location": "Hyderabad, Telangana, India",
+  "city": "Hyderabad",
+  "exp": "",
+  "salary": "",
+  "posted": "13 hours ago",
+  "url": "https://www.linkedin.com/jobs/view/4486396876",
+  "score": 68,
+  "family": "Release Train Engineer",
+  "why": "Release Train Engineer role at a BFSI GCC; BFSI domain like your CBA and JPMorgan work; overlaps on release train.",
+  "flags": [
+   "Experience not stated",
+   "+BFSI",
+   "Pay not disclosed",
+   "JD not read yet"
+  ],
+  "gcc": true,
+  "sector": "BFSI",
+  "first_seen": "2026-12-19",
+  "jd_tries": 1,
+  "jd_status": "unavailable",
+  "themes": [
+   "safe",
+   "release"
+  ]
+ },
+ {
+  "id": "nk-181226502453",
+  "source": "Naukri",
+  "title": "Technical Project Manager - 150926-95",
+  "company": "Sage It",
+  "location": "Hyderabad",
+  "city": "Hyderabad",
+  "exp": "10-15 Yrs",
+  "salary": "",
+  "posted": "1 Day Ago",
+  "url": "https://www.naukri.com/job-listings-technical-project-manager-150926-95-sage-it-hyderabad-10-to-15-years-181226502453",
+  "score": 63,
+  "family": "Project Manager",
+  "why": "Project Manager role; 10-15 Yrs fits your 14 years; overlaps on Jira, Confluence, Azure DevOps.",
+  "flags": [
+   "Pay not disclosed"
+  ],
+  "gcc": false,
+  "sector": "",
+  "first_seen": "2026-12-19",
+  "jd_points": [
+   "Experience using tools such as Jira,Confluence,MS Project,Azure DevOps,or Trello for tracking and governance",
+   "Disclaimer: This job posting has been aggregated from external source Required Skills & Qualifications . 10+ years of total experience with at least 5 years managing technology projects in software,web,or cloud…"
+  ],
+  "jd_status": "ok",
+  "themes": [
+   "release",
+   "cloud",
+   "tools"
+  ]
+ },
+ {
+  "id": "nk-181226500286",
+  "source": "Naukri",
+  "title": "Delivery Lead",
+  "company": "Barclays",
+  "location": "Pune",
+  "city": "Pune",
+  "exp": "12-15 Yrs",
+  "salary": "",
+  "posted": "1 Day Ago",
+  "url": "https://www.naukri.com/job-listings-delivery-lead-barclays-shared-services-pune-12-to-15-years-181226500286",
+  "score": 63,
+  "family": "Delivery Manager",
+  "why": "Delivery Manager role at a BFSI GCC; 12-15 Yrs fits your 14 years; BFSI domain like your CBA and JPMorgan work.",
+  "flags": [
+   "+BFSI",
+   "Outside first-preference cities",
+   "Pay not disclosed"
+  ],
+  "gcc": true,
+  "sector": "BFSI",
+  "first_seen": "2026-12-19",
+  "jd_points": [
+   "To be successful as a Delivery Lead,you should have experience with",
+   "Software Engineering & Delivery: Drive the design,development,and delivery of high-quality,scalable,secure,and maintainable software solutions,ensuring adherence to engineering standards and best practices Experience…"
+  ],
+  "jd_status": "ok",
+  "themes": []
+ },
+ {
+  "id": "li-4502533588",
+  "source": "LinkedIn",
+  "title": "Lead Consultant - AI Solutions & Program Management",
+  "company": "Vjal Institute",
+  "location": "Noida, Uttar Pradesh, India",
+  "city": "Delhi NCR",
+  "exp": "",
+  "salary": "",
+  "posted": "10 hours ago",
+  "url": "https://www.linkedin.com/jobs/view/4502533588",
+  "score": 61,
+  "family": "AI/Data Program",
+  "why": "AI/Data Program role; overlaps on AI.",
+  "flags": [
+   "Experience not stated",
+   "+AI",
+   "Pay not disclosed",
+   "JD not read yet"
+  ],
+  "gcc": false,
+  "sector": "",
+  "first_seen": "2026-12-19",
+  "themes": [
+   "ai"
+  ]
+ },
+ {
+  "id": "li-4504135300",
+  "source": "LinkedIn",
+  "title": "Founding Delivery Lead, AI Platform",
+  "company": "Unloq®",
+  "location": "Bengaluru, Karnataka, India",
+  "city": "Bengaluru",
+  "exp": "",
+  "salary": "",
+  "posted": "8 hours ago",
+  "url": "https://www.linkedin.com/jobs/view/4504135300",
+  "score": 61,
+  "family": "AI/Data Program",
+  "why": "AI/Data Program role; overlaps on AI.",
+  "flags": [
+   "Experience not stated",
+   "+AI",
+   "Pay not disclosed",
+   "JD not read yet"
+  ],
+  "gcc": false,
+  "sector": "",
+  "first_seen": "2026-12-19",
+  "themes": [
+   "ai",
+   "cloud"
+  ]
+ },
+ {
+  "id": "nk-181226501524",
+  "source": "Naukri",
+  "title": "Technical Program Manager",
+  "company": "Willware Technologies",
+  "location": "Bengaluru",
+  "city": "Bengaluru",
+  "exp": "12-15 Yrs",
+  "salary": "",
+  "posted": "1 Day Ago",
+  "url": "https://www.naukri.com/job-listings-technical-program-manager-willware-technologies-private-limited-bengaluru-12-to-15-years-181226501524",
+  "score": 61,
+  "family": "Technical Program Manager",
+  "why": "Technical Program Manager role; 12-15 Yrs fits your 14 years; overlaps on data.",
+  "flags": [
+   "+Data",
+   "Pay not disclosed"
+  ],
+  "gcc": false,
+  "sector": "",
+  "first_seen": "2026-12-19",
+  "jd_points": [
+   "The ideal candidate should have strong technical understanding of Enterprise SaaS platforms,EPM solutions,integrations,data flows,and Finance processes Experience managing enterprise SaaS implementations and integrations",
+   "Strong experience working with Finance and FP&A stakeholders",
+   "Disclaimer: This job posting has been aggregated from external source Experience:12+ Years"
+  ],
+  "jd_status": "ok",
+  "themes": [
+   "stakeholders",
+   "metrics",
+   "cloud"
+  ]
+ },
+ {
   "id": "li-4502014562",
   "source": "LinkedIn",
   "title": "IND Senior Scrum Master",
@@ -66,8 +275,8 @@
    "+SAFe",
    "+Data",
    "+BFSI",
-   "Outside first-preference cities",
-   "Pay not disclosed"
+   "Pay not disclosed",
+   "Outside first-preference cities"
   ],
   "gcc": true,
   "sector": "BFSI",
@@ -11467,573 +11676,6 @@
    "security",
    "transformation",
    "resourcing"
-  ]
- },
- {
-  "id": "li-4486063386",
-  "source": "LinkedIn",
-  "title": "AI Product & Program Manager – Generative AI, LLMs, Roadmap Strategy, Agile/SAFe & Governance",
-  "company": "Synechron",
-  "location": "Bengaluru East, Karnataka, India",
-  "city": "Bengaluru",
-  "exp": "",
-  "salary": "",
-  "posted": "6 minutes ago",
-  "url": "https://www.linkedin.com/jobs/view/4486063386",
-  "score": 100,
-  "family": "AI/Data Program",
-  "why": "AI/Data Program role; asks 10+ yrs, in line with your 14; BFSI domain like your CBA and JPMorgan work; overlaps on SAFe, scrum, agile, data, analytics.",
-  "flags": [
-   "+SAFe",
-   "+AI",
-   "+BFSI",
-   "Pay not disclosed"
-  ],
-  "gcc": false,
-  "sector": "",
-  "first_seen": "2026-11-03",
-  "jd_points": [
-   "Agile delivery tools used to manage backlogs, sprints, releases, dependencies and delivery reporting",
-   "Experience with tools that support SAFe, Scrum, Agile planning and enterprise delivery governance",
-   "Ensure that production AI solutions have defined ownership, monitoring, support and escalation processes",
-   "Experience monitoring risks, controls, mitigation plans and governance decisions across AI programs",
-   "Candidates may qualify through equivalent experience in AI transformation, digital product management, technology program delivery, enterprise architecture or data and analytics leadership, provided they demonstrate…",
-   "Review AI product roadmaps, use-case priorities, business cases, delivery plans, budgets, risks, dependencies and value-realization metrics",
-   "Make or facilitate product and program decisions within the agreed governance framework, escalate risks when required and remain accountable for delivery alignment, stakeholder communication and measurable outcomes.…"
-  ],
-  "jd_status": "ok",
-  "themes": [
-   "safe",
-   "scrum",
-   "risk",
-   "stakeholders",
-   "metrics",
-   "planning",
-   "release",
-   "ai",
-   "data",
-   "security",
-   "transformation",
-   "resourcing"
-  ]
- },
- {
-  "id": "li-4486816579",
-  "source": "LinkedIn",
-  "title": "Technical Program Manager",
-  "company": "Visa",
-  "location": "Bengaluru, Karnataka, India",
-  "city": "Bengaluru",
-  "exp": "",
-  "salary": "",
-  "posted": "33 minutes ago",
-  "url": "https://www.linkedin.com/jobs/view/4486816579",
-  "score": 97,
-  "family": "Technical Program Manager",
-  "why": "Technical Program Manager role; asks 12+ yrs, in line with your 14; BFSI domain like your CBA and JPMorgan work; overlaps on SAFe, scrum, agile, data, machine learning.",
-  "flags": [
-   "+SAFe",
-   "+AI",
-   "+BFSI",
-   "Pay not disclosed"
-  ],
-  "first_seen": "2026-11-03",
-  "gcc": true,
-  "sector": "BFSI",
-  "jd_points": [
-   "Deep expertise in steering and implementing large scale product development transformations from ground up and act as a point of contact with geographically disbursed teams where risk and ambiguity is high, and…",
-   "Help and facilitate prioritization of Initiatives & Epics (Product requirements) that align to the Objectives & Business Results (OKRs) and available workforce capacity",
-   "Manage resource rosters for their Portfolios or Team of Agentic Squads in Jira, Jira Align and Polaris",
-   "Act as a coach and mentor to the PMO team and the scrum teams on adopting agile best practices. Be the leader in advancing the ongoing transformation to Visa’s Agentic Lifecycle Management Operating Model",
-   "Act as a coach and mentor to the Engineering, PMO and Product teams on adopting agile best practices and a cadence of portfolio, program & team level ceremonies",
-   "Generate and improve the agility metrics (performance, predictability, and persistency) by optimizing and governing the Visa processes for planning, budgeting, prioritization, delivery, release management, workforce…",
-   "12+ years of work experience in technical program management or software development with a Bachelor s Degree or at least 8 years of work experience with an Advanced Degree (e.g., Masters/MBA/JD/MD) or at least 5…"
-  ],
-  "jd_status": "ok",
-  "themes": [
-   "scrum",
-   "risk",
-   "stakeholders",
-   "metrics",
-   "planning",
-   "release",
-   "ai",
-   "people",
-   "transformation",
-   "resourcing",
-   "tools"
-  ]
- },
- {
-  "id": "li-4486847359",
-  "source": "LinkedIn",
-  "title": "Sr. Professional, Scrum Master I",
-  "company": "LPL Financial Global Capability Center",
-  "location": "Greater Hyderabad Area",
-  "city": "Hyderabad",
-  "exp": "",
-  "salary": "",
-  "posted": "5 hours ago",
-  "url": "https://www.linkedin.com/jobs/view/4486847359",
-  "score": 86,
-  "family": "Scrum Master",
-  "why": "Scrum Master role at a BFSI GCC; BFSI domain like your CBA and JPMorgan work; overlaps on SAFe, scrum, agile, data.",
-  "flags": [
-   "Lower experience ask",
-   "+SAFe",
-   "+Data",
-   "+BFSI",
-   "Pay not disclosed"
-  ],
-  "gcc": true,
-  "sector": "BFSI",
-  "first_seen": "2026-11-03",
-  "jd_points": [
-   "Facilitate all Agile ceremonies, including Daily Standups, Sprint Planning, Backlog Refinement, Reviews, Retrospectives, and PI Planning activities",
-   "Coach teams on Agile values, Scrum principles, SAFe practices, and continuous improvement techniques",
-   "Track sprint, release, and PI objectives to ensure predictable delivery and alignment with business priorities",
-   "Partner with Product Owners and Technology Leads to ensure priorities are clearly understood and execution remains aligned with roadmap commitments",
-   "Provide leadership with clear status reporting, delivery forecasts, and escalation insights",
-   "Facilitate post-release reviews and lessons learned activities",
-   "Strong understanding of Agile metrics, forecasting, and delivery management"
-  ],
-  "jd_status": "ok",
-  "themes": [
-   "safe",
-   "scrum",
-   "risk",
-   "stakeholders",
-   "metrics",
-   "planning",
-   "release",
-   "transformation",
-   "resourcing"
-  ]
- },
- {
-  "id": "li-4486872103",
-  "source": "LinkedIn",
-  "title": "Project Manager - AI & Data Transformation",
-  "company": "BNP Paribas",
-  "location": "Mumbai, Maharashtra, India",
-  "city": "Mumbai",
-  "exp": "",
-  "salary": "",
-  "posted": "3 hours ago",
-  "url": "https://www.linkedin.com/jobs/view/4486872103",
-  "score": 86,
-  "family": "Project Manager",
-  "why": "Project Manager role at a BFSI GCC; asks 10+ yrs, in line with your 14; BFSI domain like your CBA and JPMorgan work; overlaps on SAFe, agile, Jira, data, analytics.",
-  "flags": [
-   "+SAFe",
-   "+AI",
-   "+BFSI",
-   "Pay not disclosed",
-   "Outside first-preference cities"
-  ],
-  "gcc": true,
-  "sector": "BFSI",
-  "first_seen": "2026-11-03",
-  "jd_points": [
-   "Assume end-to-end accountability for achieving the project objectives, in line with commitments made to the Business, in compliance with the entity’s strategic direction and the sponsor’s expectations",
-   "Lead the entire project and coordinate all stakeholders and contributors",
-   "o Proven working experience in project management",
-   "o Experience delivering AI, Data, or Digital Transformation initiatives",
-   "o Bachelor's Degree in appropriate field of study or equivalent work experience Behavioral Skills",
-   "o Have a strong interest in Artificial Intelligence, Data, and IT transformation topics",
-   "o Ability to synthesize / simplify Education Level: Bachelor’s degree or equivalent / At least 10 years of experience Location: Mumbai / Chennai"
-  ],
-  "jd_status": "ok",
-  "themes": [
-   "stakeholders",
-   "planning",
-   "ai",
-   "security",
-   "transformation"
-  ]
- },
- {
-  "id": "li-4450329348",
-  "source": "LinkedIn",
-  "title": "Senior Manager - AI Product / Portfolio Management [T500-28315]",
-  "company": "ANSR",
-  "location": "Bengaluru, Karnataka, India",
-  "city": "Bengaluru",
-  "exp": "",
-  "salary": "",
-  "posted": "5 hours ago",
-  "url": "https://www.linkedin.com/jobs/view/4450329348",
-  "score": 86,
-  "family": "AI/Data Program",
-  "why": "AI/Data Program role; asks 10+ yrs, in line with your 14; overlaps on SAFe, sprint, data, analytics.",
-  "flags": [
-   "+SAFe",
-   "+AI",
-   "Pay not disclosed"
-  ],
-  "gcc": false,
-  "sector": "",
-  "first_seen": "2026-11-03",
-  "jd_points": [
-   "Lead the design, development, and production delivery of applied AI and generative-AI products LLM-powered assistants, agentic workflows, RAG applications, and ML models from business-problem framing through…",
-   "Serve as product owner for AI products: define target outcomes, write user stories and acceptance criteria, groom the backlog, and lead sprint prioritization and release planning",
-   "Manage AI use-case intake and the product portfolio, applying prioritization frameworks and communicating trade-offs, sequencing, and decisions to senior stakeholders",
-   "Establish and operate the Responsible-AI and governance pathway for AI and LLM usage on sensitive and regulated data spanning risk assessment, security testing, documentation, and compliance controls",
-   "Partner with data governance and security teams to define guardrails for approved models, data access, and human-in-the-loop review",
-   "Hands-on as a product owner or (technical) product manager for AI or data products, including roadmap ownership, backlog Management, and stakeholder-driven prioritization",
-   "Excellent communication and stakeholder-management skills, with the ability to translate business problems into deployed AI solutions and to communicate outcomes to senior leadership Preferred skills"
-  ],
-  "jd_status": "ok",
-  "themes": [
-   "scrum",
-   "risk",
-   "stakeholders",
-   "metrics",
-   "planning",
-   "release",
-   "ai",
-   "data",
-   "security"
-  ]
- },
- {
-  "id": "li-4478513384",
-  "source": "LinkedIn",
-  "title": "Scrum Master",
-  "company": "Worldline",
-  "location": "Pune City, Maharashtra, India",
-  "city": "Pune",
-  "exp": "",
-  "salary": "",
-  "posted": "5 hours ago",
-  "url": "https://www.linkedin.com/jobs/view/4478513384",
-  "score": 79,
-  "family": "Scrum Master",
-  "why": "Scrum Master role at a BFSI GCC; BFSI domain like your CBA and JPMorgan work; overlaps on SAFe, scrum, agile, AI.",
-  "flags": [
-   "Experience not stated",
-   "+SAFe",
-   "+AI",
-   "+BFSI",
-   "Pay not disclosed",
-   "Outside first-preference cities"
-  ],
-  "gcc": true,
-  "sector": "BFSI",
-  "first_seen": "2026-11-03",
-  "jd_points": [
-   "Have at least 1 to 3 years of recent experience as a dedicated Scrum Master. 8-10 yrs overall IT exp",
-   "Have experience on working with a Scaled Agile framework such as SAFe, LeSS or Scaled Scum or with Spotify model way of working",
-   "Ability to lead and facilitate Scrum ceremonies. Not just facilitating, but to make team self-organized. Taken 360 degree feedback from relevant stakeholders/sponsors",
-   "Have experience with Agile & DevOps tools and practices, and understanding of the payments industry is advantageous",
-   "Serve as a servant leader and coach for cross-country squads located in the Netherlands and India, focused on Agile and DevOps practices",
-   "Facilitate and coordinate Agile Scrum ceremonies for multiple squads, including daily stand-ups, sprint planning, reviews, and retrospectives",
-   "Generate Velocity charts and encourage dev teams on leveraging AI and automation to fullest"
-  ],
-  "jd_status": "ok",
-  "themes": [
-   "safe",
-   "scrum",
-   "stakeholders",
-   "metrics",
-   "release",
-   "ai",
-   "bfsi"
-  ]
- },
- {
-  "id": "li-4486167039",
-  "source": "LinkedIn",
-  "title": "Project Manager Sr Lead, PMO Agentic AI",
-  "company": "FIS",
-  "location": "Bengaluru, Karnataka, India",
-  "city": "Bengaluru",
-  "exp": "",
-  "salary": "",
-  "posted": "1 day ago",
-  "url": "https://www.linkedin.com/jobs/view/4486167039",
-  "score": 78,
-  "family": "Project Manager",
-  "why": "Project Manager role at a BFSI GCC; BFSI domain like your CBA and JPMorgan work; overlaps on SAFe, agile, agentic, AI.",
-  "flags": [
-   "Experience not stated",
-   "+SAFe",
-   "+AI",
-   "+BFSI",
-   "Pay not disclosed"
-  ],
-  "gcc": true,
-  "sector": "BFSI",
-  "first_seen": "2026-11-03",
-  "jd_points": [
-   "Own the integrated program plan for the platform roadmap, onboarding and migration workstreams. Capture and manage all committed milestones, owners, dependencies and target dates, and report milestone variance…",
-   "Coordinate work across Product, Engineering, Operations, Risk, Security, Compliance and portfolio teams. Assign an owner and resolution date to every critical dependency and escalate critical blockers within one…",
-   "Manage platform adoption, onboarding and migration against approved targets. Maintain one program tracker for all in-scope solutions, provide weekly progress, ageing and exception reports, and deliver monthly…",
-   "10 or more years of experience leading complex enterprise technology programs or Project Management Office delivery across teams, stakeholders and locations",
-   "Experience turning strategy and product roadmaps into integrated delivery plans, with strong milestone, dependency, risk, issue and decision management",
-   "Strong knowledge of Agile and product delivery practices, including demand, backlog, release and executive reporting across Product and Engineering teams",
-   "Familiarity with agentic artificial intelligence platforms, technology governance, onboarding and migration, observability, operational readiness or production support models"
-  ],
-  "jd_status": "ok",
-  "themes": [
-   "scrum",
-   "risk",
-   "stakeholders",
-   "planning",
-   "release",
-   "ai",
-   "cloud",
-   "security"
-  ]
- },
- {
-  "id": "li-4486031120",
-  "source": "LinkedIn",
-  "title": "AI Delivery manager",
-  "company": "Arohana Tech Solutions Private Limited",
-  "location": "Bengaluru, Karnataka, India",
-  "city": "Bengaluru",
-  "exp": "",
-  "salary": "",
-  "posted": "38 minutes ago",
-  "url": "https://www.linkedin.com/jobs/view/4486031120",
-  "score": 72,
-  "family": "AI/Data Program",
-  "why": "AI/Data Program role; overlaps on data, machine learning.",
-  "flags": [
-   "Experience not stated",
-   "+AI",
-   "Pay not disclosed"
-  ],
-  "first_seen": "2026-11-03",
-  "gcc": false,
-  "sector": "",
-  "jd_points": [
-   "Enterprise AI & Software Delivery: Own the end-to-end delivery lifecycle, from ideation and solution design through development, testing, deployment, and production operations, ensuring quality, scalability,…",
-   "Delivery & Commercial Management: Manage delivery roadmaps, budgets, resource allocation, timelines, risks, dependencies, and profitability while ensuring alignment with client commitments and business objectives",
-   "Client Consulting & Business Discovery: Lead client workshops, stakeholder consultations, and discovery sessions to understand business challenges, identify AI opportunities, define requirements, and establish…",
-   "Solutioning & Presales: Translate business requirements into scalable AI and software solutions, solution architectures, implementation roadmaps, effort estimates, proposals, and statements of work. Lead solution…",
-   "Client & Stakeholder Leadership: Build trusted relationships with senior business and technology leaders, manage executive reviews and escalations, and align cross-functional teams on priorities and outcomes",
-   "People & Capability Development: Lead and mentor consulting, architecture, engineering, AI/ML, and delivery teams while building organizational capabilities, best practices, and a culture of innovation and…",
-   "Excellent executive communication, stakeholder management, problem solving, and people leadership skills. Skills: llms,enterprise ai,rag,ai delivery,generative ai"
-  ],
-  "jd_status": "ok",
-  "themes": [
-   "risk",
-   "stakeholders",
-   "planning",
-   "release",
-   "ai",
-   "people",
-   "resourcing"
-  ]
- },
- {
-  "id": "nk-040926017429",
-  "source": "Naukri",
-  "title": "Delivery Manager - .NET/Java",
-  "company": "Epam Systems",
-  "location": "Hyderabad, Chennai, Bengaluru",
-  "city": "Bengaluru",
-  "exp": "14-18 Yrs",
-  "salary": "",
-  "posted": "Today",
-  "url": "https://www.naukri.com/job-listings-delivery-manager-net-java-epam-systems-hyderabad-chennai-bengaluru-14-to-18-years-040926017429",
-  "score": 71,
-  "family": "Delivery Manager",
-  "why": "Delivery Manager role; 14-18 Yrs fits your 14 years; BFSI domain like your CBA and JPMorgan work; overlaps on SAFe, scrum, agile.",
-  "flags": [
-   "+SAFe",
-   "+BFSI",
-   "Pay not disclosed",
-   "Specific tech stack"
-  ],
-  "gcc": false,
-  "sector": "",
-  "first_seen": "2026-11-03",
-  "jd_points": [
-   "We are seeking an accomplished Delivery Manager with expertise in .NET/Java to lead end-to-end project delivery, ensuring collaboration across teams, client satisfaction, and business success.",
-   "Oversee end-to-end delivery across multiple teams to ensure client requirements and quality standards are met",
-   "Escalate critical risks and issues to stakeholders with clear impact analysis and recommendations",
-   "Provide regular updates, progress reports and risk assessments to clients and stakeholders",
-   "Strong leadership, communication and decision-making skills to engage with key stakeholders",
-   "Capability to measure Agile metrics and drive transparency within Scrum teams",
-   "Background in Financial Services or Wealth Management is preferred"
-  ],
-  "jd_status": "ok",
-  "themes": [
-   "scrum",
-   "risk",
-   "stakeholders",
-   "metrics",
-   "planning",
-   "bfsi"
-  ]
- },
- {
-  "id": "nk-051026933073",
-  "source": "Naukri",
-  "title": "Senior Program Manager - HR",
-  "company": "R1 RCM",
-  "location": "Gurugram",
-  "city": "Delhi NCR",
-  "exp": "12-17 Yrs",
-  "salary": "",
-  "posted": "1 Day Ago",
-  "url": "https://www.naukri.com/job-listings-senior-program-manager-hr-r1-rcm-global-private-limited-gurugram-12-to-17-years-051026933073",
-  "score": 67,
-  "family": "Program Manager",
-  "why": "Program Manager role; 12-17 Yrs fits your 14 years; overlaps on data, analytics.",
-  "flags": [
-   "+AI",
-   "Pay not disclosed"
-  ],
-  "first_seen": "2026-11-03",
-  "gcc": true,
-  "sector": "Healthcare & Pharma",
-  "jd_points": [],
-  "jd_status": "thin",
-  "themes": [
-   "risk",
-   "stakeholders",
-   "metrics",
-   "ai",
-   "data",
-   "people",
-   "resourcing"
-  ]
- },
- {
-  "id": "nk-031126909425",
-  "source": "Naukri",
-  "title": "Technical Scrum Master - Senior Lead",
-  "company": "Iris Software",
-  "location": "Noida",
-  "city": "Delhi NCR",
-  "exp": "10-15 Yrs",
-  "salary": "",
-  "posted": "Just Now",
-  "url": "https://www.naukri.com/job-listings-technical-scrum-master-senior-lead-iris-software-technologies-private-limited-noida-10-to-15-years-031126909425",
-  "score": 66,
-  "family": "Scrum Master",
-  "why": "Scrum Master role; 10-15 Yrs fits your 14 years; overlaps on scrum, agile.",
-  "flags": [
-   "Pay not disclosed"
-  ],
-  "first_seen": "2026-11-03",
-  "gcc": false,
-  "sector": "",
-  "jd_points": [
-   "Act as Scrum Master for 1-2 Scrum teams",
-   "Mentor developers and drive technical excellence across teams",
-   "Collaborate with architects, product owners, and engineering leadership on technology roadmaps",
-   "Facilitate Scrum ceremonies including Sprint Planning, Daily Stand-ups, Sprint Reviews, Retrospectives, and Backlog Refinement",
-   "Track sprint progress, team velocity, capacity planning, and delivery commitments",
-   "Identify and remove impediments impacting team productivity",
-   "Coach teams on Agile principles and Scrum best practices"
-  ],
-  "jd_status": "ok",
-  "themes": [
-   "scrum",
-   "risk",
-   "metrics",
-   "planning",
-   "people",
-   "resourcing"
-  ]
- },
- {
-  "id": "nk-031126020903",
-  "source": "Naukri",
-  "title": "Technical Program Manager",
-  "company": "Persistent",
-  "location": "Hyderabad",
-  "city": "Hyderabad",
-  "exp": "12-15 Yrs",
-  "salary": "",
-  "posted": "Few Hours Ago",
-  "url": "https://www.naukri.com/job-listings-technical-program-manager-persistent-hyderabad-12-to-15-years-031126020903",
-  "score": 65,
-  "family": "Technical Program Manager",
-  "why": "Technical Program Manager role; 12-15 Yrs fits your 14 years; overlaps on scrum, agile.",
-  "flags": [
-   "Pay not disclosed"
-  ],
-  "gcc": false,
-  "sector": "",
-  "first_seen": "2026-11-03",
-  "jd_points": [
-   "Drive end-to-end project delivery while ensuring adherence to timelines, budgets, and quality standards",
-   "Drive Agile delivery practices including sprint planning, release planning, backlog management, and program reviews",
-   "Track and report program KPIs, milestones, dependencies, and executive-level status updates",
-   "Mentor project managers, scrum masters, and engineering leads to improve delivery effectiveness",
-   "Experience leading Agile, Scrum, Kanban, and hybrid delivery models",
-   "Experience managing budgets, project schedules, resource planning, and risk management activities",
-   "Experience with project management tools such as Jira, Azure DevOps, MS Project, or similar platforms"
-  ],
-  "jd_status": "ok",
-  "themes": [
-   "scrum",
-   "risk",
-   "stakeholders",
-   "metrics",
-   "planning",
-   "release",
-   "ai",
-   "cloud",
-   "people",
-   "resourcing",
-   "tools"
-  ]
- },
- {
-  "id": "nk-031126011072",
-  "source": "Naukri",
-  "title": "Staff Technical Program Mgr",
-  "company": "NetApp",
-  "location": "Bengaluru",
-  "city": "Bengaluru",
-  "exp": "10-16 Yrs",
-  "salary": "",
-  "posted": "Today",
-  "url": "https://www.naukri.com/job-listings-staff-technical-program-mgr-netapp-bengaluru-10-to-16-years-031126011072",
-  "score": 61,
-  "family": "Technical Program Manager",
-  "why": "Technical Program Manager role at a Technology GCC; 10-16 Yrs fits your 14 years; overlaps on analytics.",
-  "flags": [
-   "+Data",
-   "Pay not disclosed"
-  ],
-  "gcc": true,
-  "sector": "Technology",
-  "first_seen": "2026-11-03",
-  "themes": [
-   "data"
-  ]
- },
- {
-  "id": "nk-071026031343",
-  "source": "Naukri",
-  "title": "Technical Program Manager- DevOps-Cloud Platform Engineering(12+Years)",
-  "company": "CGI",
-  "location": "Hyderabad, Pune, Bengaluru",
-  "city": "Bengaluru",
-  "exp": "12-22 Yrs",
-  "salary": "",
-  "posted": "1 Day Ago",
-  "url": "https://www.naukri.com/job-listings-technical-program-manager-devops-cloud-platform-engineering-12-years-cgi-hyderabad-pune-bengaluru-12-to-22-years-071026031343",
-  "score": 61,
-  "family": "Technical Program Manager",
-  "why": "Technical Program Manager role; 12-22 Yrs fits your 14 years.",
-  "flags": [
-   "Pay not disclosed"
-  ],
-  "first_seen": "2026-11-03",
-  "gcc": false,
-  "sector": "",
-  "themes": [
-   "release",
-   "cloud"
   ]
  }
 ]

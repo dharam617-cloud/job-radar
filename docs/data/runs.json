@@ -1,5 +1,31 @@
 [
  {
+  "at": "2026-12-19T07:30:29+05:30",
+  "sources": {
+   "LinkedIn": {
+    "ok": true,
+    "fetched": 321,
+    "error": "rate-limited by LinkedIn"
+   },
+   "Naukri": {
+    "ok": true,
+    "fetched": 84,
+    "error": null,
+    "diag": "home 200 'Jobs - Recruitment - Job Search - Employ'"
+   }
+  },
+  "scanned": 405,
+  "added": 7,
+  "not_gcc_dropped": 4,
+  "not_gcc_top": [
+   "Vjal Institute",
+   "Unloq®",
+   "Sage It",
+   "Willware Technologies"
+  ],
+  "jd_backfilled": 0
+ },
+ {
   "at": "2026-12-18T07:30:27+05:30",
   "sources": {
    "LinkedIn": {
@@ -1430,31 +1456,6 @@
    "Iris Software",
    "Capgemini",
    "Prodapt Solutions"
-  ],
-  "jd_backfilled": 0
- },
- {
-  "at": "2026-11-12T14:14:27+05:30",
-  "sources": {
-   "LinkedIn": {
-    "ok": true,
-    "fetched": 406,
-    "error": null
-   },
-   "Naukri": {
-    "ok": true,
-    "fetched": 144,
-    "error": null,
-    "diag": "home 200 'Jobs - Recruitment - Job Search - Employ'"
-   }
-  },
-  "scanned": 550,
-  "added": 3,
-  "not_gcc_dropped": 3,
-  "not_gcc_top": [
-   "MathCo",
-   "Search Advisers Services Guj",
-   "Iris Software"
   ],
   "jd_backfilled": 0
  }
