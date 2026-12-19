@@ -107,8 +107,8 @@
   "why": "Delivery Manager role at a BFSI GCC; 12-15 Yrs fits your 14 years; BFSI domain like your CBA and JPMorgan work.",
   "flags": [
    "+BFSI",
-   "Outside first-preference cities",
-   "Pay not disclosed"
+   "Pay not disclosed",
+   "Outside first-preference cities"
   ],
   "gcc": true,
   "sector": "BFSI",

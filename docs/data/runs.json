@@ -1,5 +1,26 @@
 [
  {
+  "at": "2026-12-19T12:19:11+05:30",
+  "sources": {
+   "LinkedIn": {
+    "ok": true,
+    "fetched": 390,
+    "error": "rate-limited by LinkedIn"
+   },
+   "Naukri": {
+    "ok": true,
+    "fetched": 85,
+    "error": null,
+    "diag": "home 200 'Jobs - Recruitment - Job Search - Employ'"
+   }
+  },
+  "scanned": 475,
+  "added": 0,
+  "not_gcc_dropped": 0,
+  "not_gcc_top": [],
+  "jd_backfilled": 0
+ },
+ {
   "at": "2026-12-19T07:30:29+05:30",
   "sources": {
    "LinkedIn": {
@@ -1427,35 +1448,6 @@
    "Tecnoprism",
    "Modi Builders",
    "Maveric"
-  ],
-  "jd_backfilled": 0
- },
- {
-  "at": "2026-11-13T07:30:28+05:30",
-  "sources": {
-   "LinkedIn": {
-    "ok": true,
-    "fetched": 402,
-    "error": null
-   },
-   "Naukri": {
-    "ok": true,
-    "fetched": 147,
-    "error": null,
-    "diag": "home 200 'Jobs - Recruitment - Job Search - Employ'"
-   }
-  },
-  "scanned": 549,
-  "added": 14,
-  "not_gcc_dropped": 8,
-  "not_gcc_top": [
-   "EY",
-   "Hexaware Technologies",
-   "OSI Digital",
-   "Paraminfo",
-   "Iris Software",
-   "Capgemini",
-   "Prodapt Solutions"
   ],
   "jd_backfilled": 0
  }
