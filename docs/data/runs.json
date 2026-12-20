@@ -1,5 +1,26 @@
 [
  {
+  "at": "2026-12-20T07:30:22+05:30",
+  "sources": {
+   "LinkedIn": {
+    "ok": true,
+    "fetched": 357,
+    "error": "rate-limited by LinkedIn"
+   },
+   "Naukri": {
+    "ok": true,
+    "fetched": 14,
+    "error": null,
+    "diag": "home 200 'Jobs - Recruitment - Job Search - Employ'"
+   }
+  },
+  "scanned": 371,
+  "added": 0,
+  "not_gcc_dropped": 0,
+  "not_gcc_top": [],
+  "jd_backfilled": 0
+ },
+ {
   "at": "2026-12-19T12:19:11+05:30",
   "sources": {
    "LinkedIn": {
@@ -1421,33 +1442,6 @@
   "not_gcc_top": [
    "Synechron",
    "Happiest Minds Technologies"
-  ],
-  "jd_backfilled": 0
- },
- {
-  "at": "2026-11-13T14:07:51+05:30",
-  "sources": {
-   "LinkedIn": {
-    "ok": true,
-    "fetched": 405,
-    "error": null
-   },
-   "Naukri": {
-    "ok": true,
-    "fetched": 156,
-    "error": null,
-    "diag": "home 200 'Jobs - Recruitment - Job Search - Employ'"
-   }
-  },
-  "scanned": 561,
-  "added": 6,
-  "not_gcc_dropped": 5,
-  "not_gcc_top": [
-   "BaseOne Innovations",
-   "Dataart Technologies",
-   "Tecnoprism",
-   "Modi Builders",
-   "Maveric"
   ],
   "jd_backfilled": 0
  }
