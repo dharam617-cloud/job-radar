@@ -1,5 +1,104 @@
 [
  {
+  "id": "nk-201126028333",
+  "source": "Naukri",
+  "title": "Service Delivery Manager - Data",
+  "company": "Epam Systems",
+  "location": "Pune, Bengaluru",
+  "city": "Bengaluru",
+  "exp": "12-20 Yrs",
+  "salary": "",
+  "posted": "Today",
+  "url": "https://www.naukri.com/job-listings-service-delivery-manager-data-epam-systems-pune-bengaluru-12-to-20-years-201126028333",
+  "score": 75,
+  "family": "AI/Data Program",
+  "why": "AI/Data Program role; 12-20 Yrs fits your 14 years; overlaps on data, Tableau.",
+  "flags": [
+   "+Data",
+   "Pay not disclosed"
+  ],
+  "gcc": false,
+  "sector": "",
+  "first_seen": "2026-12-21",
+  "jd_points": [
+   "Candidate should be open to work 5 days from EPAM office / Client office Candidate must be available to attend minimum 1 face to face Interview from any EPAM office Familiarity with BI and visualization tools such as…",
+   "Understanding of data governance,data quality,and master data management"
+  ],
+  "jd_status": "ok",
+  "themes": [
+   "data"
+  ]
+ },
+ {
+  "id": "li-4502846715",
+  "source": "LinkedIn",
+  "title": "Technical Delivery Lead - AI and Cloud_107706",
+  "company": "MyCareernet",
+  "location": "Bengaluru, Karnataka, India",
+  "city": "Bengaluru",
+  "exp": "",
+  "salary": "",
+  "posted": "1 hour ago",
+  "url": "https://www.linkedin.com/jobs/view/4502846715",
+  "score": 65,
+  "family": "AI/Data Program",
+  "why": "AI/Data Program role; overlaps on AI.",
+  "flags": [
+   "Experience not stated",
+   "+AI",
+   "Pay not disclosed",
+   "JD not read yet"
+  ],
+  "gcc": false,
+  "sector": "",
+  "first_seen": "2026-12-21",
+  "jd_tries": 1,
+  "jd_status": "unavailable",
+  "themes": [
+   "ai",
+   "cloud"
+  ]
+ },
+ {
+  "id": "nk-211226005268",
+  "source": "Naukri",
+  "title": "Program Manager - DPD",
+  "company": "Sailotech",
+  "location": "Hyderabad",
+  "city": "Hyderabad",
+  "exp": "14-24 Yrs",
+  "salary": "",
+  "posted": "Just Now",
+  "url": "https://www.naukri.com/job-listings-program-manager-dpd-sailotech-hyderabad-14-to-24-years-211226005268",
+  "score": 63,
+  "family": "Program Manager",
+  "why": "Program Manager role; 14-24 Yrs fits your 14 years; overlaps on data, analytics.",
+  "flags": [
+   "+Data",
+   "Pay not disclosed"
+  ],
+  "gcc": false,
+  "sector": "",
+  "first_seen": "2026-12-21",
+  "jd_points": [
+   "The ideal candidate should have strong program management, governance, stakeholder management, financial oversight and risk management capabilities, preferably within pharmaceutical, life sciences or other regulated…",
+   "Drive timely execution of program milestones, identify delivery gaps and implement recovery plans where required",
+   "Stakeholder & Cross-Functional Management Work closely with IT, Manufacturing, Regulatory Affairs, Quality Assurance, Quality Control, R&D, Supply Chain, Engineering and external vendors",
+   "Governance, Reporting & Delivery Assurance Establish and maintain program governance cadence, including weekly workstream reviews, monthly program reviews and executive steering committee meetings",
+   "Demonstrated experience in program planning, execution, governance and delivery management",
+   "Hands-on experience in integrated program planning, milestone tracking, risk management and dependency management",
+   "Strong knowledge of project management methodologies, stage-gate governance, RAID management and change control"
+  ],
+  "jd_status": "ok",
+  "themes": [
+   "risk",
+   "stakeholders",
+   "planning",
+   "security",
+   "resourcing"
+  ]
+ },
+ {
   "id": "li-4485577961",
   "source": "LinkedIn",
   "title": "Service Delivery Leader – Data Quality",

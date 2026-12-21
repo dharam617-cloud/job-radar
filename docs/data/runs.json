@@ -1,5 +1,30 @@
 [
  {
+  "at": "2026-12-21T13:14:23+05:30",
+  "sources": {
+   "LinkedIn": {
+    "ok": true,
+    "fetched": 281,
+    "error": "rate-limited by LinkedIn"
+   },
+   "Naukri": {
+    "ok": true,
+    "fetched": 38,
+    "error": null,
+    "diag": "home 200 'Jobs - Recruitment - Job Search - Employ'"
+   }
+  },
+  "scanned": 319,
+  "added": 3,
+  "not_gcc_dropped": 3,
+  "not_gcc_top": [
+   "MyCareernet",
+   "Sailotech",
+   "Epam Systems"
+  ],
+  "jd_backfilled": 0
+ },
+ {
   "at": "2026-12-21T07:30:50+05:30",
   "sources": {
    "LinkedIn": {
@@ -1415,31 +1440,6 @@
   "added": 0,
   "not_gcc_dropped": 0,
   "not_gcc_top": [],
-  "jd_backfilled": 0
- },
- {
-  "at": "2026-11-15T07:30:10+05:30",
-  "sources": {
-   "LinkedIn": {
-    "ok": true,
-    "fetched": 377,
-    "error": null
-   },
-   "Naukri": {
-    "ok": true,
-    "fetched": 27,
-    "error": null,
-    "diag": "home 200 'Jobs - Recruitment - Job Search - Employ'"
-   }
-  },
-  "scanned": 404,
-  "added": 5,
-  "not_gcc_dropped": 3,
-  "not_gcc_top": [
-   "Research Partnership",
-   "Inizio Ignite",
-   "Canviza Services Delhi"
-  ],
   "jd_backfilled": 0
  }
 ]
