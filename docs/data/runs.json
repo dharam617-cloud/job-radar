@@ -1,5 +1,26 @@
 [
  {
+  "at": "2026-12-21T07:30:50+05:30",
+  "sources": {
+   "LinkedIn": {
+    "ok": true,
+    "fetched": 255,
+    "error": "rate-limited by LinkedIn"
+   },
+   "Naukri": {
+    "ok": true,
+    "fetched": 2,
+    "error": null,
+    "diag": "home 200 'Jobs - Recruitment - Job Search - Employ'; senior scrum master/bangalore: page 200, api [406], ''; senior scrum master/hyderabad: page 200, api [406], ''; senior scrum master/delhi-ncr: page 200, api [406], ''"
+   }
+  },
+  "scanned": 257,
+  "added": 0,
+  "not_gcc_dropped": 0,
+  "not_gcc_top": [],
+  "jd_backfilled": 0
+ },
+ {
   "at": "2026-12-20T12:26:49+05:30",
   "sources": {
    "LinkedIn": {
@@ -1419,27 +1440,6 @@
    "Inizio Ignite",
    "Canviza Services Delhi"
   ],
-  "jd_backfilled": 0
- },
- {
-  "at": "2026-11-14T13:25:09+05:30",
-  "sources": {
-   "LinkedIn": {
-    "ok": true,
-    "fetched": 413,
-    "error": null
-   },
-   "Naukri": {
-    "ok": true,
-    "fetched": 78,
-    "error": null,
-    "diag": "home 200 'Jobs - Recruitment - Job Search - Employ'"
-   }
-  },
-  "scanned": 491,
-  "added": 0,
-  "not_gcc_dropped": 0,
-  "not_gcc_top": [],
   "jd_backfilled": 0
  }
 ]
