@@ -1,5 +1,30 @@
 [
  {
+  "at": "2026-12-22T13:21:21+05:30",
+  "sources": {
+   "LinkedIn": {
+    "ok": true,
+    "fetched": 392,
+    "error": "rate-limited by LinkedIn"
+   },
+   "Naukri": {
+    "ok": true,
+    "fetched": 82,
+    "error": null,
+    "diag": "home 200 'Jobs - Recruitment - Job Search - Employ'"
+   }
+  },
+  "scanned": 474,
+  "added": 3,
+  "not_gcc_dropped": 3,
+  "not_gcc_top": [
+   "Allegis Group",
+   "Naukri E-hire",
+   "Naukri Assist"
+  ],
+  "jd_backfilled": 0
+ },
+ {
   "at": "2026-12-22T07:30:18+05:30",
   "sources": {
    "LinkedIn": {
@@ -1424,27 +1449,6 @@
    "SiriusAI",
    "Capgemini"
   ],
-  "jd_backfilled": 0
- },
- {
-  "at": "2026-11-16T07:30:19+05:30",
-  "sources": {
-   "LinkedIn": {
-    "ok": true,
-    "fetched": 341,
-    "error": null
-   },
-   "Naukri": {
-    "ok": true,
-    "fetched": 13,
-    "error": null,
-    "diag": "home 200 'Jobs - Recruitment - Job Search - Employ'"
-   }
-  },
-  "scanned": 354,
-  "added": 1,
-  "not_gcc_dropped": 0,
-  "not_gcc_top": [],
   "jd_backfilled": 0
  }
 ]

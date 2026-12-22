@@ -1,5 +1,79 @@
 [
  {
+  "id": "nk-221226020571",
+  "source": "Naukri",
+  "title": "Senior Technical Project Manager",
+  "company": "Naukri E-hire",
+  "location": "Hyderabad",
+  "city": "Hyderabad",
+  "exp": "8-14 Yrs",
+  "salary": "",
+  "posted": "Just Now",
+  "url": "https://www.naukri.com/job-listings-senior-technical-project-manager-naukri-e-hire-hyderabad-8-to-14-years-221226020571",
+  "score": 77,
+  "family": "Project Manager",
+  "why": "Project Manager role; 8-14 Yrs fits your 14 years; overlaps on SAFe, scrum, agile, data, analytics.",
+  "flags": [
+   "+SAFe",
+   "+AI",
+   "Pay not disclosed"
+  ],
+  "gcc": false,
+  "sector": "",
+  "first_seen": "2026-12-22",
+  "jd_points": [
+   "Ltd. | Hyderabad We are hiring for Senior Technical Project Manager – AI Platform with Trianz Digital Consulting Private Limited",
+   "Role Summary: We are looking for an experienced Senior Technical Project Manager to lead the end-to-end delivery of next-generation AI Platform initiatives",
+   "The role involves driving cross-functional execution across Product, Engineering, AI/ML, Platform, Security, and DevOps teams, ensuring timely delivery of AI capabilities, platform releases, and customer commitments",
+   "Own end-to-end planning, execution, and delivery of AI platform programs and releases",
+   "Drive roadmap execution across AI, Platform, Security, DevOps, and Product teams",
+   "Manage project milestones, dependencies, risks, budgets, and resource planning",
+   "Develop and maintain project plans, timelines, budgets, and resource allocation plans using tools like Jira or similar SaaS platforms"
+  ],
+  "jd_status": "ok",
+  "themes": [
+   "risk",
+   "planning",
+   "release",
+   "ai",
+   "cloud",
+   "security",
+   "people",
+   "resourcing",
+   "tools"
+  ]
+ },
+ {
+  "id": "nk-221226016693",
+  "source": "Naukri",
+  "title": "SAFe Agile Program Manager",
+  "company": "Allegis Group",
+  "location": "Hybrid - Hyderabad",
+  "city": "Hyderabad",
+  "exp": "10-18 Yrs",
+  "salary": "",
+  "posted": "Just Now",
+  "url": "https://www.naukri.com/job-listings-safe-agile-program-manager-allegis-group-hyderabad-10-to-18-years-221226016693",
+  "score": 70,
+  "family": "Program Manager",
+  "why": "Program Manager role; 10-18 Yrs fits your 14 years; overlaps on SAFe, scrum, agile.",
+  "flags": [
+   "+SAFe",
+   "Pay not disclosed"
+  ],
+  "gcc": false,
+  "sector": "",
+  "first_seen": "2026-12-22",
+  "jd_points": [
+   "Should have PI planning,scrum and PMO exp The ideal candidate should have a technical background and hands-on experience implementing SAFe frameworks,managing cross-functional engineering teams,and driving successful…"
+  ],
+  "jd_status": "ok",
+  "themes": [
+   "safe",
+   "scrum"
+  ]
+ },
+ {
   "id": "nk-211226502150",
   "source": "Naukri",
   "title": "Project Manager / Scrum Master",
@@ -118,8 +192,8 @@
   "why": "Delivery Manager role at a Professional services (captive) GCC; 8-18 Yrs fits your 14 years; overlaps on SAFe, scrum.",
   "flags": [
    "+SAFe",
-   "Outside first-preference cities",
-   "Pay not disclosed"
+   "Pay not disclosed",
+   "Outside first-preference cities"
   ],
   "gcc": true,
   "sector": "Professional services (captive)",
@@ -212,6 +286,37 @@
    "cloud",
    "security",
    "transformation",
+   "resourcing"
+  ]
+ },
+ {
+  "id": "nk-221226017686",
+  "source": "Naukri",
+  "title": "Technical Program Manager",
+  "company": "Naukri Assist",
+  "location": "Hyderabad",
+  "city": "Hyderabad",
+  "exp": "11-18 Yrs",
+  "salary": "",
+  "posted": "Just Now",
+  "url": "https://www.naukri.com/job-listings-technical-program-manager-naukri-assist-hyderabad-11-to-18-years-221226017686",
+  "score": 61,
+  "family": "Technical Program Manager",
+  "why": "Technical Program Manager role; 11-18 Yrs fits your 14 years.",
+  "flags": [
+   "Pay not disclosed"
+  ],
+  "gcc": false,
+  "sector": "",
+  "first_seen": "2026-12-22",
+  "jd_points": [
+   "Ensure timely delivery of high-quality deliverables by managing project schedules,resources,and budgets",
+   "Job Requirements : . 9-18 years of experience in a similar role or related field (Technical Program Manager) Strong understanding of Salesforce CRM platform including Sales Cloud,Service Cloud,Marketing…"
+  ],
+  "jd_status": "ok",
+  "themes": [
+   "planning",
+   "cloud",
    "resourcing"
   ]
  },
