@@ -1,5 +1,28 @@
 [
  {
+  "at": "2026-12-23T13:13:20+05:30",
+  "sources": {
+   "LinkedIn": {
+    "ok": true,
+    "fetched": 340,
+    "error": "rate-limited by LinkedIn"
+   },
+   "Naukri": {
+    "ok": true,
+    "fetched": 79,
+    "error": null,
+    "diag": "home 200 'Jobs - Recruitment - Job Search - Employ'"
+   }
+  },
+  "scanned": 419,
+  "added": 1,
+  "not_gcc_dropped": 1,
+  "not_gcc_top": [
+   "The/Nudge"
+  ],
+  "jd_backfilled": 0
+ },
+ {
   "at": "2026-12-23T07:30:18+05:30",
   "sources": {
    "LinkedIn": {
@@ -1420,36 +1443,5 @@
    "EY"
   ],
   "jd_backfilled": 2
- },
- {
-  "at": "2026-11-17T07:30:57+05:30",
-  "sources": {
-   "LinkedIn": {
-    "ok": true,
-    "fetched": 367,
-    "error": "rate-limited by LinkedIn"
-   },
-   "Naukri": {
-    "ok": true,
-    "fetched": 88,
-    "error": null,
-    "diag": "home 200 'Jobs - Recruitment - Job Search - Employ'"
-   }
-  },
-  "scanned": 455,
-  "added": 15,
-  "not_gcc_dropped": 9,
-  "not_gcc_top": [
-   "Deloitte",
-   "Pranathi Software Services Pvt. Ltd",
-   "Vjal Institute",
-   "Celersoft",
-   "Vitelglobal Communications",
-   "OSI Digital",
-   "Delphi Consulting",
-   "Innovaccer",
-   "EY"
-  ],
-  "jd_backfilled": 0
  }
 ]

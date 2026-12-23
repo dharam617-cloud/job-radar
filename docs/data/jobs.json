@@ -203,9 +203,9 @@
   "flags": [
    "Experience not stated",
    "+BFSI",
-   "Outside first-preference cities",
    "Pay not disclosed",
-   "JD not read yet"
+   "JD not read yet",
+   "Outside first-preference cities"
   ],
   "gcc": true,
   "sector": "BFSI",
@@ -352,6 +352,33 @@
   ],
   "jd_status": "ok",
   "themes": []
+ },
+ {
+  "id": "li-4503081390",
+  "source": "LinkedIn",
+  "title": "Associate Director, AI Program Management , Pragati AI for Impact",
+  "company": "The/Nudge",
+  "location": "Bengaluru, Karnataka, India",
+  "city": "Bengaluru",
+  "exp": "",
+  "salary": "",
+  "posted": "2 hours ago",
+  "url": "https://www.linkedin.com/jobs/view/4503081390",
+  "score": 61,
+  "family": "AI/Data Program",
+  "why": "AI/Data Program role; overlaps on AI.",
+  "flags": [
+   "Experience not stated",
+   "+AI",
+   "Pay not disclosed",
+   "JD not read yet"
+  ],
+  "gcc": false,
+  "sector": "",
+  "first_seen": "2026-12-23",
+  "themes": [
+   "ai"
+  ]
  },
  {
   "id": "nk-221226020571",
