@@ -1,5 +1,30 @@
 [
  {
+  "at": "2026-12-23T07:30:18+05:30",
+  "sources": {
+   "LinkedIn": {
+    "ok": true,
+    "fetched": 325,
+    "error": "rate-limited by LinkedIn"
+   },
+   "Naukri": {
+    "ok": true,
+    "fetched": 70,
+    "error": null,
+    "diag": "home 200 'Jobs - Recruitment - Job Search - Employ'"
+   }
+  },
+  "scanned": 395,
+  "added": 12,
+  "not_gcc_dropped": 3,
+  "not_gcc_top": [
+   "AiDASH",
+   "Dexler Energy",
+   "Tcg Digital Solutions"
+  ],
+  "jd_backfilled": 0
+ },
+ {
   "at": "2026-12-22T13:21:21+05:30",
   "sources": {
    "LinkedIn": {
@@ -1424,30 +1449,6 @@
    "Delphi Consulting",
    "Innovaccer",
    "EY"
-  ],
-  "jd_backfilled": 0
- },
- {
-  "at": "2026-11-16T13:57:01+05:30",
-  "sources": {
-   "LinkedIn": {
-    "ok": true,
-    "fetched": 388,
-    "error": null
-   },
-   "Naukri": {
-    "ok": true,
-    "fetched": 37,
-    "error": null,
-    "diag": "home 200 'Jobs - Recruitment - Job Search - Employ'"
-   }
-  },
-  "scanned": 425,
-  "added": 5,
-  "not_gcc_dropped": 4,
-  "not_gcc_top": [
-   "SiriusAI",
-   "Capgemini"
   ],
   "jd_backfilled": 0
  }
