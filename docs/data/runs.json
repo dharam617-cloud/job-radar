@@ -1,5 +1,28 @@
 [
  {
+  "at": "2026-12-24T07:30:24+05:30",
+  "sources": {
+   "LinkedIn": {
+    "ok": true,
+    "fetched": 389,
+    "error": "rate-limited by LinkedIn"
+   },
+   "Naukri": {
+    "ok": true,
+    "fetched": 53,
+    "error": null,
+    "diag": "home 200 'Jobs - Recruitment - Job Search - Employ'"
+   }
+  },
+  "scanned": 442,
+  "added": 5,
+  "not_gcc_dropped": 1,
+  "not_gcc_top": [
+   "Zact"
+  ],
+  "jd_backfilled": 0
+ },
+ {
   "at": "2026-12-23T13:13:20+05:30",
   "sources": {
    "LinkedIn": {
@@ -1419,29 +1442,5 @@
    "Kalpavruksh Systems"
   ],
   "jd_backfilled": 0
- },
- {
-  "at": "2026-11-17T15:09:52+05:30",
-  "sources": {
-   "LinkedIn": {
-    "ok": true,
-    "fetched": 404,
-    "error": null
-   },
-   "Naukri": {
-    "ok": true,
-    "fetched": 109,
-    "error": null,
-    "diag": "home 200 'Jobs - Recruitment - Job Search - Employ'"
-   }
-  },
-  "scanned": 513,
-  "added": 3,
-  "not_gcc_dropped": 2,
-  "not_gcc_top": [
-   "ACL Digital",
-   "EY"
-  ],
-  "jd_backfilled": 2
  }
 ]

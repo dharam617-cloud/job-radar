@@ -1,5 +1,186 @@
 [
  {
+  "id": "nk-231226502666",
+  "source": "Naukri",
+  "title": "Salesforce Project Manager",
+  "company": "Salesforce",
+  "location": "Mumbai, Hyderabad, Pune, Gurugram, Bengaluru",
+  "city": "Bengaluru",
+  "exp": "10-15 Yrs",
+  "salary": "",
+  "posted": "1 Day Ago",
+  "url": "https://www.naukri.com/job-listings-salesforce-project-manager-salesforce-mumbai-hyderabad-pune-gurugram-bengaluru-10-to-15-years-231226502666",
+  "score": 81,
+  "family": "Project Manager",
+  "why": "Project Manager role at a Technology GCC; 10-15 Yrs fits your 14 years; BFSI domain like your CBA and JPMorgan work; overlaps on SAFe, scrum, agile, data, agentic.",
+  "flags": [
+   "+SAFe",
+   "+AI",
+   "+BFSI",
+   "Pay not disclosed",
+   "Specific tech stack"
+  ],
+  "gcc": true,
+  "sector": "Technology",
+  "first_seen": "2026-12-24",
+  "jd_points": [
+   "The Experience As a Salesforce Project Manager (Individual contributor), you will lead own the end-to-end delivery of global, outcomes Salesforce implementations using Agile methodologies and modern, AI-enabled…",
+   "What Youll Actually Be Doing End-to-End Salesforce Delivery Financial Ownership: Own the complete Salesforce delivery lifecycle, managing scope, timelines, risks, resourcing, and dependencies while ensuring…",
+   "Agile Delivery Leadership: Lead Agile delivery using frameworks such as Scrum and SAFe, driving sprint execution, backlog prioritisation, delivery predictability, and high-performing cross-functional Salesforce teams",
+   "Program Planning Roadmap Management: Develop and manage integrated project plans and delivery roadmaps, ensuring transparent progress reporting, risk visibility, and dependency management across the engagement lifecycle",
+   "Stakeholder Executive Management: Drive stakeholder alignment through effective communication, executive reporting, governance forums, and proactive escalation management in complex, global environments",
+   "Quality Governance Delivery Excellence: Establish and enforce delivery governance, standards, and best practices, ensuring compliance, quality benchmarks, and continuous improvement across projects",
+   "Resource Budget Management: Plan and optimise project resourcing, manage budgets and forecasts, track financials, and mitigate delivery and financial risks throughout the engagement"
+  ],
+  "jd_status": "ok",
+  "themes": [
+   "safe",
+   "scrum",
+   "risk",
+   "stakeholders",
+   "metrics",
+   "planning",
+   "ai",
+   "security",
+   "transformation",
+   "resourcing"
+  ]
+ },
+ {
+  "id": "nk-231226501864",
+  "source": "Naukri",
+  "title": "Project Manager - Software Development (Fintech)",
+  "company": "Zact",
+  "location": "Bengaluru",
+  "city": "Bengaluru",
+  "exp": "10-15 Yrs",
+  "salary": "",
+  "posted": "1 Day Ago",
+  "url": "https://www.naukri.com/job-listings-project-manager-software-development-fintech-zact-bengaluru-10-to-15-years-231226501864",
+  "score": 76,
+  "family": "Project Manager",
+  "why": "Project Manager role; 10-15 Yrs fits your 14 years; BFSI domain like your CBA and JPMorgan work; overlaps on scrum, agile, Jira, data.",
+  "flags": [
+   "+Data",
+   "+BFSI",
+   "Pay not disclosed"
+  ],
+  "gcc": false,
+  "sector": "",
+  "first_seen": "2026-12-24",
+  "jd_points": [
+   "Experience with agile methodologies (Scrum / Kanban) and project management tools (JIRA,Confluence)",
+   "Bachelors degree in Computer Science,Information Systems,Finance,or related field Required"
+  ],
+  "jd_status": "ok",
+  "themes": [
+   "scrum",
+   "bfsi",
+   "tools"
+  ]
+ },
+ {
+  "id": "li-4504697917",
+  "source": "LinkedIn",
+  "title": "Delivery Manager, Data and AI, Google Cloud",
+  "company": "Google",
+  "location": "Hyderabad, Telangana, India",
+  "city": "Hyderabad",
+  "exp": "",
+  "salary": "",
+  "posted": "6 hours ago",
+  "url": "https://www.linkedin.com/jobs/view/4504697917",
+  "score": 69,
+  "family": "AI/Data Program",
+  "why": "AI/Data Program role at a Technology GCC; overlaps on data, AI.",
+  "flags": [
+   "Experience not stated",
+   "+AI",
+   "Pay not disclosed",
+   "JD not read yet"
+  ],
+  "gcc": true,
+  "sector": "Technology",
+  "first_seen": "2026-12-24",
+  "jd_tries": 1,
+  "jd_status": "unavailable",
+  "themes": [
+   "ai",
+   "cloud"
+  ]
+ },
+ {
+  "id": "li-4504673604",
+  "source": "LinkedIn",
+  "title": "Scrum Master III, DWS",
+  "company": "The Standard India",
+  "location": "Bengaluru East, Karnataka, India",
+  "city": "Bengaluru",
+  "exp": "",
+  "salary": "",
+  "posted": "14 hours ago",
+  "url": "https://www.linkedin.com/jobs/view/4504673604",
+  "score": 66,
+  "family": "Scrum Master",
+  "why": "Scrum Master role at a BFSI GCC; BFSI domain like your CBA and JPMorgan work; overlaps on scrum.",
+  "flags": [
+   "Experience not stated",
+   "+BFSI",
+   "Pay not disclosed",
+   "JD not read yet"
+  ],
+  "gcc": true,
+  "sector": "BFSI",
+  "first_seen": "2026-12-24",
+  "jd_tries": 1,
+  "jd_status": "unavailable",
+  "themes": [
+   "scrum"
+  ]
+ },
+ {
+  "id": "nk-231226929552",
+  "source": "Naukri",
+  "title": "Senior Project Manager : OSTT Programs & Operations",
+  "company": "Qualcomm",
+  "location": "Hyderabad",
+  "city": "Hyderabad",
+  "exp": "9-14 Yrs",
+  "salary": "",
+  "posted": "1 Day Ago",
+  "url": "https://www.naukri.com/job-listings-senior-project-manager-ostt-programs-operations-qualcomm-india-pvt-ltd-hyderabad-9-to-14-years-231226929552",
+  "score": 63,
+  "family": "Project Manager",
+  "why": "Project Manager role at a Technology GCC; 9-14 Yrs fits your 14 years; overlaps on Jira, Confluence, data, AI.",
+  "flags": [
+   "+AI",
+   "Pay not disclosed"
+  ],
+  "gcc": true,
+  "sector": "Technology",
+  "first_seen": "2026-12-24",
+  "jd_points": [
+   "Upstream Linux Execution: Drive planning, coordination and execution tracking for upstream Linux activities across Qualcomm SoCs and kernel release cycles, working closely with engineering leads and the India-based…",
+   "Maintain actionable Jira backlogs, milestones and dependencies, tracking deliverables through upstream submission, community review, acceptance and validation",
+   "Facilitate regular execution reviews, identify blockers, and coordinate resolution with engineering owners, ensuring clear accountability and predictable progress",
+   "Program Governance & Continuous Improvement: Maintain accurate Jira data, dashboards and execution metrics to support transparent planning, progress tracking and reporting",
+   "Facilitate regular program reviews, stakeholder alignment and communication of accomplishments, risks, decisions and upcoming priorities",
+   "Demonstrated proficiency with Jira, including backlog management, dashboards, execution tracking and reporting",
+   "Ability to coordinate technical teams, manage dependencies and drive progress through influence without direct authority"
+  ],
+  "jd_status": "ok",
+  "themes": [
+   "scrum",
+   "risk",
+   "stakeholders",
+   "metrics",
+   "planning",
+   "release",
+   "transformation",
+   "tools"
+  ]
+ },
+ {
   "id": "nk-221226502504",
   "source": "Naukri",
   "title": "Client Project Manager",
@@ -10919,77 +11100,6 @@
    "metrics",
    "planning",
    "resourcing"
-  ]
- },
- {
-  "id": "li-4443149618",
-  "source": "LinkedIn",
-  "title": "Program Analyst Sr – Generative AI, Prompt Engineering & Validation",
-  "company": "Qualcomm",
-  "location": "Bengaluru, Karnataka, India",
-  "city": "Bengaluru",
-  "exp": "",
-  "salary": "",
-  "posted": "13 hours ago",
-  "url": "https://www.linkedin.com/jobs/view/4443149618",
-  "score": 65,
-  "family": "AI/Data Program",
-  "why": "AI/Data Program role at a Technology GCC; overlaps on generative, AI.",
-  "flags": [
-   "Experience not stated",
-   "+AI",
-   "Pay not disclosed",
-   "JD not read yet"
-  ],
-  "gcc": true,
-  "sector": "Technology",
-  "first_seen": "2026-11-08",
-  "jd_tries": 1,
-  "jd_status": "ok",
-  "themes": [
-   "risk",
-   "stakeholders",
-   "metrics",
-   "ai",
-   "cloud",
-   "tools"
-  ],
-  "jd_points": [
-   "Track GenAI feature validation plans, deliverables, owners, dependencies, and closure status across teams",
-   "Maintain dashboards, trackers, action item logs, risk registers, and validation status reports",
-   "Validate AI outputs against structured, semi-structured, and unstructured data sources such as SharePoint, Confluence, Jira, documents, JSON/XML, and internal knowledge bases",
-   "Prepare weekly validation summaries, risk updates, action item trackers, and executive-ready status reports",
-   "Communicate clearly with cross-functional stakeholders across engineering, platform, product, and program management teams",
-   "Prior experience in semiconductor, SoC, embedded systems, platform engineering, enterprise AI, or technical program management is preferred",
-   "Experience supporting validation of internal tools, AI platforms, search systems, summarization tools, or workflow automation platforms is a plus"
-  ]
- },
- {
-  "id": "li-4460720292",
-  "source": "LinkedIn",
-  "title": "Program and Delivery Manager - AI and Data Delivery",
-  "company": "Eaton",
-  "location": "Pune Division, Maharashtra, India",
-  "city": "Pune",
-  "exp": "",
-  "salary": "",
-  "posted": "16 hours ago",
-  "url": "https://www.linkedin.com/jobs/view/4460720292",
-  "score": 63,
-  "family": "AI/Data Program",
-  "why": "AI/Data Program role at a Manufacturing & Engineering GCC; overlaps on data, AI.",
-  "flags": [
-   "Experience not stated",
-   "+AI",
-   "Pay not disclosed",
-   "JD not read yet",
-   "Outside first-preference cities"
-  ],
-  "gcc": true,
-  "sector": "Manufacturing & Engineering",
-  "first_seen": "2026-11-08",
-  "themes": [
-   "ai"
   ]
  }
 ]
