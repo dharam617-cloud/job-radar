@@ -1,5 +1,29 @@
 [
  {
+  "at": "2026-12-25T07:30:27+05:30",
+  "sources": {
+   "LinkedIn": {
+    "ok": true,
+    "fetched": 365,
+    "error": "rate-limited by LinkedIn"
+   },
+   "Naukri": {
+    "ok": true,
+    "fetched": 86,
+    "error": null,
+    "diag": "home 200 'Jobs - Recruitment - Job Search - Employ'"
+   }
+  },
+  "scanned": 451,
+  "added": 4,
+  "not_gcc_dropped": 2,
+  "not_gcc_top": [
+   "ASAPP",
+   "Zee Entertainment Enterprises"
+  ],
+  "jd_backfilled": 0
+ },
+ {
   "at": "2026-12-24T13:16:52+05:30",
   "sources": {
    "LinkedIn": {
@@ -1416,27 +1440,6 @@
    "Clifyx Technology",
    "Independent Recruitment Consultant (freelancer)"
   ],
-  "jd_backfilled": 0
- },
- {
-  "at": "2026-11-18T14:30:07+05:30",
-  "sources": {
-   "LinkedIn": {
-    "ok": true,
-    "fetched": 384,
-    "error": null
-   },
-   "Naukri": {
-    "ok": true,
-    "fetched": 75,
-    "error": null,
-    "diag": "home 200 'Jobs - Recruitment - Job Search - Employ'; senior scrum master/bangalore: page 200, api [406], ''; senior scrum master/hyderabad: page 200, api [406], ''; senior scrum master/chennai: page 200, api [406], ''"
-   }
-  },
-  "scanned": 459,
-  "added": 0,
-  "not_gcc_dropped": 0,
-  "not_gcc_top": [],
   "jd_backfilled": 0
  }
 ]
