@@ -42,6 +42,36 @@
   ]
  },
  {
+  "id": "nk-241226500903",
+  "source": "Naukri",
+  "title": "Technical Delivery Manager",
+  "company": "Icmarketsglobal",
+  "location": "Hyderabad",
+  "city": "Hyderabad",
+  "exp": "10-15 Yrs",
+  "salary": "",
+  "posted": "1 Day Ago",
+  "url": "https://www.naukri.com/job-listings-technical-delivery-manager-icmarketsglobal-hyderabad-10-to-15-years-241226500903",
+  "score": 69,
+  "family": "Delivery Manager",
+  "why": "Delivery Manager role; 10-15 Yrs fits your 14 years; BFSI domain like your CBA and JPMorgan work; overlaps on agile.",
+  "flags": [
+   "+BFSI",
+   "Pay not disclosed"
+  ],
+  "gcc": false,
+  "sector": "",
+  "first_seen": "2026-12-25",
+  "jd_points": [
+   "preferred Extensive experience with Agile at scale frameworks and hybrid delivery models Proven experience driving complex release governance across distributed,parallel workstreams Experience working in…"
+  ],
+  "jd_status": "ok",
+  "themes": [
+   "release",
+   "ai"
+  ]
+ },
+ {
   "id": "li-4506147939",
   "source": "LinkedIn",
   "title": "Sr Consultant, Digital PM & Unified Agile Delivery",
@@ -96,6 +126,35 @@
   "themes": [
    "ai",
    "transformation"
+  ]
+ },
+ {
+  "id": "li-4505226934",
+  "source": "LinkedIn",
+  "title": "Associate Director-Agentic AI & Tech. Delivery",
+  "company": "Aahartek Group",
+  "location": "Gurugram, Haryana, India",
+  "city": "Delhi NCR",
+  "exp": "",
+  "salary": "",
+  "posted": "1 hour ago",
+  "url": "https://www.linkedin.com/jobs/view/4505226934",
+  "score": 65,
+  "family": "AI/Data Program",
+  "why": "AI/Data Program role; overlaps on agentic, AI.",
+  "flags": [
+   "Experience not stated",
+   "+AI",
+   "Pay not disclosed",
+   "JD not read yet"
+  ],
+  "gcc": false,
+  "sector": "",
+  "first_seen": "2026-12-25",
+  "jd_tries": 1,
+  "jd_status": "unavailable",
+  "themes": [
+   "ai"
   ]
  },
  {

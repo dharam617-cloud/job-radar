@@ -1,5 +1,29 @@
 [
  {
+  "at": "2026-12-25T13:28:17+05:30",
+  "sources": {
+   "LinkedIn": {
+    "ok": true,
+    "fetched": 361,
+    "error": "rate-limited by LinkedIn"
+   },
+   "Naukri": {
+    "ok": true,
+    "fetched": 94,
+    "error": null,
+    "diag": "home 200 'Jobs - Recruitment - Job Search - Employ'"
+   }
+  },
+  "scanned": 455,
+  "added": 2,
+  "not_gcc_dropped": 2,
+  "not_gcc_top": [
+   "Aahartek Group",
+   "Icmarketsglobal"
+  ],
+  "jd_backfilled": 0
+ },
+ {
   "at": "2026-12-25T07:30:27+05:30",
   "sources": {
    "LinkedIn": {
@@ -1416,30 +1440,6 @@
   "added": 1,
   "not_gcc_dropped": 0,
   "not_gcc_top": [],
-  "jd_backfilled": 0
- },
- {
-  "at": "2026-11-19T07:30:27+05:30",
-  "sources": {
-   "LinkedIn": {
-    "ok": true,
-    "fetched": 420,
-    "error": null
-   },
-   "Naukri": {
-    "ok": true,
-    "fetched": 87,
-    "error": null,
-    "diag": "home 200 'Jobs - Recruitment - Job Search - Employ'"
-   }
-  },
-  "scanned": 507,
-  "added": 5,
-  "not_gcc_dropped": 2,
-  "not_gcc_top": [
-   "Clifyx Technology",
-   "Independent Recruitment Consultant (freelancer)"
-  ],
   "jd_backfilled": 0
  }
 ]
