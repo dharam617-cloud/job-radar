@@ -1,5 +1,26 @@
 [
  {
+  "at": "2026-12-26T13:11:33+05:30",
+  "sources": {
+   "LinkedIn": {
+    "ok": true,
+    "fetched": 349,
+    "error": "rate-limited by LinkedIn"
+   },
+   "Naukri": {
+    "ok": true,
+    "fetched": 24,
+    "error": null,
+    "diag": "home 200 'Jobs - Recruitment - Job Search - Employ'"
+   }
+  },
+  "scanned": 373,
+  "added": 0,
+  "not_gcc_dropped": 0,
+  "not_gcc_top": [],
+  "jd_backfilled": 0
+ },
+ {
   "at": "2026-12-26T07:30:31+05:30",
   "sources": {
    "LinkedIn": {
@@ -1411,34 +1432,6 @@
   "not_gcc_top": [
    "Cenergy International Services",
    "CES Information Technologies & BPS"
-  ],
-  "jd_backfilled": 0
- },
- {
-  "at": "2026-11-20T07:30:18+05:30",
-  "sources": {
-   "LinkedIn": {
-    "ok": true,
-    "fetched": 403,
-    "error": "rate-limited by LinkedIn"
-   },
-   "Naukri": {
-    "ok": true,
-    "fetched": 82,
-    "error": null,
-    "diag": "home 200 'Jobs - Recruitment - Job Search - Employ'"
-   }
-  },
-  "scanned": 485,
-  "added": 8,
-  "not_gcc_dropped": 6,
-  "not_gcc_top": [
-   "Evalueserve",
-   "Globex Digital",
-   "Brillio",
-   "Birlasoft",
-   "Diverse Lynx",
-   "Bristlecone"
   ],
   "jd_backfilled": 0
  }
