@@ -1,5 +1,50 @@
 [
  {
+  "id": "li-4505250187",
+  "source": "LinkedIn",
+  "title": "Team Lead, Scrum Master (SAFe)",
+  "company": "Blackbaud India",
+  "location": "Hyderabad, Telangana, India",
+  "city": "Hyderabad",
+  "exp": "",
+  "salary": "",
+  "posted": "15 hours ago",
+  "url": "https://www.linkedin.com/jobs/view/4505250187",
+  "score": 80,
+  "family": "Scrum Master",
+  "why": "Scrum Master role at a Technology GCC; overlaps on SAFe, scrum, agile, data, AI.",
+  "flags": [
+   "Lower experience ask",
+   "+SAFe",
+   "+AI",
+   "Pay not disclosed"
+  ],
+  "gcc": true,
+  "sector": "Technology",
+  "first_seen": "2026-12-26",
+  "jd_points": [
+   "Oversee overall delivery for assigned projects/programs including intake, evaluation, prioritization, planning, execution, dependency management, risk management, release management, and stakeholder management",
+   "Partner Product Manager to ensure backlog priorities are adjudicated and that conflicts are resolved prior to and throughout execution so the team can limit WIP, drive quality, deliver on its commitments, and realize…",
+   "Ensure clear communication and alignment between agile teams, Product Managers, Product Owners, System Engineers, Architects, Business Stakeholders, Partners, Suppliers, and other dependent teams (may include…",
+   "Lead, mentor, coach, and grow a team of agile PMO professionals",
+   "2+ years of demonstrated people management and team development experience, with a focus on building, leading, and motivating high-performing teams",
+   "Experience using agile best practices (i.e., burndown charts, engaging retrospective formats, defect management, well-written User and Enabler Stories, Acceptance Test-Driven Development (ATDD), Test-Driven…",
+   "Experience with Agile collaboration tools (e.g., SharePoint, Microsoft Teams, Azure DevOps, etc.)"
+  ],
+  "jd_status": "ok",
+  "themes": [
+   "safe",
+   "scrum",
+   "risk",
+   "stakeholders",
+   "metrics",
+   "release",
+   "cloud",
+   "people",
+   "tools"
+  ]
+ },
+ {
   "id": "nk-241226927137",
   "source": "Naukri",
   "title": "Program Manager - HR",
@@ -95,8 +140,26 @@
   "sector": "BFSI",
   "first_seen": "2026-12-25",
   "jd_tries": 1,
-  "jd_status": "unavailable",
-  "themes": []
+  "jd_status": "ok",
+  "themes": [
+   "scrum",
+   "risk",
+   "planning",
+   "release",
+   "data",
+   "cloud",
+   "transformation",
+   "resourcing"
+  ],
+  "jd_points": [
+   "Manage work across all focus areas — campaign production, team initiatives, transformation efforts, and data/analytics requests",
+   "Lead and facilitate the team’s agile delivery cadence — stand-ups, sprint planning, backlog grooming, and delivery reviews",
+   "Push back on unrealistic timelines or incomplete inputs, or work with the operations lead to shift dates and rebalance capacity Team Initiative & Transformation Delivery",
+   "Ensure transformation work is scoped, resourced, and tracked with the same rigor as campaign delivery",
+   "Provide leadership with clear status on transformation milestones — what’s green, what’s at risk, what’s blocked",
+   "Track how transformation efforts connect to and enable campaign delivery — and flag when dependencies between the two create conflict QA Process Management",
+   "Own and enforce the QA process across email builds, SFMC automations, journey configurations, AMPscript, CloudPages, SQL queries, and analytics tracking"
+  ]
  },
  {
   "id": "nk-241226023271",
@@ -152,9 +215,26 @@
   "sector": "",
   "first_seen": "2026-12-25",
   "jd_tries": 1,
-  "jd_status": "unavailable",
+  "jd_status": "ok",
   "themes": [
-   "ai"
+   "risk",
+   "stakeholders",
+   "planning",
+   "release",
+   "ai",
+   "data",
+   "cloud",
+   "security",
+   "resourcing"
+  ],
+  "jd_points": [
+   "Own end-to-end delivery of agentic AI and technology programs, from discovery and architecture through build, integration, testing, deployment and hypercare",
+   "Lead delivery of the full solution stack: AI agents and orchestration, RAG and knowledge layers, data pipelines, APIs and integrations, cloud infrastructure and user-facing applications",
+   "Partner with client technology, security and risk teams on platform choices, identity and access, data residency, vendor and model risk, and production readiness",
+   "Run a consistent delivery model across engagements, covering Agile cadence, milestone tracking, dependency management, status reporting and RAID management",
+   "Own delivery economics including scope, estimates, staffing mix, budget, utilisation and margin; surface risks early and keep clients and leadership informed",
+   "12+ years of experience in technology delivery, including at least 5 years leading data platform programs. Associate Director: 8+ years, including at least 3–4 years leading AI or data platform programs",
+   "Hands-on delivery experience with GenAI or agentic AI solutions in production, including agent orchestration frameworks, LLM platforms and evaluation practices"
   ]
  },
  {
@@ -288,10 +368,22 @@
   "sector": "Technology",
   "first_seen": "2026-12-24",
   "jd_tries": 1,
-  "jd_status": "unavailable",
+  "jd_status": "ok",
   "themes": [
+   "stakeholders",
+   "planning",
    "ai",
+   "data",
    "cloud"
+  ],
+  "jd_points": [
+   "8 years of experience in solution engineering or architecture and 5 years of experience in stakeholder management, professional services, or technical consulting",
+   "2 years of experience managing a technical team in a cloud computing environment or customer-facing role",
+   "Experience programming in Java for software development, including AI/ML applications. Preferred qualifications",
+   "Experience planning and delivering cloud solutions in public cloud or hybrid environments",
+   "Experience in account management, client service, or management consulting delivering cloud solutions with partners and systems integrators",
+   "Knowledge of the architecture and design of data and analytics platforms",
+   "Manage a portfolio of programs spanning Data, AI, Infrastructure and App Modernization services"
   ]
  },
  {
@@ -318,9 +410,29 @@
   "sector": "BFSI",
   "first_seen": "2026-12-24",
   "jd_tries": 1,
-  "jd_status": "unavailable",
+  "jd_status": "ok",
   "themes": [
-   "scrum"
+   "safe",
+   "scrum",
+   "risk",
+   "metrics",
+   "planning",
+   "release",
+   "cloud",
+   "security",
+   "people",
+   "transformation",
+   "resourcing",
+   "tools"
+  ],
+  "jd_points": [
+   "Coordinate with U.S. DWS teams and Scrum Masters to align cadence, share practices, and manage cross-team and cross-time-zone dependencies, including handoffs with Security, Network, the Service Desk, and service…",
+   "Support Big Room Planning and DWS portfolio events, representing SGS team capacity, dependencies, and risks",
+   "Help teams plan endpoint and virtual desktop releases through pilot groups, ring-based deployments, and change processes, keeping work visible in Agile tooling (e.g. Azure DevOps or Jira) and team working agreements",
+   "Work with the SGS Director and DWS managers on onboarding new hiring cohorts into team rhythms and ways of working",
+   "6+ years in IT delivery, with 3+ years as a Scrum Master or Agile delivery lead",
+   "Hands-on use of Agile tools such as Azure DevOps or Jira, and of flow and delivery metrics",
+   "Operational Excellence: Drives predictable, visible delivery and continuous improvement of the employee technology experience"
   ]
  },
  {
@@ -486,10 +598,28 @@
   "sector": "BFSI",
   "first_seen": "2026-12-23",
   "jd_tries": 1,
-  "jd_status": "unavailable",
+  "jd_status": "ok",
   "themes": [
+   "safe",
    "scrum",
-   "transformation"
+   "risk",
+   "metrics",
+   "planning",
+   "release",
+   "cloud",
+   "people",
+   "transformation",
+   "resourcing",
+   "tools"
+  ],
+  "jd_points": [
+   "Facilitate Scrum events for SGS teams, including sprint planning, daily stand-ups, reviews, and retrospectives, scheduled to work across India and U.S. time zones",
+   "Coordinate with U.S. Scrum Masters to align cadence, share practices, and manage cross-team and cross-time-zone dependencies",
+   "Support Big Room Planning and portfolio events, representing SGS team capacity, dependencies, and risks",
+   "Maintain Agile tooling (e.g. Azure DevOps or Jira) and team working agreements, so work is visible to U.S. and SGS partners",
+   "Work with the SGS Director and managers on onboarding new hiring cohorts into team rhythms and ways of working",
+   "6+ years in IT delivery, with 3+ years as a Scrum Master or Agile delivery lead",
+   "Hands-on use of Agile tools such as Azure DevOps or Jira, and of flow and delivery metrics"
   ]
  },
  {
@@ -516,10 +646,26 @@
   "sector": "BFSI",
   "first_seen": "2026-12-23",
   "jd_tries": 1,
-  "jd_status": "unavailable",
+  "jd_status": "ok",
   "themes": [
+   "safe",
    "scrum",
-   "release"
+   "risk",
+   "metrics",
+   "planning",
+   "release",
+   "cloud",
+   "transformation",
+   "tools"
+  ],
+  "jd_points": [
+   "Facilitates and drives the team through the agile ceremonies –foster a Lean-Agile leadership including (PI Planning at the team level, Iteration Planning, Standup, Retro, Inspect and Adapt Workshop, Iteration Review…",
+   "Release Planning and Execution – Releases to production, being able to provide dates and the important artifacts",
+   "Ensure JIRA is accurate and updated as required per Iteration",
+   "Progress of PI Objectives – Demonstrate how much work in progress and in backlog. Priority and dependencies",
+   "Velocity – In an Agile environment, for a 2-week sprint, how much work was committed and how much work was completed. This is measured in points",
+   "Minimum of 8 years of experience working collaboratively with Development teams, EA, QA, Release Management and Infrastructure teams to resolve technical requirements",
+   "Background in working in and/or managing infrastructure projects/programs, to include networking, compute, storage, migration, data storage, batch work, etc. and must have experience in cloud/on prem environment Core…"
   ]
  },
  {
@@ -546,10 +692,27 @@
   "sector": "Retail & Consumer",
   "first_seen": "2026-12-23",
   "jd_tries": 1,
-  "jd_status": "unavailable",
+  "jd_status": "ok",
   "themes": [
+   "risk",
+   "metrics",
+   "planning",
+   "release",
    "ai",
-   "data"
+   "data",
+   "cloud",
+   "security",
+   "transformation",
+   "resourcing"
+  ],
+  "jd_points": [
+   "Drive adherence to D&A engineering, architecture, governance, security and platform standards, ensuring that material quality concerns and technical debt have clear ownership and are addressed or escalated appropriately",
+   "Coordinate appropriate D&A assurance and escalate material non-compliance or unacceptable delivery risk through the agreed governance route",
+   "Partner with Product, Business capabilities, D&A Chapters, Architecture, Platform, Governance and delivery partners to translate priorities into realistic delivery options and resolve complex cross-squad issues",
+   "Challenge third-party delivery and dependency risks and contribute reusable lessons, practices and metrics that improve D&A delivery maturity. The experience we're looking for",
+   "Demonstrated direct accountability for complex delivery outcomes, including ownership of delivery plans, recovery actions, risk management and decisions balancing scope, schedule, quality and cost",
+   "Proven delivery leadership in Data & Analytics, with sufficient understanding of data engineering, analytics, visualisation, AI/ML, architecture, data governance and cloud platforms to challenge plans and manage…",
+   "Strong command of product and delivery methods, including agile delivery, forecasting, dependency management, risk management, quality assurance, release readiness and service transition"
   ]
  },
  {
@@ -1121,10 +1284,25 @@
   "sector": "",
   "first_seen": "2026-12-21",
   "jd_tries": 1,
-  "jd_status": "unavailable",
+  "jd_status": "ok",
   "themes": [
+   "scrum",
+   "risk",
+   "stakeholders",
+   "planning",
+   "release",
    "ai",
-   "cloud"
+   "cloud",
+   "security"
+  ],
+  "jd_points": [
+   "Maintain a prioritized, delivery-ready backlog of approved use cases and manage scope, assumptions, dependencies and change requests",
+   "Coordinate customer teams, forward-deployed engineers, AI engineers and specialist groups to resolve decisions and delivery dependencies",
+   "Lead planning sessions, delivery reviews and governance; track decisions and provide concise, accurate status reporting",
+   "Ensure security, governance, testing, release and operational-readiness activities are planned, surfaced and completed, escalating blockers early",
+   "Experience managing fixed-scope or outcome-based engagements, including backlog readiness, acceptance criteria and change control",
+   "Ability to engage credibly in Google Cloud and agentic-AI delivery discussions and communicate risks, decisions and progress to customers",
+   "Technical Program Manager, Scrum Master or cloud delivery certification. Education: Relevant degree or equivalent professional experience"
   ]
  },
  {
@@ -1191,10 +1369,22 @@
   "sector": "BFSI",
   "first_seen": "2026-12-19",
   "jd_tries": 1,
-  "jd_status": "unavailable",
+  "jd_status": "ok",
   "themes": [
-   "ai",
-   "data"
+   "risk",
+   "stakeholders",
+   "data",
+   "cloud",
+   "people"
+  ],
+  "jd_points": [
+   "Lead and manage the Level 2 Data Quality Enablement Operations team, owning case intake, triage, and resolution for issues escalated from Program Care and submitted directly by Customer Analytics",
+   "Coordinate and escalate complex cases to the appropriate Level 3 teams or external partners, including upstream product and data teams, mid/back office platforms, and the Travel Partner Network",
+   "Mentor and develop the L2 team, building capability in travel transaction data investigation and case management",
+   "Partner with data producers and upstream teams to push ownership of quality closer to the source, reinforcing the broader Data Governance, Contribute case insights and evidence to the team's data quality scorecards,…",
+   "Demonstrate ability in data quality, data operations, technical support, or case/issue management, including direct people leadership",
+   "Working knowledge of data quality and data governance principles, including root cause analysis and the distinction between data producers, consumers, and owners",
+   "Excellent stakeholder management skills, with the ability to work across technical, operational, and business teams, including third-party partners"
   ]
  },
  {
@@ -1221,10 +1411,26 @@
   "sector": "BFSI",
   "first_seen": "2026-12-19",
   "jd_tries": 1,
-  "jd_status": "unavailable",
+  "jd_status": "ok",
   "themes": [
    "safe",
-   "release"
+   "scrum",
+   "risk",
+   "metrics",
+   "planning",
+   "release",
+   "ai",
+   "data",
+   "resourcing"
+  ],
+  "jd_points": [
+   "Facilitating program increment planning readiness by fostering Continuous Exploration process which drives the combination of Vision, Roadmap, and backlog and through Pre and Post Pl planning Meetings",
+   "Coordinate with the Product Management and Tech Team to define the release on-demand plan as per prioritized epics/features for a program increment",
+   "Lead Scrum of Scrums/ART syncs and coordinates with scrum masters and other relevant members of an ART to effectively manage dependencies and risks",
+   "Use AI powered tools and predictive analytics to forecast feature completion timelines and capacity constraints",
+   "Lead, coach, and develop Scrum Masters and/or Flow Masters to drive to build high-performing, self-organizing teams",
+   "Support Product Management in leveraging AI to identify gaps, redundancies, or hidden dependencies in epics and features",
+   "Leverage AI-powered tools to analyze sprint velocity, predict delivery risks, and identify bottlenecks across the Agile Release Train (ART)"
   ]
  },
  {
@@ -10793,288 +10999,6 @@
   "themes": [
    "stakeholders",
    "ai"
-  ]
- },
- {
-  "id": "li-4487147956",
-  "source": "LinkedIn",
-  "title": "Data Services Delivery",
-  "company": "HCLTech",
-  "location": "Hyderabad, Telangana, India",
-  "city": "Hyderabad",
-  "exp": "",
-  "salary": "",
-  "posted": "11 hours ago",
-  "url": "https://www.linkedin.com/jobs/view/4487147956",
-  "score": 90,
-  "family": "AI/Data Program",
-  "why": "AI/Data Program role; asks 15+ yrs, in line with your 14; overlaps on SAFe, scrum, agile, data, AI.",
-  "flags": [
-   "+SAFe",
-   "+AI",
-   "Pay not disclosed"
-  ],
-  "gcc": false,
-  "sector": "",
-  "first_seen": "2026-11-10",
-  "jd_points": [
-   "Own end-to-end Data Services Delivery , covering development, enhancements, and L1/L2/L3 production support",
-   "Lead large, complex Data & AI programs across multiple teams, vendors, and geographies",
-   "Drive delivery governance, SLAs, quality, risk management, budgeting, capacity planning, and executive reporting",
-   "Provide technical leadership across data architecture, ETL/ELT, data pipelines, cloud data platforms, data quality, and integration",
-   "Manage production support operations, including incident management, RCA, problem management, and service improvement",
-   "Build and lead large global teams across onshore/offshore delivery models",
-   "Partner with senior business and technology stakeholders to translate strategy into delivery roadmaps"
-  ],
-  "jd_status": "ok",
-  "themes": [
-   "risk",
-   "stakeholders",
-   "planning",
-   "release",
-   "ai",
-   "data",
-   "cloud",
-   "resourcing"
-  ]
- },
- {
-  "id": "li-4487925051",
-  "source": "LinkedIn",
-  "title": "DMTS ITP AI Architecture and Delivery",
-  "company": "Micron Technology",
-  "location": "Hyderabad, Telangana, India",
-  "city": "Hyderabad",
-  "exp": "",
-  "salary": "",
-  "posted": "12 hours ago",
-  "url": "https://www.linkedin.com/jobs/view/4487925051",
-  "score": 82,
-  "family": "AI/Data Program",
-  "why": "AI/Data Program role at a Technology GCC; asks 15+ yrs, in line with your 14; overlaps on SAFe, data, machine learning.",
-  "flags": [
-   "+SAFe",
-   "+AI",
-   "Pay not disclosed"
-  ],
-  "gcc": true,
-  "sector": "Technology",
-  "first_seen": "2026-11-10",
-  "jd_points": [
-   "Define technical designs, solution blueprints, and implementation plans that move AI use cases from concept to production",
-   "Translate the ITP AI roadmap into concrete quarterly deliverables with clear milestones, owners, and success criteria",
-   "Identify and manage technical risks, dependencies, and trade-offs to keep programs on schedule",
-   "Own delivery of AI outcomes end to end, from requirements through production rollout and adoption",
-   "Drive the rollout of production AI systems, ensuring quality, reliability, scalability, security, and supportability",
-   "Track and report adoption, performance, and business impact of deployed solutions, including improvements in velocity, quality, and cost",
-   "15+ years of experience in advanced AI research, AI platform development, machine learning, semiconductor or related technical domains"
-  ],
-  "jd_status": "ok",
-  "themes": [
-   "risk",
-   "metrics",
-   "planning",
-   "release",
-   "ai",
-   "cloud",
-   "security",
-   "resourcing"
-  ]
- },
- {
-  "id": "li-4488897451",
-  "source": "LinkedIn",
-  "title": "Release Train Manager, VP",
-  "company": "NatWest Group",
-  "location": "Gurugram, Haryana, India",
-  "city": "Delhi NCR",
-  "exp": "",
-  "salary": "",
-  "posted": "7 hours ago",
-  "url": "https://www.linkedin.com/jobs/view/4488897451",
-  "score": 79,
-  "family": "Release Train Engineer",
-  "why": "Release Train Engineer role at a BFSI GCC; BFSI domain like your CBA and JPMorgan work; overlaps on scrum, agile, release train.",
-  "flags": [
-   "Experience not stated",
-   "+BFSI",
-   "Pay not disclosed"
-  ],
-  "gcc": true,
-  "sector": "BFSI",
-  "first_seen": "2026-11-10",
-  "jd_points": [
-   "Join us as a Release Train Manager",
-   "This is a unique opportunity to join a fast paced and Agile team, responsible for aligning the vision, planning, and interdependencies of many teams by providing cross-team or domain synchronisation of the portfolio…",
-   "Enhancing deployment and management phases of the development lifecycle, including through Agile coaching and active contribution to release and environment best practice",
-   "Facilitating and fostering the preparation of release and sprint vision, goals and work pipelines and facilitating pre and post planning meetings",
-   "Building and communicating release calendars and iterative planning cycles and synchronising with other release train managers across domains",
-   "Expert level knowledge and proficiency with scaled Agile and P3M tools and methodologies spanning value stream, portfolio, programme and team levels",
-   "Strong servant leadership capabilities along with the ability to create and share a vision in-line with the bank’s"
-  ],
-  "jd_status": "ok",
-  "themes": [
-   "safe",
-   "scrum",
-   "risk",
-   "planning",
-   "release",
-   "bfsi"
-  ]
- },
- {
-  "id": "nk-101126008531",
-  "source": "Naukri",
-  "title": "Scrum Master",
-  "company": "Cognizant",
-  "location": "Hybrid - Hyderabad(Kokapet)",
-  "city": "Hyderabad",
-  "exp": "10-14 Yrs",
-  "salary": "",
-  "posted": "Just Now",
-  "url": "https://www.naukri.com/job-listings-scrum-master-cognizant-hyderabad-10-to-14-years-101126008531",
-  "score": 74,
-  "family": "Scrum Master",
-  "why": "Scrum Master role; 10-14 Yrs fits your 14 years; overlaps on scrum, agile, data, AI.",
-  "flags": [
-   "+AI",
-   "Pay not disclosed"
-  ],
-  "gcc": false,
-  "sector": "",
-  "first_seen": "2026-11-10",
-  "jd_points": [
-   "Certification such as CSM,PSM,or equivalent (preferred,not mandatory) Certification is preferred and not set as a mandatory credential Required Preferred Scrum Master experience on AI,data or research-adjacent work…"
-  ],
-  "jd_status": "ok",
-  "themes": [
-   "scrum",
-   "ai"
-  ]
- },
- {
-  "id": "li-4488850728",
-  "source": "LinkedIn",
-  "title": "Senior Technical Program Manager – AI/ML, AWS Support Analytics Insights Research Engineering and Science (AiRES)",
-  "company": "Amazon Web Services (AWS)",
-  "location": "Bengaluru, Karnataka, India",
-  "city": "Bengaluru",
-  "exp": "",
-  "salary": "",
-  "posted": "1 hour ago",
-  "url": "https://www.linkedin.com/jobs/view/4488850728",
-  "score": 71,
-  "family": "Technical Program Manager",
-  "why": "Technical Program Manager role at a Technology GCC; overlaps on analytics, agentic.",
-  "flags": [
-   "Lower experience ask",
-   "+AI",
-   "Pay not disclosed"
-  ],
-  "gcc": true,
-  "sector": "Technology",
-  "first_seen": "2026-11-10",
-  "jd_points": [
-   "Manage Strategic Initiatives : Lead cross-functional technical initiatives from start to finish, ensuring alignment with priorities and on-time delivery",
-   "Stakeholder Management: Build and maintain relationships across the organization, acting as a bridge between technical teams and leadership to ensure clear communication and effective collaboration",
-   "Operational Rhythm & Coordination: Participate in weekly leadership meetings to align priorities, coordinate business reviews (WBRs, MBRs, QBRs), and facilitate strategic planning using Amazon mechanisms (2-pagers,…",
-   "Technical Program Leadership: Monitor large-scale technical programs, identify and resolve risks/blockers, and drive timely decisions to keep critical work moving forward",
-   "Experience managing programs across cross functional teams, building processes and coordinating release schedules Preferred",
-   "5+ years of project management disciplines including scope, schedule, budget, quality, along with risk and critical path management experience",
-   "Experience managing projects across cross functional teams, building sustainable processes and coordinating release schedules"
-  ],
-  "jd_status": "ok",
-  "themes": [
-   "risk",
-   "stakeholders",
-   "planning",
-   "release",
-   "ai",
-   "data",
-   "cloud",
-   "resourcing"
-  ]
- },
- {
-  "id": "nk-101126006799",
-  "source": "Naukri",
-  "title": "Senior Technical Delivery Leader",
-  "company": "Vedic Systems",
-  "location": "Hyderabad",
-  "city": "Hyderabad",
-  "exp": "10-20 Yrs",
-  "salary": "",
-  "posted": "Just Now",
-  "url": "https://www.naukri.com/job-listings-senior-technical-delivery-leader-vedic-systems-hyderabad-10-to-20-years-101126006799",
-  "score": 70,
-  "family": "Delivery Manager",
-  "why": "Delivery Manager role; 10-20 Yrs fits your 14 years; overlaps on data, LLMs.",
-  "flags": [
-   "+AI",
-   "Pay not disclosed"
-  ],
-  "gcc": false,
-  "sector": "",
-  "first_seen": "2026-11-10",
-  "jd_points": [
-   "We are looking for a senior, hands-on technology leader who combines strong software engineering expertise, architecture knowledge, delivery ownership, and excellent communication skills",
-   "Improve estimation accuracy, engineering productivity, release quality, and delivery predictability",
-   "Ensure production issues and critical technical escalations are resolved promptly. 4",
-   "Team Development Mentor architects, engineering managers, technical leads, and developers",
-   "Establish clear technical ownership and escalation paths",
-   "Establish an actionable engineering improvement roadma Preferred candidate profile Required Qualifications 1218+ years of relevant technology experience, including significant technical leadership responsibilities",
-   "Ability to take ownership of technical escalations without requiring constant executive intervention"
-  ],
-  "jd_status": "ok",
-  "themes": [
-   "risk",
-   "stakeholders",
-   "metrics",
-   "release",
-   "people"
-  ]
- },
- {
-  "id": "li-4489430155",
-  "source": "LinkedIn",
-  "title": "Program Manager, AI Data Operations",
-  "company": "AiDASH",
-  "location": "Bengaluru, Karnataka, India",
-  "city": "Bengaluru",
-  "exp": "",
-  "salary": "",
-  "posted": "2 hours ago",
-  "url": "https://www.linkedin.com/jobs/view/4489430155",
-  "score": 65,
-  "family": "AI/Data Program",
-  "why": "AI/Data Program role; overlaps on data, AI.",
-  "flags": [
-   "Experience not stated",
-   "+AI",
-   "Pay not disclosed",
-   "JD not read yet"
-  ],
-  "gcc": false,
-  "sector": "",
-  "first_seen": "2026-11-10",
-  "jd_tries": 1,
-  "jd_status": "ok",
-  "themes": [
-   "risk",
-   "metrics",
-   "planning",
-   "ai",
-   "people",
-   "resourcing"
-  ],
-  "jd_points": [
-   "Identify repetitive, manual workflows across annotation, QA, imagery processing and reporting, and drive their automation — via internal tooling, scripting, RPA, or AI-assisted workflows",
-   "Build and own the automation roadmap and drive it seamlessly across the team Program & project management",
-   "Run structured program governance (milestones, RAID logs, status cadence) across cross-functional initiatives that no single manager owns end-to-end",
-   "Bring discipline — timelines, ownership, dependencies — to all team initiatives Cost reduction",
-   "Run regular vendor performance reviews and own escalation/renewal/replacement decisions in partnership with managers. Cross-functional ownership & data ownership",
-   "Build dashboards/reports tracking throughput, accuracy, vendor performance, and cost efficiency; define KPIs that drive decisions on quality, capacity, and cost",
-   "6+ years of experience spanning program/project management, business operations, or management consulting — ideally with exposure to automation, Ops, vendor management and cost optimization"
   ]
  }
 ]

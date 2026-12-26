@@ -1,5 +1,26 @@
 [
  {
+  "at": "2026-12-26T07:30:31+05:30",
+  "sources": {
+   "LinkedIn": {
+    "ok": true,
+    "fetched": 372,
+    "error": null
+   },
+   "Naukri": {
+    "ok": true,
+    "fetched": 20,
+    "error": null,
+    "diag": "home 200 'Jobs - Recruitment - Job Search - Employ'; senior scrum master/bangalore: page 200, api [406], ''; senior scrum master/hyderabad: page 200, api [406], ''; senior scrum master/mumbai: page 200, api [406], ''"
+   }
+  },
+  "scanned": 392,
+  "added": 1,
+  "not_gcc_dropped": 0,
+  "not_gcc_top": [],
+  "jd_backfilled": 10
+ },
+ {
   "at": "2026-12-25T13:28:17+05:30",
   "sources": {
    "LinkedIn": {
@@ -1419,27 +1440,6 @@
    "Diverse Lynx",
    "Bristlecone"
   ],
-  "jd_backfilled": 0
- },
- {
-  "at": "2026-11-19T14:47:38+05:30",
-  "sources": {
-   "LinkedIn": {
-    "ok": true,
-    "fetched": 405,
-    "error": "rate-limited by LinkedIn"
-   },
-   "Naukri": {
-    "ok": true,
-    "fetched": 100,
-    "error": null,
-    "diag": "home 200 'Jobs - Recruitment - Job Search - Employ'"
-   }
-  },
-  "scanned": 505,
-  "added": 1,
-  "not_gcc_dropped": 0,
-  "not_gcc_top": [],
   "jd_backfilled": 0
  }
 ]
