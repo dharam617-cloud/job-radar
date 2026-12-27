@@ -1,5 +1,29 @@
 [
  {
+  "at": "2026-12-27T07:30:25+05:30",
+  "sources": {
+   "LinkedIn": {
+    "ok": true,
+    "fetched": 349,
+    "error": "rate-limited by LinkedIn"
+   },
+   "Naukri": {
+    "ok": true,
+    "fetched": 16,
+    "error": null,
+    "diag": "home 200 'Jobs - Recruitment - Job Search - Employ'"
+   }
+  },
+  "scanned": 365,
+  "added": 2,
+  "not_gcc_dropped": 2,
+  "not_gcc_top": [
+   "Intensiv-filter Himenviro",
+   "Centre For Recruitment & Selection"
+  ],
+  "jd_backfilled": 0
+ },
+ {
   "at": "2026-12-26T13:11:33+05:30",
   "sources": {
    "LinkedIn": {
@@ -1408,30 +1432,6 @@
    "Infosys",
    "Embitel Technologies",
    "EY"
-  ],
-  "jd_backfilled": 0
- },
- {
-  "at": "2026-11-20T14:29:05+05:30",
-  "sources": {
-   "LinkedIn": {
-    "ok": true,
-    "fetched": 410,
-    "error": "rate-limited by LinkedIn"
-   },
-   "Naukri": {
-    "ok": true,
-    "fetched": 111,
-    "error": null,
-    "diag": "home 200 'Jobs - Recruitment - Job Search - Employ'"
-   }
-  },
-  "scanned": 521,
-  "added": 3,
-  "not_gcc_dropped": 2,
-  "not_gcc_top": [
-   "Cenergy International Services",
-   "CES Information Technologies & BPS"
   ],
   "jd_backfilled": 0
  }
