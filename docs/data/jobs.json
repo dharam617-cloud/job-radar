@@ -1,5 +1,91 @@
 [
  {
+  "id": "li-4505553066",
+  "source": "LinkedIn",
+  "title": "Senior Delivery Manager – Data & Analytics",
+  "company": "NextMantra AI",
+  "location": "Bengaluru, Karnataka, India",
+  "city": "Bengaluru",
+  "exp": "",
+  "salary": "",
+  "posted": "5 hours ago",
+  "url": "https://www.linkedin.com/jobs/view/4505553066",
+  "score": 65,
+  "family": "AI/Data Program",
+  "why": "AI/Data Program role; overlaps on data, analytics.",
+  "flags": [
+   "Experience not stated",
+   "+Data",
+   "Pay not disclosed",
+   "JD not read yet"
+  ],
+  "gcc": false,
+  "sector": "",
+  "first_seen": "2026-12-28",
+  "jd_tries": 1,
+  "jd_status": "unavailable",
+  "themes": [
+   "ai",
+   "data"
+  ]
+ },
+ {
+  "id": "li-4505565266",
+  "source": "LinkedIn",
+  "title": "Technical Program Manager, GenAI Transformation, Google Cloud Business Platform",
+  "company": "Google",
+  "location": "Bengaluru, Karnataka, India",
+  "city": "Bengaluru",
+  "exp": "",
+  "salary": "",
+  "posted": "22 minutes ago",
+  "url": "https://www.linkedin.com/jobs/view/4505565266",
+  "score": 63,
+  "family": "Technical Program Manager",
+  "why": "Technical Program Manager role at a Technology GCC; overlaps on GenAI.",
+  "flags": [
+   "Experience not stated",
+   "+AI",
+   "Pay not disclosed",
+   "JD not read yet"
+  ],
+  "gcc": true,
+  "sector": "Technology",
+  "first_seen": "2026-12-28",
+  "themes": [
+   "ai",
+   "cloud",
+   "transformation"
+  ]
+ },
+ {
+  "id": "li-4504775558",
+  "source": "LinkedIn",
+  "title": "Data Program Manager",
+  "company": "HCLTech",
+  "location": "Bengaluru, Karnataka, India",
+  "city": "Bengaluru",
+  "exp": "",
+  "salary": "",
+  "posted": "1 hour ago",
+  "url": "https://www.linkedin.com/jobs/view/4504775558",
+  "score": 61,
+  "family": "AI/Data Program",
+  "why": "AI/Data Program role; overlaps on data.",
+  "flags": [
+   "Experience not stated",
+   "+Data",
+   "Pay not disclosed",
+   "JD not read yet"
+  ],
+  "gcc": false,
+  "sector": "",
+  "first_seen": "2026-12-28",
+  "themes": [
+   "ai"
+  ]
+ },
+ {
   "id": "nk-261226007422",
   "source": "Naukri",
   "title": "Payment Controls - Delivery Manager",

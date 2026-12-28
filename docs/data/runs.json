@@ -1,5 +1,29 @@
 [
  {
+  "at": "2026-12-28T14:12:13+05:30",
+  "sources": {
+   "LinkedIn": {
+    "ok": true,
+    "fetched": 305,
+    "error": "rate-limited by LinkedIn"
+   },
+   "Naukri": {
+    "ok": true,
+    "fetched": 29,
+    "error": null,
+    "diag": "home 200 'Jobs - Recruitment - Job Search - Employ'"
+   }
+  },
+  "scanned": 334,
+  "added": 3,
+  "not_gcc_dropped": 2,
+  "not_gcc_top": [
+   "HCLTech",
+   "NextMantra AI"
+  ],
+  "jd_backfilled": 0
+ },
+ {
   "at": "2026-12-28T07:30:29+05:30",
   "sources": {
    "LinkedIn": {
@@ -1404,30 +1428,5 @@
    "Valuelabs"
   ],
   "jd_backfilled": 3
- },
- {
-  "at": "2026-11-22T14:08:38+05:30",
-  "sources": {
-   "LinkedIn": {
-    "ok": true,
-    "fetched": 374,
-    "error": "rate-limited by LinkedIn"
-   },
-   "Naukri": {
-    "ok": true,
-    "fetched": 39,
-    "error": null,
-    "diag": "home 200 'Jobs - Recruitment - Job Search - Employ'"
-   }
-  },
-  "scanned": 413,
-  "added": 3,
-  "not_gcc_dropped": 3,
-  "not_gcc_top": [
-   "Firstsource",
-   "Valuelabs",
-   "JioHotstar"
-  ],
-  "jd_backfilled": 0
  }
 ]
