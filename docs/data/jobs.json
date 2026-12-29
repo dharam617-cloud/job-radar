@@ -173,8 +173,8 @@
   "flags": [
    "+SAFe",
    "+AI",
-   "Outside first-preference cities",
-   "Pay not disclosed"
+   "Pay not disclosed",
+   "Outside first-preference cities"
   ],
   "gcc": true,
   "sector": "Manufacturing & Engineering",
@@ -263,6 +263,62 @@
   "jd_status": "ok",
   "themes": [
    "bfsi"
+  ]
+ },
+ {
+  "id": "li-4506805385",
+  "source": "LinkedIn",
+  "title": "Program Manager I, Last Mile Analytics & Quality (LMAQ)",
+  "company": "Amazon",
+  "location": "Bengaluru, Karnataka, India",
+  "city": "Bengaluru",
+  "exp": "",
+  "salary": "",
+  "posted": "19 hours ago",
+  "url": "https://www.linkedin.com/jobs/view/4506805385",
+  "score": 61,
+  "family": "AI/Data Program",
+  "why": "AI/Data Program role at a Technology GCC; overlaps on analytics.",
+  "flags": [
+   "Experience not stated",
+   "+Data",
+   "Pay not disclosed",
+   "JD not read yet"
+  ],
+  "gcc": true,
+  "sector": "Technology",
+  "first_seen": "2026-12-29",
+  "themes": [
+   "ai",
+   "data"
+  ]
+ },
+ {
+  "id": "li-4505060552",
+  "source": "LinkedIn",
+  "title": "Technical Project Manager – AWS, Agentic AI & Generative AI",
+  "company": "Pranathi Software Services Pvt. Ltd",
+  "location": "Hyderabad, Telangana, India",
+  "city": "Hyderabad",
+  "exp": "",
+  "salary": "",
+  "posted": "2 hours ago",
+  "url": "https://www.linkedin.com/jobs/view/4505060552",
+  "score": 60,
+  "family": "Project Manager",
+  "why": "Project Manager role; overlaps on generative, agentic.",
+  "flags": [
+   "Experience not stated",
+   "+AI",
+   "Pay not disclosed",
+   "JD not read yet"
+  ],
+  "gcc": false,
+  "sector": "",
+  "first_seen": "2026-12-29",
+  "themes": [
+   "ai",
+   "cloud"
   ]
  },
  {
