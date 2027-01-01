@@ -1,5 +1,235 @@
 [
  {
+  "id": "nk-311226503617",
+  "source": "Naukri",
+  "title": "Technical Scrum Master",
+  "company": "Quest Global",
+  "location": "Bengaluru",
+  "city": "Bengaluru",
+  "exp": "12-17 Yrs",
+  "salary": "",
+  "posted": "1 Day Ago",
+  "url": "https://www.naukri.com/job-listings-technical-scrum-master-quest-global-engineering-services-private-limited-bengaluru-12-to-17-years-311226503617",
+  "score": 85,
+  "family": "Scrum Master",
+  "why": "Scrum Master role; 12-17 Yrs fits your 14 years; overlaps on scrum, agile, sprint, AI, AWS.",
+  "flags": [
+   "+AI",
+   "Pay not disclosed"
+  ],
+  "gcc": false,
+  "sector": "",
+  "first_seen": "2027-01-01",
+  "jd_points": [
+   "Job Summary We are looking for an experienced Technical Scrum Master and Project Manager to manage end-to-end delivery across Java/Spring Boot Microservices Development, System Integration Testing (SIT), Functional…",
+   "The role requires effective coordination across multiple engineering teams, proactive dependency management, and ownership of sprint execution, release planning, quality, and delivery commitments",
+   "Manage sprint planning and execution across Development, SIT, Functional Automation, Reliability Automation, and DevOps teams",
+   "Track sprint commitments, velocity, burndown charts, blockers, and dependencies",
+   "Drive continuous improvement in Agile processes, team productivity, and delivery predictability",
+   "Own project planning, execution, milestones, deliverables, risks, and dependencies",
+   "Project Management: Risk mitigation, dependency resolution, resource utilization, and stakeholder satisfaction"
+  ],
+  "jd_status": "ok",
+  "themes": [
+   "scrum",
+   "risk",
+   "stakeholders",
+   "metrics",
+   "planning",
+   "release",
+   "cloud",
+   "transformation",
+   "resourcing"
+  ]
+ },
+ {
+  "id": "li-4488850728",
+  "source": "LinkedIn",
+  "title": "Senior Technical Program Manager – AI/ML, AWS Support Analytics Insights Research Engineering and Science (AiRES)",
+  "company": "Amazon Web Services (AWS)",
+  "location": "Bengaluru, Karnataka, India",
+  "city": "Bengaluru",
+  "exp": "",
+  "salary": "",
+  "posted": "12 hours ago",
+  "url": "https://www.linkedin.com/jobs/view/4488850728",
+  "score": 67,
+  "family": "Technical Program Manager",
+  "why": "Technical Program Manager role at a Technology GCC; overlaps on analytics, AI.",
+  "flags": [
+   "Experience not stated",
+   "+AI",
+   "Pay not disclosed",
+   "JD not read yet"
+  ],
+  "gcc": true,
+  "sector": "Technology",
+  "first_seen": "2027-01-01",
+  "jd_tries": 1,
+  "jd_status": "unavailable",
+  "themes": [
+   "ai",
+   "data",
+   "cloud"
+  ]
+ },
+ {
+  "id": "nk-311226019985",
+  "source": "Naukri",
+  "title": "Senior Project Manager - Global IT PMO",
+  "company": "Coherent",
+  "location": "Hybrid - Hyderabad(HITEC City)",
+  "city": "Hyderabad",
+  "exp": "12-17 Yrs",
+  "salary": "",
+  "posted": "1 Day Ago",
+  "url": "https://www.naukri.com/job-listings-senior-project-manager-global-it-pmo-coherent-hyderabad-12-to-17-years-311226019985",
+  "score": 67,
+  "family": "Project Manager",
+  "why": "Project Manager role; 12-17 Yrs fits your 14 years; overlaps on scrum, agile, data, AI.",
+  "flags": [
+   "+AI",
+   "Pay not disclosed"
+  ],
+  "gcc": false,
+  "sector": "",
+  "first_seen": "2027-01-01",
+  "jd_points": [
+   "Develop and maintain integrated estimates and plans covering scope, milestones, resources, budget, dependencies, key decisions, and readiness activities",
+   "Manage integrated delivery controls, including vendor and statement-of-work coordination, resourcing, budget and forecasts, communications, change control, risks, and issues",
+   "Maintain current project controls for planning, RAID, decisions, scope and change, dependencies, finances, and readiness; escalate material exceptions",
+   "Governance, Risk and Communication: Establish and operate governance for assigned projects, including sponsor and steering committee cadence, decision rights, stage gates, and escalation paths, in alignment with…",
+   "Provide concise, decision-oriented updates on progress, forecasts, milestones, dependencies, risks, expected outcomes, and decisions required",
+   "Experience leading IT projects in one or more of these areas: infrastructure and cloud, cybersecurity, MES (such as Siemens Opcenter), Salesforce/CRM, or AI and automation",
+   "Strong knowledge and practical application of project and program management methods and tools, including integrated planning, forecasting, risk and dependency management, budget control, change control, and governance"
+  ],
+  "jd_status": "ok",
+  "themes": [
+   "risk",
+   "stakeholders",
+   "planning",
+   "ai",
+   "cloud",
+   "security",
+   "resourcing"
+  ]
+ },
+ {
+  "id": "li-4488028390",
+  "source": "LinkedIn",
+  "title": "Senior Delivery Consultant – (AI/ML Specialist), Telecommunications, AWS Professional Services",
+  "company": "Amazon Web Services (AWS)",
+  "location": "Hyderabad, Telangana, India",
+  "city": "Hyderabad",
+  "exp": "",
+  "salary": "",
+  "posted": "12 hours ago",
+  "url": "https://www.linkedin.com/jobs/view/4488028390",
+  "score": 65,
+  "family": "AI/Data Program",
+  "why": "AI/Data Program role at a Technology GCC; overlaps on AI, AWS.",
+  "flags": [
+   "Experience not stated",
+   "+AI",
+   "Pay not disclosed",
+   "JD not read yet"
+  ],
+  "gcc": true,
+  "sector": "Technology",
+  "first_seen": "2027-01-01",
+  "jd_tries": 1,
+  "jd_status": "unavailable",
+  "themes": [
+   "ai",
+   "cloud"
+  ]
+ },
+ {
+  "id": "li-4455783971",
+  "source": "LinkedIn",
+  "title": "Tech Infrastructure Program Manager, AWS Data Center Planning & Delivery",
+  "company": "Amazon Web Services (AWS)",
+  "location": "Hyderabad, Telangana, India",
+  "city": "Hyderabad",
+  "exp": "",
+  "salary": "",
+  "posted": "14 hours ago",
+  "url": "https://www.linkedin.com/jobs/view/4455783971",
+  "score": 65,
+  "family": "AI/Data Program",
+  "why": "AI/Data Program role at a Technology GCC; overlaps on data, AWS.",
+  "flags": [
+   "Experience not stated",
+   "+Data",
+   "Pay not disclosed",
+   "JD not read yet"
+  ],
+  "gcc": true,
+  "sector": "Technology",
+  "first_seen": "2027-01-01",
+  "jd_tries": 1,
+  "jd_status": "unavailable",
+  "themes": [
+   "ai",
+   "cloud"
+  ]
+ },
+ {
+  "id": "li-4505724678",
+  "source": "LinkedIn",
+  "title": "Scrum Master & Tech Lead: AI ML Quantum (INR 60k pm)",
+  "company": "YellowSense Technologies",
+  "location": "Bengaluru, Karnataka, India",
+  "city": "Bengaluru",
+  "exp": "",
+  "salary": "",
+  "posted": "16 hours ago",
+  "url": "https://www.linkedin.com/jobs/view/4505724678",
+  "score": 64,
+  "family": "Scrum Master",
+  "why": "Scrum Master role; overlaps on scrum, AI.",
+  "flags": [
+   "Experience not stated",
+   "+AI",
+   "Pay not disclosed",
+   "JD not read yet"
+  ],
+  "gcc": false,
+  "sector": "",
+  "first_seen": "2027-01-01",
+  "themes": [
+   "scrum",
+   "ai"
+  ]
+ },
+ {
+  "id": "li-4473667474",
+  "source": "LinkedIn",
+  "title": "Data Delivery Leads / Data Architects - Senior Manager",
+  "company": "PwC Acceleration Center India",
+  "location": "Bengaluru East, Karnataka, India",
+  "city": "Bengaluru",
+  "exp": "",
+  "salary": "",
+  "posted": "10 hours ago",
+  "url": "https://www.linkedin.com/jobs/view/4473667474",
+  "score": 61,
+  "family": "AI/Data Program",
+  "why": "AI/Data Program role at a Professional services (captive) GCC; overlaps on data.",
+  "flags": [
+   "Experience not stated",
+   "+Data",
+   "Pay not disclosed",
+   "JD not read yet"
+  ],
+  "gcc": true,
+  "sector": "Professional services (captive)",
+  "first_seen": "2027-01-01",
+  "themes": [
+   "ai"
+  ]
+ },
+ {
   "id": "nk-301226501511",
   "source": "Naukri",
   "title": "Project Manager",
@@ -9632,259 +9862,6 @@
   "themes": [
    "ai",
    "cloud"
-  ]
- },
- {
-  "id": "li-4490256611",
-  "source": "LinkedIn",
-  "title": "Manager - AI Delivery",
-  "company": "SiriusAI",
-  "location": "Gurugram, Haryana, India",
-  "city": "Delhi NCR",
-  "exp": "",
-  "salary": "",
-  "posted": "3 hours ago",
-  "url": "https://www.linkedin.com/jobs/view/4490256611",
-  "score": 94,
-  "family": "AI/Data Program",
-  "why": "AI/Data Program role; BFSI domain like your CBA and JPMorgan work; overlaps on SAFe, agile, Jira, data, analytics.",
-  "flags": [
-   "Lower experience ask",
-   "+SAFe",
-   "+AI",
-   "+BFSI",
-   "Pay not disclosed"
-  ],
-  "gcc": false,
-  "sector": "",
-  "first_seen": "2026-11-16",
-  "jd_points": [
-   "Own day-to-day delivery of one or more AI projects, from requirements and design through build, testing, deployment and hypercare",
-   "Run the delivery cadence: sprint planning, stand-ups, demos, retrospectives, milestone tracking, status reporting and RAID management",
-   "Track scope, estimates, effort, budget and utilisation; manage change requests and escalate risks to leadership and clients early",
-   "5+ years of experience in technology, data or analytics delivery, including at least 2–3 years managing AI/ML, Agentic AI or advanced analytics projects",
-   "Clear, structured communication and stakeholder management skills, with the ability to explain technical progress and risks in business terms",
-   "Delivery experience with financial services clients in banking, fintech, payments, risk, fraud, compliance or wealth management",
-   "Certifications such as PMP, PRINCE2, CSM/SAFe or cloud AI certifications"
-  ],
-  "jd_status": "ok",
-  "themes": [
-   "safe",
-   "scrum",
-   "risk",
-   "stakeholders",
-   "planning",
-   "release",
-   "ai",
-   "data",
-   "cloud",
-   "security",
-   "resourcing",
-   "bfsi"
-  ]
- },
- {
-  "id": "li-4490270255",
-  "source": "LinkedIn",
-  "title": "Director / Associate Director - Agentic AI & Tech Delivery",
-  "company": "SiriusAI",
-  "location": "Gurugram, Haryana, India",
-  "city": "Delhi NCR",
-  "exp": "",
-  "salary": "",
-  "posted": "3 hours ago",
-  "url": "https://www.linkedin.com/jobs/view/4490270255",
-  "score": 92,
-  "family": "AI/Data Program",
-  "why": "AI/Data Program role; asks 12+ yrs, in line with your 14; BFSI domain like your CBA and JPMorgan work; overlaps on agile, data, analytics.",
-  "flags": [
-   "+AI",
-   "+BFSI",
-   "Pay not disclosed"
-  ],
-  "gcc": false,
-  "sector": "",
-  "first_seen": "2026-11-16",
-  "jd_points": [
-   "Own end-to-end delivery of agentic AI and technology programs, from discovery and architecture through build, integration, testing, deployment and hypercare",
-   "Lead delivery of the full solution stack: AI agents and orchestration, RAG and knowledge layers, data pipelines, APIs and integrations, cloud infrastructure and user-facing applications",
-   "Partner with client technology, security and risk teams on platform choices, identity and access, data residency, vendor and model risk, and production readiness",
-   "Run a consistent delivery model across engagements, covering Agile cadence, milestone tracking, dependency management, status reporting and RAID management",
-   "Own delivery economics including scope, estimates, staffing mix, budget, utilisation and margin; surface risks early and keep clients and leadership informed",
-   "12+ years of experience in technology delivery, including at least 5 years leading data platform programs. Associate Director: 8+ years, including at least 3–4 years leading AI or data platform programs",
-   "Hands-on delivery experience with GenAI or agentic AI solutions in production, including agent orchestration frameworks, LLM platforms and evaluation practices"
-  ],
-  "jd_status": "ok",
-  "themes": [
-   "risk",
-   "stakeholders",
-   "planning",
-   "release",
-   "ai",
-   "data",
-   "cloud",
-   "security",
-   "resourcing"
-  ]
- },
- {
-  "id": "li-4490262511",
-  "source": "LinkedIn",
-  "title": "Associate Director - AI Foundation Model Delivery",
-  "company": "SiriusAI",
-  "location": "Gurugram, Haryana, India",
-  "city": "Delhi NCR",
-  "exp": "",
-  "salary": "",
-  "posted": "2 hours ago",
-  "url": "https://www.linkedin.com/jobs/view/4490262511",
-  "score": 87,
-  "family": "AI/Data Program",
-  "why": "AI/Data Program role; BFSI domain like your CBA and JPMorgan work; overlaps on SAFe, data, analytics.",
-  "flags": [
-   "Lower experience ask",
-   "+SAFe",
-   "+AI",
-   "+BFSI",
-   "Pay not disclosed"
-  ],
-  "gcc": false,
-  "sector": "",
-  "first_seen": "2026-11-16",
-  "jd_points": [
-   "Own end-to-end delivery of foundation model programs, from use-case framing and model selection through data preparation, adaptation, evaluation, deployment and ongoing monitoring",
-   "Lead model selection and build-vs-buy decisions across commercial and open-weight models, balancing accuracy, latency, cost, data residency and regulatory constraints",
-   "Take models into production with sound AIOps: versioning, reproducibility, deployment pipelines, inference optimisation (quantisation, distillation, batching, caching) and cost controls",
-   "Own delivery economics for foundation model work, including scope, estimates, GPU and compute budgets, staffing plans, utilisation and margin",
-   "Lead, mentor and grow a team of AI/ML engineers and data scientists; build training paths in foundation model techniques and FS domain knowledge",
-   "Experience with cloud AI and GPU platforms (AWS SageMaker/Bedrock, Azure ML/Azure OpenAI, Google Vertex AI, Databricks) and AIOps tooling",
-   "Delivery experience with financial services clients in areas such as risk, fraud, compliance, credit, customer servicing or research"
-  ],
-  "jd_status": "ok",
-  "themes": [
-   "risk",
-   "planning",
-   "release",
-   "ai",
-   "data",
-   "cloud",
-   "security",
-   "people",
-   "resourcing",
-   "bfsi"
-  ]
- },
- {
-  "id": "li-4483334492",
-  "source": "LinkedIn",
-  "title": "Scrum Master",
-  "company": "Franklin Templeton",
-  "location": "Greater Hyderabad Area",
-  "city": "Hyderabad",
-  "exp": "",
-  "salary": "",
-  "posted": "15 hours ago",
-  "url": "https://www.linkedin.com/jobs/view/4483334492",
-  "score": 86,
-  "family": "Scrum Master",
-  "why": "Scrum Master role at a BFSI GCC; BFSI domain like your CBA and JPMorgan work; overlaps on SAFe, scrum, agile, data, AI.",
-  "flags": [
-   "Lower experience ask",
-   "+SAFe",
-   "+AI",
-   "+BFSI",
-   "Pay not disclosed"
-  ],
-  "gcc": true,
-  "sector": "BFSI",
-  "first_seen": "2026-11-16",
-  "jd_points": [
-   "You will identify, manage, and escalate delivery risks",
-   "You will coach teams on agile ways of working",
-   "5+ years of experience in Scrum, agile delivery, or project coordination",
-   "Scrum certification such as Certified ScrumMaster, Professional Scrum Master, or SAFe is preferred",
-   "Experience with Jira, Confluence, and delivery management tools",
-   "Ability to manage backlogs, dependencies, and delivery metrics",
-   "Understanding of risk management and continuous improvement practices"
-  ],
-  "jd_status": "ok",
-  "themes": [
-   "safe",
-   "scrum",
-   "risk",
-   "metrics",
-   "transformation",
-   "tools"
-  ]
- },
- {
-  "id": "li-4490262217",
-  "source": "LinkedIn",
-  "title": "Program Manager, Audit AI Ops",
-  "company": "Coupang",
-  "location": "Bengaluru, Karnataka, India",
-  "city": "Bengaluru",
-  "exp": "",
-  "salary": "",
-  "posted": "4 hours ago",
-  "url": "https://www.linkedin.com/jobs/view/4490262217",
-  "score": 73,
-  "family": "AI/Data Program",
-  "why": "AI/Data Program role at a Technology GCC; overlaps on data, analytics.",
-  "flags": [
-   "Lower experience ask",
-   "+AI",
-   "Pay not disclosed"
-  ],
-  "gcc": true,
-  "sector": "Technology",
-  "first_seen": "2026-11-16",
-  "jd_points": [
-   "7+ years of relevant experience",
-   "Experience leading cross-functional programs",
-   "Experience building operational mechanisms or analytical frameworks",
-   "Excellent communication and stakeholder management capabilities",
-   "AI product, automation, or workflow experience",
-   "SQL, Python, or advanced analytics skills",
-   "Product and Engineering partnership experience. Details to consider"
-  ],
-  "jd_status": "ok",
-  "themes": [
-   "stakeholders",
-   "metrics",
-   "ai",
-   "data",
-   "security"
-  ]
- },
- {
-  "id": "nk-161126007021",
-  "source": "Naukri",
-  "title": "Scrum master with Pega",
-  "company": "Capgemini",
-  "location": "Hyderabad",
-  "city": "Hyderabad",
-  "exp": "9-14 Yrs",
-  "salary": "",
-  "posted": "Just Now",
-  "url": "https://www.naukri.com/job-listings-scrum-master-with-pega-capgemini-hyderabad-9-to-14-years-161126007021",
-  "score": 70,
-  "family": "Scrum Master",
-  "why": "Scrum Master role; 9-14 Yrs fits your 14 years; overlaps on SAFe, scrum, agile.",
-  "flags": [
-   "+SAFe",
-   "Pay not disclosed"
-  ],
-  "gcc": false,
-  "sector": "",
-  "first_seen": "2026-11-16",
-  "jd_points": [
-   "PEGA Certified Lead System Architect (CLSA) or Certified Senior System Architect (CSSA) Certified Scrum Master (CSM),PSM,SAFe Agilist,or equivalent Agile certification Required Skills Preferred Qualifications We are…"
-  ],
-  "jd_status": "ok",
-  "themes": [
-   "safe",
-   "scrum"
   ]
  }
 ]
