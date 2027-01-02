@@ -1,5 +1,26 @@
 [
  {
+  "at": "2027-01-02T07:30:05+05:30",
+  "sources": {
+   "LinkedIn": {
+    "ok": true,
+    "fetched": 207,
+    "error": "rate-limited by LinkedIn"
+   },
+   "Naukri": {
+    "ok": true,
+    "fetched": 8,
+    "error": null,
+    "diag": "home 200 'Jobs - Recruitment - Job Search - Employ'"
+   }
+  },
+  "scanned": 215,
+  "added": 2,
+  "not_gcc_dropped": 0,
+  "not_gcc_top": [],
+  "jd_backfilled": 0
+ },
+ {
   "at": "2027-01-01T14:20:12+05:30",
   "sources": {
    "LinkedIn": {
@@ -1399,31 +1420,6 @@
   "not_gcc_top": [
    "Bounteous",
    "Paraminfo"
-  ],
-  "jd_backfilled": 0
- },
- {
-  "at": "2026-11-26T10:44:11+05:30",
-  "sources": {
-   "LinkedIn": {
-    "ok": true,
-    "fetched": 359,
-    "error": "rate-limited by LinkedIn"
-   },
-   "Naukri": {
-    "ok": true,
-    "fetched": 96,
-    "error": null,
-    "diag": "home 200 'Jobs - Recruitment - Job Search - Employ'"
-   }
-  },
-  "scanned": 455,
-  "added": 3,
-  "not_gcc_dropped": 3,
-  "not_gcc_top": [
-   "Innova ESI",
-   "Nest Digital",
-   "Artizent"
   ],
   "jd_backfilled": 0
  }
